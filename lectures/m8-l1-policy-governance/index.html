@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lecture 22 Policy and governance · SOS110</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30c">
+<link rel="stylesheet" href="../m5-l2-fews-nexus-energy/lecture.css?v=2026-10-21c">
+<style>
+/* reference-guide slides (8 and 9): icon rows on the left, photo on the right */
+.ref h2{font-size:66px}
+.ref .lead{top:140px;width:980px;font-size:32px}
+.ref .body{position:absolute;left:74px;top:330px;width:1000px;bottom:30px;display:flex;flex-direction:column}
+.ref .pair{position:absolute;inset:0 0 40px 0;display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#fff}
+.ref .pair img{width:100%;height:100%;object-fit:cover;display:block}
+.ref .credit-ph{left:8px;right:8px;bottom:8px;font-size:15px}
+.ref .pair~.credit-ph{color:#444;text-shadow:none}
+.ref .bar .src{width:760px}
+.ref .hs.done{background:var(--rg)}
+#cityeco .row{padding:8px 0}#cityeco .row b{font-size:36px}#cityeco .row .d{font-size:25px;margin-top:0}#cityeco .row .n{font-size:48px}
+.ref .pop textarea.fld{font-size:30px;line-height:1.35}
+/* === LECTURE 18 === urban ecosystems and resilience (M6 L2) */
+.content.fill>.content.fill>.src{margin-top:auto;padding-top:10px}
+.two.l.w{grid-template-columns:1000px 1fr}
+.two.l.n{grid-template-columns:760px 1fr}
+.two .pic img.tall{max-height:700px}
+.two .side .num{font-size:30px;margin:0}
+.two .side .sc{font-size:26px}
+.link-btn{display:inline-block;font:700 26px var(--body);color:var(--Blue);border:3px solid var(--Blue);border-radius:12px;padding:10px 22px;text-decoration:none;align-self:flex-start}
+.link-btn:hover{background:var(--Blue);color:var(--paper)}
+/* stack: wide picture on top, three notes below */
+.stk{display:flex;flex-direction:column;gap:26px;flex:1;min-height:0}
+.stk .fig{margin:0}.stk .fig img{width:100%;max-height:430px;object-fit:cover;border-radius:14px;display:block}
+.stk .row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.stk .row3 .sc,.stk .row3 .rq{font-size:25px}
+.stk .row3 .rq h3{font-size:31px}.stk .row3 .rq .ans-text{font-size:24px}
+/* in, of, for cards */
+.iof{display:grid;gap:16px;align-content:stretch}
+.iof .sc{font-size:26px;display:flex;flex-direction:column;justify-content:center}
+.iof .sc b{font-size:19px}
+/* circularity and overlap diagrams */
+.dia{background:#fff;border:2px solid var(--paper-2);border-radius:18px;padding:16px;display:flex;align-items:center;justify-content:center}
+.dia svg{width:100%;height:auto;display:block}
+.dia svg text{font-family:var(--body)}
+/* chips on megacity list */
+.mega{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0;padding:0;list-style:none}
+.mega li{background:var(--card);border:2px solid var(--paper-2);border-left:8px solid var(--Sky);border-radius:12px;padding:10px 18px;font-size:28px;font-weight:700}
+.mega li small{display:block;font:400 19px var(--body);color:var(--mute)}
+/* compare numbers */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cmp>div{background:var(--card);border:2px solid var(--paper-2);border-radius:16px;padding:16px 22px}
+.cmp h4{font:400 34px var(--display);margin-bottom:6px}
+.cmp .n{font:400 54px/1 var(--display);color:var(--Blue)}.cmp .n.hi{color:#b3452c}
+.cmp span{font-size:21px;color:var(--mute);display:block;margin-bottom:8px}
+/* sort game */
+.srt{display:grid;grid-template-columns:600px 1fr;gap:44px;flex:1;min-height:0;align-items:stretch}
+.srt-def{display:grid;gap:16px;align-content:start}.srt-def .sc{font-size:27px}
+.srt-score{font:400 48px var(--display);color:var(--Blue)}.srt-score span{color:var(--accent)}
+.srt-card{background:var(--card);border:3px solid var(--paper-2);border-radius:20px;padding:34px 44px;display:flex;flex-direction:column;gap:22px}
+.srt-no{font:700 20px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.srt-q{font:400 52px/1.2 var(--display);min-height:200px}
+.srt-btns{display:flex;gap:18px;flex-wrap:wrap}
+.srt-btns .btn{font-size:30px;padding:16px 36px}
+.srt-btns .btn.right{background:#2e7d5b;border-color:#2e7d5b;color:#fff}.srt-btns .btn.wrong{background:#b3452c;border-color:#b3452c;color:#fff}
+.srt-fb{font-size:29px;line-height:1.38;min-height:120px}.srt-fb b{color:var(--Blue)}
+#srt-next{align-self:flex-start;font-size:26px}
+/* in, of and for quiz */
+.gq{display:grid;grid-template-columns:560px 1fr;gap:44px;flex:1;min-height:0;align-items:stretch}
+.gq-def{display:grid;gap:16px;align-content:start}.gq-def .sc{font-size:27px}
+.gq-card{background:var(--card);border:3px solid var(--paper-2);border-radius:20px;padding:20px 40px;display:flex;flex-direction:column;gap:12px}
+.gq-no{font:700 20px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+.gq-q{font:400 40px/1.2 var(--display);min-height:96px}
+.gq-opts{display:grid;gap:10px}
+.gq-opts .btn{text-align:left;font-size:27px;padding:8px 22px;display:flex;gap:18px;align-items:center;border-radius:14px}
+.gq-opts .btn b{font:400 34px var(--display);flex:none}
+.gq-opts .btn:disabled{opacity:.55}.gq-opts .btn.right,.gq-opts .btn.wrong{opacity:1}
+.webapp .slide .gq-opts .btn.ghost.right{background:#2e7d5b;border-color:#2e7d5b;color:#fff}.webapp .slide .gq-opts .btn.ghost.wrong{background:#b3452c;border-color:#b3452c;color:#fff}
+.gq-fb{font-size:25px;line-height:1.3;min-height:66px}.gq-fb b{color:var(--Blue)}
+#gq-next{align-self:flex-start;font-size:24px;padding:8px 26px}
+.signin{display:flex;gap:16px;align-items:center;margin:20px 0}
+/* motion polish: strong ease-out, short UI timings, press feedback, transform and opacity only */
+:root{--out:cubic-bezier(.23,1,.32,1);--io:cubic-bezier(.77,0,.175,1)}
+.reveal{transform:translateY(14px);transition:opacity .45s var(--out),transform .45s var(--out)}
+.slide.visible .d2{transition-delay:.05s}.slide.visible .d3{transition-delay:.1s}.slide.visible .d4{transition-delay:.15s}
+.btn,.opt,.link-btn,.chipsel button,.srt-btns .btn{transition:transform .16s var(--out),background-color .16s ease,border-color .16s ease,color .16s ease;will-change:transform}
+.btn:active,.opt:active,.link-btn:active,.chipsel button:active{transform:scale(.97)}
+.deck-side button{transition:opacity .2s ease,transform .16s var(--out),background-color .16s ease,color .16s ease}
+.deck-progress{transition:width .3s var(--io)}
+.vcard .in{transition:transform .45s var(--io)}
+@media (hover:none){.opt:hover,.chipsel button:hover,.link-btn:hover{border-color:inherit;background:inherit;color:inherit}}
+@media (prefers-reduced-motion:reduce){.reveal{transform:none}.btn:active,.opt:active,.link-btn:active,.chipsel button:active{transform:none}}
+/* quality pass: visible focus, readable small text, balanced headings */
+.btn:focus-visible,.opt:focus-visible,.link-btn:focus-visible,.chipsel button:focus-visible,textarea:focus-visible,input:focus-visible{outline:4px solid var(--golden);outline-offset:3px}
+.srt-no,.cmp span,.mega li small,.three .d{font-size:max(1em,21px)}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+/* === LECTURE 19 === environmental health and justice (M6 L3) */
+.vocab.eight{flex:1;grid-template-columns:repeat(4,1fr);grid-auto-rows:1fr;gap:20px}
+.vocab.eight .vcard{height:auto}
+.vocab.eight .vcard .f,.vocab.eight .vcard .b{padding:20px 24px}
+.vocab.eight .vcard h4{font-size:34px;margin-bottom:8px}
+.vocab.eight .vcard p{font-size:21px;line-height:1.34}
+.vocab.eight.six{grid-template-columns:repeat(3,1fr)}
+.vocab.eight.six .vcard p{font-size:23px}
+.tlg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;flex:1;min-height:0;align-content:stretch}
+.tlg .tc{background:var(--card);border:2px solid var(--paper-2);border-top:10px solid var(--Sky);border-radius:16px;padding:16px 22px;display:flex;flex-direction:column;gap:6px}
+.tlg .tc .y{font:400 62px/1 var(--display);color:var(--Blue)}
+.tlg .tc p{font-size:25px;line-height:1.3;margin:0}
+.tlg .tc.gold{border-top-color:var(--accent)}.tlg .tc.gold .y{color:var(--accent)}
+.tlg .tc.green{border-top-color:#2e7d5b}.tlg .tc.green .y{color:#2e7d5b}
+.tlg.five{grid-template-columns:repeat(5,1fr)}
+.tlg.five .tc .y{font-size:56px}.tlg.five .tc p{font-size:24px}
+.tlg .tc .tg{font:700 17px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.eqbtns{display:flex;gap:14px;margin-bottom:6px}
+.eqbtns .btn{font-size:28px;padding:12px 30px}
+.eqbtns .btn.on{background:var(--Blue);border-color:var(--Blue);color:#fff}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:26px;flex:1;min-height:0}
+.vs>div{border-radius:20px;padding:26px 34px;display:flex;flex-direction:column;gap:12px}
+.vs h3{font:400 50px/1.1 var(--display)}
+.vs .q{font:700 32px/1.25 var(--body)}
+.vs p{font-size:27px;line-height:1.38;margin:0}
+.vs .a{background:#e8f2ee;border:3px solid #2e7d5b}.vs .b{background:#fbf1dc;border:3px solid var(--accent)}
+.fl{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1;min-height:0}
+.fl .qs{display:grid;gap:12px;align-content:start}
+.fl .qs label{display:block;font:700 26px/1.25 var(--body);margin-bottom:4px}
+.fl textarea.fld{width:100%;height:88px;font-size:24px;line-height:1.3;resize:none}
+.fl .cases{display:grid;gap:14px;align-content:start}
+.fl .cases .sc{font-size:25px}
+.fl .num{font:400 26px var(--display);color:var(--accent);margin-right:8px}
+.bnr{background:var(--Blue);color:#fff;border-radius:18px;padding:20px 32px;font-size:30px;line-height:1.35}
+.bnr b{display:block;font:700 18px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--golden);margin-bottom:4px}
+.eqsvg text{font-family:var(--body)}
+.hs.done{background:var(--rg)}
+.bigph{width:100%;height:200px;object-fit:cover;border-radius:12px;display:block;margin-bottom:14px}
+.grid.lg .card h3{font-size:44px;line-height:1.15}
+.grid.lg .card p{font-size:32px;line-height:1.38}
+.grid.lg .card .tag{font-size:20px}
+.vs h3{font-size:58px}.vs .q{font-size:42px}.vs p{font-size:34px}.vs .sc{font-size:30px}
+.tlg .tc p{font-size:31px}.tlg.five .tc p{font-size:29px}.tlg .tc .tg{font-size:20px}
+.fl .qs label{font-size:30px}.fl textarea.fld{height:150px;font-size:28px}
+.fl .qs{gap:20px}
+.content .grid.lg .card h3{font-size:44px;line-height:1.15}
+.content .grid.lg .card p{font-size:32px;line-height:1.38}
+.vs>div{justify-content:center}
+.vs p{font-size:36px}.vs .sc{font-size:32px}
+.tlg.five .tc p{font-size:32px}
+.content.fill>.grid.lg{flex:1;min-height:0}
+.content.fill>.grid.lg .card{display:flex;flex-direction:column;justify-content:center}
+.vt{margin:0 auto;border:0;background:#fff;display:flex;justify-content:center;flex:1;min-height:0;align-items:center}
+.vt img{max-height:100%;width:auto;max-width:100%;object-fit:contain}
+.ejm{display:grid;grid-template-columns:620px 1fr;gap:34px;flex:1;min-height:0;align-items:stretch}
+.ejm .fig{display:flex;align-items:center;justify-content:center;background:#fff;min-height:0}.ejm .fig img{height:100%;width:100%;object-fit:contain;object-position:left center}
+.ejm .tlg.five{grid-template-columns:1fr;gap:12px}
+.ejm .tlg.five .tc{display:grid;grid-template-columns:130px 1fr;grid-template-rows:auto auto;column-gap:18px;row-gap:0;padding:4px 18px;align-items:center;min-height:0}
+.ejm .tlg.five .tc .y{grid-row:1/3;font-size:46px}
+.ejm .tlg.five .tc .tg{font-size:17px}
+.ejm .tlg.five .tc p{font-size:22px;line-height:1.2}
+.ejm .tlg.five{gap:10px}.ejm .tlg.five .tc{border-top-width:6px}
+/* risk and disasters block */
+.hrud{flex:1;min-height:0;align-content:stretch}
+.hrud{gap:20px}.hrud .card{padding:16px 28px;display:grid;grid-template-columns:64px 1fr;column-gap:20px;align-content:center}.hrud .card .ico{grid-row:1/3;margin:0;align-self:start}.hrud .card h3{font:400 40px var(--display);margin:0 0 2px}.hrud .card p{font-size:27px;line-height:1.3;margin:0}
+.mt{display:grid;grid-template-columns:640px 1fr;gap:44px;flex:1;min-height:0;align-items:start}
+.mt-l{display:grid;gap:18px}
+.mt-row{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;background:var(--card);border:3px solid var(--paper-2);border-radius:16px;padding:12px 20px}
+.mt-row h3{font:400 38px var(--display);margin:0;white-space:nowrap}.mt-row small{display:block;font:700 22px var(--body);color:var(--mute);min-height:26px}
+.mt-row.ok{border-color:#2e7d5b}.mt-row.no{border-color:#b3452c}
+.mt-ch{display:flex;gap:8px}
+.mt-ch button{font:700 28px var(--body);width:58px;height:58px;border-radius:12px;border:2px solid var(--Blue);background:#fff;color:var(--Blue);cursor:pointer;transition:transform .16s var(--out),background-color .16s ease,color .16s ease}
+.mt-ch button:active{transform:scale(.97)}.mt-ch button.on{background:var(--Blue);color:#fff}
+.mt-ch button.right{background:#2e7d5b;border-color:#2e7d5b;color:#fff}.mt-ch button.wrong{background:#b3452c;border-color:#b3452c;color:#fff}
+.mt-ch button:disabled{cursor:default}
+.mt-r{display:grid;gap:16px}
+.mt-o{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:center;background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:12px 20px;font-size:28px;line-height:1.3}
+.mt-o b{font:400 44px var(--display);color:var(--accent)}
+.mt-go{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-top:4px}.mt-go .btn{font-size:28px;padding:14px 32px}
+.mt-score{font:400 40px var(--display);color:var(--Blue)}
+.cloud{max-width:420px;margin:0 auto -8px}
+.kat{display:grid;grid-template-columns:760px 1fr;gap:36px;flex:1;min-height:0;align-items:start}
+.kat-l{display:grid;gap:18px}.kat .sc{font-size:28px}.kat .sc ul{margin:6px 0 0 24px;padding:0}.kat .sc li{margin:4px 0;line-height:1.3}
+.kt{width:100%;border-collapse:collapse;font-size:27px;background:#fff}
+.kt caption{font:700 24px var(--body);text-align:left;padding:0 0 8px}
+.kt th{background:#087b97;color:#fff;font:700 21px/1.2 var(--body);text-align:left;padding:10px 12px}
+.kt td{padding:7px 12px;border-top:2px solid var(--paper-2)}.kt td.num{text-align:right}.kt th:last-child{text-align:right}
+.kt tr.hot td{background:#f9e4de;font-weight:700;color:#b3452c}
+.eq2{background:var(--card);border:2px solid var(--paper-2);border-left:10px solid #b3452c;border-radius:14px;padding:14px 24px}
+.eq2.good{border-left-color:#2e7d5b}.eq2 h3{font:400 38px var(--display);margin:0 0 4px}.eq2 span{display:block;font-size:27px;line-height:1.3}
+.eq2 b{display:block;font:400 46px var(--display);margin-top:4px;color:#b3452c}.eq2.good b{color:#2e7d5b}
+/* === LECTURE 20 === Indigenous sustainability (M7 L1) */
+.pics3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-top:6px}
+.pics3 img{width:100%;height:250px;object-fit:cover;border-radius:14px;display:block}
+.fg{display:grid;grid-template-columns:1120px 1fr;gap:36px;flex:1;min-height:0;align-items:start}
+.fg-fields{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.fg-f{background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:14px 18px}
+.fg-f h3{font:400 32px var(--display);margin:0 0 6px}
+.fg-f svg{width:100%;height:auto;display:block;background:#f7f5ef;border-radius:12px}
+.fg-t{font:700 28px var(--body);margin-top:8px}
+.fg-side{display:grid;gap:14px;align-content:start}
+.fg-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fg-btns .btn{font-size:30px;padding:16px 10px}
+.fg-btns .btn.on{background:var(--ink);border-color:var(--ink)}
+.fg-key{display:flex;gap:10px;flex-wrap:wrap;font-size:24px}
+.fg-key span{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:2px solid var(--paper-2);border-radius:999px;padding:4px 14px}
+.fg-key i{width:18px;height:18px;border-radius:50%;display:inline-block}
+.fg-side .srt-fb{font-size:27px;min-height:130px}
+/* === LECTURE 21 === collective action and human decisions (M7 L2) */
+.two.l.m{grid-template-columns:1fr 1fr}
+.lg3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;flex:1;min-height:0;align-content:stretch}
+.lg3 .card{display:flex;flex-direction:column;justify-content:center}
+.lg3 .card h3{font:400 62px/1.1 var(--display);margin:8px 0 16px}
+.lg3 .card p{font-size:40px;line-height:1.35;margin:0}
+.lg3 .card .tag,.lg4 .card .tag,.lg2 .card .tag{font-size:21px}
+.lg4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:20px;flex:1;min-height:0;align-content:stretch}
+.lg4 .card{display:flex;flex-direction:column;justify-content:center}
+.lg4 .card h3{font:400 54px/1.1 var(--display);margin:6px 0 14px}
+.lg4 .card p{font-size:35px;line-height:1.33;margin:0}
+.lg2{display:grid;grid-template-columns:1fr 1fr;gap:26px;flex:1;min-height:0;align-content:stretch}
+.lg2 .card{display:flex;flex-direction:column;justify-content:center}
+.lg2 .card h3{font:400 64px/1.1 var(--display);margin:6px 0 16px}
+.lg2 .card p{font-size:42px;line-height:1.36;margin:0}
+.dia.tall{flex:1;min-height:0}
+.dia.tall svg{height:100%;width:100%}
+.mini{display:grid;gap:14px;align-content:start}
+.mini .sc{font-size:28px}
+.stp{display:grid;grid-template-columns:700px 1fr;gap:40px;flex:1;min-height:0;align-items:start}
+.stp .fld{width:100%;font-size:28px;resize:none;margin-bottom:6px}
+.stp textarea.fld{height:150px}
+.stp label{display:block;font:700 28px/1.25 var(--body);margin:8px 0 6px}
+.stp .go-row{display:flex;gap:16px;align-items:center;margin-top:12px}.stp .go-row .status{margin:0;font-size:24px}
+.go-row{display:flex;gap:16px;align-items:center;margin-top:12px}
+.wide-img{width:100%;max-height:420px;object-fit:contain;background:#fff;border-radius:14px;display:block}
+.bigph.con{object-fit:contain;background:#fff}
+.nudge{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;flex:1;min-height:0}
+.nudge .card{display:flex;flex-direction:column;gap:10px}
+.nudge .card img{width:100%;height:230px;object-fit:contain;background:#fff;border-radius:12px;display:block}
+.nudge .card h3{font:400 40px var(--display);margin:0}
+.nudge .card p{font-size:26px;line-height:1.32;margin:0}
+.ie{display:grid;grid-template-columns:1fr 1fr;gap:26px;flex:1;min-height:0}
+.ie>div{border-radius:20px;padding:24px 34px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.ie h3{font:400 56px var(--display)}
+.ie ul{margin:0;padding-left:34px;font-size:34px;line-height:1.5}
+.ie .i{background:#e8f2ee;border:3px solid #2e7d5b}.ie .c{background:#fbf1dc;border:3px solid var(--accent)}
+/* === LECTURE 22 === policy and governance (M8 L1) */
+.m7{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;flex:1;min-height:0;align-items:stretch}
+.m7-topics{list-style:none;margin:6px 0 20px;padding:0;display:grid;gap:14px}
+.m7-topics li{display:grid;grid-template-columns:200px 1fr auto;gap:18px;align-items:center;border:2px solid var(--paper-2);border-radius:14px;padding:18px 22px;background:#fff;font-size:32px}
+.m7-topics li b{font:400 38px var(--display);color:var(--accent)}
+.m7-topics li.now{border-color:var(--accent);background:#fbf3df}
+.m7-topics li i{font:700 20px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--accent);border-radius:999px;padding:6px 16px;font-style:normal}
+.m7-also{font-size:26px;color:var(--mute);margin:0}
+.m7-due{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-content:start;min-width:0}
+.m7-due .tag{font:700 20px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.m7-hi{background:var(--Blue);color:#fff;border-radius:18px;padding:26px 34px;border-left:14px solid var(--golden)}
+.m7-hi b{display:block;font:400 42px/1.12 var(--display);color:#fff;margin-bottom:6px}
+.m7-hi span{font-size:28px;line-height:1.3;color:#e6f1f4}
+.m7-hi a{color:var(--golden);font-weight:700}
+.m7-hi.prep{background:#2b2b2b}
+.photo-credit{position:absolute;right:24px;bottom:14px;font:600 16px var(--body);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.75);z-index:3}
+.c4{display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1;min-height:0;align-content:stretch}
+.c4 .card{display:flex;flex-direction:column;justify-content:center}
+.c4 .card h3{font:400 44px/1.12 var(--display);margin:4px 0 10px}
+.c4 .card p{font-size:31px;line-height:1.35;margin:0}
+.c4.sm .card h3{font-size:40px}.c4.sm .card p{font-size:28px}
+.tbl{width:100%;border-collapse:collapse;font-size:31px;background:#fff}
+.tbl th{background:#087b97;color:#fff;font:700 28px/1.2 var(--body);text-align:left;padding:16px 20px}
+.tbl td{padding:18px 20px;border-top:2px solid var(--paper-2);vertical-align:top;line-height:1.3}
+.tbl tr:first-child td{border-top:0}
+.ex2{display:grid;grid-template-columns:760px 1fr;gap:40px;flex:1;min-height:0;align-items:start}
+.ex2 .fld{width:100%;font-size:27px;resize:none;margin-bottom:4px}
+.ex2 textarea.fld{height:120px}
+.ex2 label{display:block;font:700 27px/1.25 var(--body);margin:6px 0 4px}
+.ex2 .tm{display:flex;gap:12px;margin:4px 0 8px}.ex2 .tm .btn{font-size:26px;padding:10px 24px}.ex2 .tm .btn.on{background:var(--Blue);border-color:var(--Blue);color:#fff}
+</style>
+<link rel="stylesheet" href="../../shared/webapp.css?v=2026-10-30">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M5 7h14"/><path d="m5 7-3 7a4 4 0 0 0 6 0Z"/><path d="m19 7-3 7a4 4 0 0 0 6 0Z"/><path d="M8 21h8"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+  <symbol id="i-wind" viewBox="0 0 24 24"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v14"/><path d="m5 12 7 7 7-7"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="16" height="10" rx="2"/><path d="M22 11v2"/><path d="M6 11v2"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 22v-6"/><path d="M12 16a5 5 0 0 0 5-5c0-1-.4-2-1-2.8A4 4 0 0 0 12 2a4 4 0 0 0-4 6.2A4.7 4.7 0 0 0 7 11a5 5 0 0 0 5 5Z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></symbol>
+  <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M14.1 4.6 9 3 3 5v16l6-2 5.1 1.6L21 19V3z"/><path d="M9 3v16M14 4.6v16"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M12 7c-2-2-6-1-6 4 0 5 3 10 6 10s6-5 6-10c0-5-4-6-6-4z"/><path d="M12 7c0-2 1-4 3-5"/></symbol>
+  <symbol id="i-vote" viewBox="0 0 24 24"><path d="M5 12h14v8H5z"/><path d="m8 12 4-9 4 9"/><path d="M9 16h6"/></symbol>
+</svg><div class="deck-viewport"><main class="deck-stage webapp anim-pics roomy" id="deckStage">
+
+<!-- 1 -->
+<section class="slide hero">
+<img class="hero-img" style="object-position:center 35%" src="img/capitol.jpg" alt="The U.S. Capitol dome silhouetted against a pink and purple sunrise sky, framed by bare tree branches">
+<div class="hero-scrim"></div>
+<div class="hero-text">
+<div class="hero-badge reveal"><b>M<em>08</em></b><span data-fill="module-title">Collaboration, Partnership and Sustainable Futures</span></div>
+<div class="title-k reveal d2">Lecture 22 · Reading: S&amp;M Chapter 20</div>
+<h1 class="reveal d2" style="font-size:100px"><em>Policy</em> and governance in sustainability</h1>
+<p class="hero-sub reveal d3" style="max-width:900px">Who makes the rules, who is affected, and how the rules keep up with a changing world.</p>
+<div class="goldline"></div>
+</div>
+<div class="photo-credit">Mark Wilson / Getty Images</div>
+</section>
+
+<!-- 2 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Module 8</span></div>
+<div class="content fill">
+<div class="k reveal">Module <span data-fill="module-num">8</span> · <span data-fill="module-title">Collaboration, Partnership and Sustainable Futures</span></div>
+<h2 class="reveal d2">Topics and what's <em>due</em></h2>
+<div class="m7">
+<div class="card accent reveal d3"><span class="tag">Lecture topics in this module</span>
+<ol class="m7-topics">
+<li class="now"><b>Lecture 22</b><span>Policy and governance in sustainability</span><i>Today</i></li>
+<li><b>Lecture 23</b><span>Sustainable futures and course recap</span></li>
+</ol>
+<p class="m7-also"><b>Also due in this module:</b> Final project presentation · Final project reflection and peer feedback · Course evaluation</p>
+</div>
+<div class="m7-due reveal d4">
+<span class="tag">Assignments due · mark these</span>
+<div class="m7-hi"><b>Final project presentation</b><span>Due with Lecture 22. See the requirements on the <a href="../final-project-video/" target="_blank" rel="noopener">final video page</a></span></div>
+<div class="m7-hi"><b>Reflection, peer feedback and course evaluation</b><span>Due with Lecture 23, Sustainable futures and course recap</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 3 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Key terms</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
+<h2 class="reveal d2">Key <em>terms</em> for today</h2>
+<div class="vocab eight reveal d3" data-vocab></div>
+</div>
+</section>
+
+<!-- 4 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Warm-up poll</span></div>
+<div class="content center">
+<div class="k reveal">Warm-up · make your best guess, we will check it soon</div>
+<h2 class="reveal d2" style="font-size:60px;max-width:1600px">Phoenix is hotter every summer. Which can do the <em>most</em> to protect people at scale?</h2>
+<div class="poll reveal d3" data-poll="warmup"><button class="opt" type="button"><b>A</b>Each person drinking more water</button><button class="opt" type="button"><b>B</b>A city policy that requires shade and cooling in public places</button><button class="opt" type="button"><b>C</b>Hoping for a cooler year</button><button class="opt" type="button"><b>D</b>Nothing, heat cannot be managed</button></div>
+<div class="status" data-poll-status="warmup"></div>
+</div>
+</section>
+
+<!-- 5 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Big ideas</span></div>
+<div class="content center">
+<div class="k reveal">Big ideas · from rules to results</div>
+<h2 class="reveal d2">Today's big <em>ideas</em></h2>
+<div class="grid g3 bigs reveal d3">
+<div class="card accent"><span class="ico"><svg aria-hidden="true"><use href="#i-scale"/></svg></span><span class="tag">1 · Policy tools</span><h3>How do governments steer choices?</h3><p>Rules, payments, penalties and persuasion each move people in a different way.</p></div>
+<div class="card green"><span class="ico green"><svg aria-hidden="true"><use href="#i-users"/></svg></span><span class="tag">2 · Stakeholders</span><h3>Who has a say?</h3><p>Everyone affected by a decision is a stakeholder, so fair policy starts by listing them.</p></div>
+<div class="card gold"><span class="ico gold"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span><span class="tag">3 · Adaptive governance</span><h3>How do rules keep up?</h3><p>Good governance watches the data and updates the rules when conditions change.</p></div>
+</div>
+<div class="take reveal d4"><b>Takeaway</b>Sustainability needs good policy, and good policy needs everyone at the table.</div>
+</div>
+</section>
+
+<!-- 6 -->
+<section class="slide" id="attendance">
+<div class="rail"><b>22</b><span>Attendance</span></div>
+<div class="content center">
+<div class="k reveal">Check in</div>
+<h2 class="reveal d2">Enter today's <em>code</em></h2>
+<p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
+<div class="reveal d3">
+<div class="signin">
+<input class="field" data-name placeholder="Your full name" autocomplete="name" maxlength="120">
+<input class="field" data-email type="email" placeholder="Email address" autocomplete="email" maxlength="120">
+</div>
+<div class="signin">
+<input class="field" id="code" placeholder="Code" maxlength="8" autocomplete="off" style="text-transform:uppercase;width:260px">
+<button class="btn" type="button" id="checkin">Check in</button>
+</div>
+<div class="status" id="checkin-status"></div>
+<p class="small mute" data-mode-note></p>
+</div>
+</div>
+</section>
+
+<!-- 7 -->
+<section class="slide" id="review">
+<div class="rail"><b>22</b><span>Review quiz</span></div>
+<div class="content center">
+<div class="k reveal">Review question · from the last lecture · pick one answer</div>
+<h2 class="reveal d2" style="font-size:60px;max-width:1600px">A city offers a <em>tax rebate</em> to people who install solar panels. Which government tool is that?</h2>
+<div class="poll reveal d3" data-poll="review" data-correct="1"><button class="opt" type="button"><b>A</b>Prescriptive regulation</button><button class="opt" type="button"><b>B</b>Payments</button><button class="opt" type="button"><b>C</b>Penalties</button><button class="opt" type="button"><b>D</b>Persuasion</button></div>
+<div class="status" data-poll-status="review"></div><div class="reveal d4" style="margin-top:20px"><button class="btn ghost" type="button" data-reveal="review">Show the answer</button></div>
+</div>
+</section>
+
+<!-- 8 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Why policy</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Setting the scene · S&amp;M Chapter 20</div>
+<h2 class="reveal d2" style="font-size:66px">Why choices need <em>policy</em></h2>
+<div class="two l reveal d3" style="grid-template-columns:900px 1fr">
+<figure class="fig pic"><img src="img/orbit-cng-bus.jpg" alt="A blue and white Tempe Orbit circulator bus parked at a stop" style="width:100%;height:100%;max-height:680px;object-fit:cover"><figcaption>A Tempe Orbit circulator bus.</figcaption></figure>
+<div class="side"><div class="mini">
+<div class="sc"><b>Last lecture</b>Habits, defaults and nudges shape personal choices.</div>
+<div class="sc gold"><b>The limit</b>One student cannot build a rail line, change a building code or protect a river alone. Those need public decisions.</div>
+<div class="rq" data-def><h3>Quick question: what is public policy?</h3><p class="think">Tap to check.</p><p class="ans-text">Government decisions, plans, laws and spending priorities that aim to solve a shared problem.</p></div>
+</div></div>
+</div>
+</div>
+</section>
+
+<!-- 9 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Who decides</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-map"/></svg></span>Big idea 1 · governance happens at many levels</div>
+<h2 class="reveal d2" style="font-size:68px">Who <em>decides</em>?</h2>
+<div class="c4 sm reveal d3">
+<div class="card accent"><span class="tag">Local</span><h3>City and county</h3><p>Zoning, shade, transit, trash pickup and local water rules. Phoenix and Tempe decide here.</p></div>
+<div class="card green"><span class="tag">State and tribal</span><h3>Arizona and tribal nations</h3><p>State water law, utility rules and tribal governments that manage their own lands and water.</p></div>
+<div class="card sky"><span class="tag">National</span><h3>Federal agencies</h3><p>Clean air and clean water standards, public land and national energy policy.</p></div>
+<div class="card gold"><span class="tag">International</span><h3>Agreements</h3><p>Treaties and agreements on shared problems, like climate change and the Colorado River.</p></div>
+</div>
+<div class="rq reveal d4" data-def style="margin-top:22px"><h3>Quick question: what is governance?</h3><p class="think">Tap to check.</p><p class="ans-text">The whole system of decision-making and rules that communities and organizations use to direct public affairs.</p></div>
+</div>
+</section>
+
+<!-- 10 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Policy tools</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-vote"/></svg></span>Big idea 1 · policy tools</div>
+<h2 class="reveal d2" style="font-size:66px">Four tools to <em>steer</em> choices</h2>
+<div class="c4 sm reveal d3">
+<div class="card accent"><span class="tag">1 · Rules</span><h3>Prescriptive regulation</h3><p>A mandatory standard. Example: legal limits on exhaust from factories.</p></div>
+<div class="card green"><span class="tag">2 · Payments</span><h3>Incentives</h3><p>Money that rewards a good choice. Example: a rebate for installing solar panels.</p></div>
+<div class="card gold"><span class="tag">3 · Penalties</span><h3>Fines and fees</h3><p>A cost for causing harm. Example: a fine for dumping waste.</p></div>
+<div class="card sky"><span class="tag">4 · Persuasion</span><h3>Information</h3><p>Messages that change minds. Example: a public heat safety campaign.</p></div>
+</div>
+<div class="take reveal d4" style="margin-top:22px"><b>Key insight</b>Most real policies mix tools. A rule sets the floor, a payment helps people meet it, and a campaign explains why.</div>
+</div>
+</section>
+
+<!-- 11 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Policy cycle</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Big idea 1 · how a policy is made</div>
+<h2 class="reveal d2" style="font-size:66px">The <em>policy cycle</em> never really ends</h2>
+<div class="dia tall reveal d3"><svg viewBox="0 0 1600 430" role="img" aria-label="Five stages in a row with arrows: problem, options, decision, action, review"><defs><marker id="ar11" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2b2b2b"/></marker></defs>
+<rect width="1600" height="430" fill="#f7f5ef"/>
+<g fill="none" stroke="#2b2b2b" stroke-width="7" marker-end="url(#ar11)"><path d="M260 140H350"/><path d="M570 140H660"/><path d="M880 140H970"/><path d="M1190 140H1280"/></g>
+<g stroke="#2b2b2b" stroke-width="4"><circle cx="150" cy="140" r="100" fill="#0d7397"/><circle cx="460" cy="140" r="100" fill="#2e7d5b"/><circle cx="770" cy="140" r="100" fill="#C4851C"/><circle cx="1080" cy="140" r="100" fill="#42a8bf"/><circle cx="1390" cy="140" r="100" fill="#75a29f"/></g>
+<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="34"><text x="150" y="130">1</text><text x="150" y="172">Problem</text><text x="460" y="130">2</text><text x="460" y="172">Options</text><text x="770" y="130">3</text><text x="770" y="172">Decision</text><text x="1080" y="130">4</text><text x="1080" y="172">Action</text><text x="1390" y="130">5</text><text x="1390" y="172">Review</text></g>
+<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#2b2b2b" text-anchor="middle" font-size="26"><text x="150" y="300">Name the issue</text><text x="150" y="332">and who is hurt</text><text x="460" y="300">Compare tools</text><text x="460" y="332">and costs</text><text x="770" y="300">Leaders vote</text><text x="770" y="332">or agencies rule</text><text x="1080" y="300">Agencies and</text><text x="1080" y="332">people carry it out</text><text x="1390" y="300">Check the data,</text><text x="1390" y="332">then adjust</text></g>
+</svg></div>
+<div class="take reveal d4" style="margin-top:22px"><b>Key insight</b>Review feeds back into step 1. A policy that is never checked can keep failing for years.</div>
+</div>
+</section>
+
+<!-- 12 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Stakeholders</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 2 · stakeholders</div>
+<h2 class="reveal d2" style="font-size:68px">Who is a <em>stakeholder</em>?</h2>
+<div class="two l reveal d3" style="grid-template-columns:960px 1fr">
+<div class="dia" style="padding:10px"><svg viewBox="0 0 1000 640" role="img" aria-label="A decision in the center linked to residents, businesses, government agencies and community groups"><defs><marker id="ar12" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2b2b2b"/></marker></defs>
+<rect width="1000" height="640" fill="#f7f5ef"/>
+<g fill="none" stroke="#2b2b2b" stroke-width="7" marker-start="url(#ar12)" marker-end="url(#ar12)"><path d="M410 255 295 195"/><path d="M590 255 705 195"/><path d="M410 385 295 445"/><path d="M590 385 705 445"/></g>
+<g stroke="#2b2b2b" stroke-width="4"><circle cx="500" cy="320" r="120" fill="#0d7397"/><circle cx="210" cy="150" r="105" fill="#2e7d5b"/><circle cx="790" cy="150" r="105" fill="#C4851C"/><circle cx="210" cy="490" r="105" fill="#42a8bf"/><circle cx="790" cy="490" r="105" fill="#75a29f"/></g>
+<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="34"><text x="500" y="312">A policy</text><text x="500" y="354">decision</text></g>
+<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="28"><text x="210" y="158">Residents</text><text x="790" y="158">Businesses</text><text x="210" y="482">Government</text><text x="210" y="516">agencies</text><text x="790" y="482">Community</text><text x="790" y="516">groups</text></g>
+</svg></div>
+<div class="side"><div class="mini">
+<div class="sc"><b>Residents</b>People who live, work or breathe in the area.</div>
+<div class="sc gold"><b>Businesses</b>Owners and workers who pay costs or gain from the rule.</div>
+<div class="sc sky"><b>Agencies</b>The staff who write, carry out and enforce the rule.</div>
+<div class="sc green"><b>Community groups</b>Nonprofits, tribes and neighborhood groups that speak for those with less power.</div>
+</div></div>
+</div>
+</div>
+</section>
+
+<!-- 13 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Stakeholder analysis</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Big idea 2 · stakeholder analysis</div>
+<h2 class="reveal d2" style="font-size:66px">Three questions for <em>every</em> stakeholder</h2>
+<div class="grid g3 reveal d3" style="flex:1">
+<div class="card accent"><span class="tag">1</span><h3>What do they gain or lose?</h3><p>List the benefits and costs for each group, including costs that are easy to miss.</p></div>
+<div class="card green"><span class="tag">2</span><h3>How much power do they have?</h3><p>Some groups vote, fund or enforce. Others have little say unless someone invites them.</p></div>
+<div class="card gold"><span class="tag">3</span><h3>Who is missing?</h3><p>Ask who is not in the room. Fair policy hears from people who bear the risk but hold less power.</p></div>
+</div>
+<div class="take reveal d4" style="margin-top:22px"><b>Final project link</b>Use these three questions to choose stakeholders for your solution.</div>
+</div>
+</section>
+
+<!-- 14 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Case: Phoenix heat</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-flame"/></svg></span>Case · a city responds to extreme heat</div>
+<h2 class="reveal d2" style="font-size:66px">Phoenix treats heat as a <em>public policy</em> issue</h2>
+<div class="c4 sm reveal d3">
+<div class="card accent"><span class="tag">Organize</span><h3>A heat office</h3><p>In 2021 Phoenix created an Office of Heat Response and Mitigation to plan for extreme heat.</p></div>
+<div class="card green"><span class="tag">Protect</span><h3>Cooling and shade</h3><p>Cooling centers, shade structures and cool pavement pilots reach the places people wait and walk.</p></div>
+<div class="card sky"><span class="tag">Persuade</span><h3>Heat safety messages</h3><p>Public campaigns teach people to spot heat illness and plan outdoor time.</p></div>
+<div class="card gold"><span class="tag">Stakeholders</span><h3>Who bears the risk?</h3><p>Outdoor workers, older adults, unhoused neighbors and renters without air conditioning face the most danger.</p></div>
+</div>
+<p class="src reveal d4">City details are from public City of Phoenix information. Check them against current city sources.</p>
+</div>
+</section>
+
+<!-- 15 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Adaptive governance</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Big idea 3 · rules that keep learning</div>
+<h2 class="reveal d2" style="font-size:66px"><em>Adaptive governance</em></h2>
+<div class="claim reveal d3" style="background:var(--Blue);color:#fff;border-radius:18px;padding:22px 34px;font:400 38px/1.25 var(--display);margin-bottom:22px">A flexible, learning-focused way of governing that updates rules and plans as new environmental data arrives.</div>
+<div class="c4 sm reveal d3" style="grid-template-columns:1fr 1fr 1fr">
+<div class="card accent"><span class="tag">1</span><h3>Monitor</h3><p>Collect real data, like river flow, reservoir levels or street temperatures.</p></div>
+<div class="card green"><span class="tag">2</span><h3>Learn</h3><p>Ask what the data says about whether the rule is working.</p></div>
+<div class="card gold"><span class="tag">3</span><h3>Adjust</h3><p>Change the rule or plan on a set schedule, not only after a crisis.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 16 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Case: water</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-drop"/></svg></span>Case · governing a shared water supply</div>
+<h2 class="reveal d2" style="font-size:66px">Arizona water: <em>rules</em> that adapt</h2>
+<div class="c4 sm reveal d3">
+<div class="card accent"><span class="tag">State law</span><h3>Groundwater Management Act</h3><p>Passed in 1980. The Phoenix area became an Active Management Area with limits on pumping groundwater.</p></div>
+<div class="card green"><span class="tag">Planning rule</span><h3>Assured water supply</h3><p>New neighborhoods in the area must show a 100-year water supply before building.</p></div>
+<div class="card sky"><span class="tag">Colorado River</span><h3>Cuts follow Lake Mead</h3><p>Shortage levels are tied to the lake's water level, so cuts grow as the lake drops.</p></div>
+<div class="card gold"><span class="tag">Stakeholders</span><h3>Many seats at the table</h3><p>States, tribes, cities, farms and businesses all negotiate shares of the river.</p></div>
+</div>
+<p class="src reveal d4">Summaries are from public Arizona Department of Water Resources and Bureau of Reclamation information. Check dates and numbers before quoting them.</p>
+</div>
+</section>
+
+<!-- 17 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Fair policy</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 2 · policy and fairness</div>
+<h2 class="reveal d2" style="font-size:66px">Good policy is <em>fair</em> policy</h2>
+<table class="tbl reveal d3"><thead><tr><th style="width:50%">Policy trap</th><th>Better practice</th></tr></thead><tbody>
+<tr><td><b>Left out.</b> The people most affected never see the draft.</td><td><b>Invite them early.</b> Hold meetings where and when residents can come.</td></tr>
+<tr><td><b>Hidden costs.</b> A fee hits low-income households hardest.</td><td><b>Check who pays.</b> Pair fees with rebates or sliding scales.</td></tr>
+<tr><td><b>Set and forget.</b> No one measures results.</td><td><b>Build in review.</b> Name a measure, an owner and a date to check.</td></tr>
+</tbody></table>
+<div class="rq reveal d4" data-def style="margin-top:22px"><h3>Quick question: why list stakeholders before choosing a policy tool?</h3><p class="think">Tap to check.</p><p class="ans-text">The best tool depends on who is affected and who holds the power. A fee that works for a company may hurt a family.</p></div>
+</div>
+</section>
+
+<!-- 18 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Your final project</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-check"/></svg></span>S&amp;M Chapter 20 · from ideas to action</div>
+<h2 class="reveal d2" style="font-size:68px">What can <em>I</em> do?</h2>
+<div class="c4 sm reveal d3">
+<div class="card accent"><span class="tag">1</span><h3>Name the policy</h3><p>Which law, rule or budget would help your solution work at scale?</p></div>
+<div class="card gold"><span class="tag">2</span><h3>Pick a tool</h3><p>Would a rule, a payment, a penalty or persuasion fit best?</p></div>
+<div class="card green"><span class="tag">3</span><h3>List stakeholders</h3><p>Name who gains, who pays and who needs a voice.</p></div>
+<div class="card sky"><span class="tag">4</span><h3>Take part</h3><p>Vote, speak at public comment and join local groups that shape rules.</p></div>
+</div>
+</div>
+</section>
+
+<!-- 19 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Exit poll</span></div>
+<div class="content center">
+<div class="k reveal">Exit poll · one answer</div>
+<h2 class="reveal d2" style="font-size:56px;max-width:1600px">A river agency sets water cuts based on this season's reservoir level. This is an example of what?</h2>
+<div class="poll reveal d3" data-poll="exit" data-correct="2"><button class="opt" type="button"><b>A</b>A fixed rule that never changes</button><button class="opt" type="button"><b>B</b>Persuasion</button><button class="opt" type="button"><b>C</b>Adaptive governance</button><button class="opt" type="button"><b>D</b>Greenwashing</button></div>
+<div class="status" data-poll-status="exit"></div>
+</div>
+</section>
+
+<!-- 20 -->
+<section class="slide hero">
+<img class="hero-img" style="object-position:center 35%" src="img/capitol.jpg" alt="The U.S. Capitol dome at sunrise" aria-hidden="true">
+<div class="hero-scrim"></div>
+<div class="hero-text" style="width:1140px">
+<div class="hero-badge reveal"><b>L<em>22</em></b><span>Policy and governance</span></div>
+<div class="title-k reveal d2">Takeaway</div>
+<p class="hero-lead reveal d3" style="font-size:52px">Good policy is made <em>with</em> people, and updated as the world changes.</p>
+<ol class="num reveal d3" style="font-size:30px">
+<li>Rules, payments, penalties and persuasion are the main policy tools.</li>
+<li>Stakeholders are everyone affected, so list them before you choose a tool.</li>
+<li>Adaptive governance watches the data and adjusts the rules.</li>
+</ol>
+<p class="reveal d4" style="font-size:26px;margin-top:18px">For your final project, name the policy, the tool and the stakeholders your solution needs.</p>
+</div>
+<div class="photo-credit">Mark Wilson / Getty Images</div>
+</section>
+
+</main></div>
+<script src="../../shared/deck.js?v=2026-11-03a"></script>
+<script type="module">
+import { connect } from '../../shared/live.js';
+import { loadSession, fill } from '../../shared/course.js';
+import { flipCard, wireFlips, wireReveals, esc, $, $$, say } from '../m5-l2-fews-nexus-energy/lecture.js?v=2026-10-21';
+
+const LECTURE = 'm8-s1';
+const icon = (i, tone = '', sm = 'sm') => `<span class="ico ${sm} ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`;
+
+/* === KEY TERMS === glossary terms for this lecture: the rules-and-policy terms plus adaptive governance */
+const KEY_TERMS = [['Institution', 'building', 'gold'], ['Governance', 'map', 'sky'], ['Property Rights', 'home', 'green'], ['Regulation', 'scale', 'sky'], ['Public Policy', 'vote', 'gold'], ['Stakeholder', 'users', 'green'], ['Adaptive Governance', 'cycle', 'gold']];
+function showTerms({ course }) {
+  const gloss = course.glossary.flatMap(g => g.terms);
+  $('[data-vocab]').innerHTML = KEY_TERMS.map(([name, i, tone]) => { const t = gloss.find(x => x.term === name); return flipCard({ term: t.term, definition: `<p>${esc(t.definition)}</p>`, example: t.example, significance: t.significance }, icon(i, tone)); }).join('');
+  wireFlips($('[data-vocab]'));
+}
+loadSession(LECTURE).then(d => { $$('.slide').forEach(s => fill(s, d)); showTerms(d); }).catch(() => {
+  $('[data-vocab]').innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>';
+});
+
+wireReveals();
+
+/* === ATTENDANCE, POLLS AND EXERCISE ANSWERS === */
+const live = await connect(LECTURE);
+const note = $('[data-mode-note]');
+if (live.mode === 'demo') note.textContent = 'Demo mode: check-ins and answers stay in this browser until Firebase is connected.';
+function showUser() { const u = live.user(); if (u) { $('[data-name]').value = u.name; $('[data-email]').value = u.email || ''; } }
+showUser();
+async function ensureUser(statusEl) { if (live.user()) return true; say(statusEl, 'Check in on the attendance slide first.', 'err'); return false; }
+$('#checkin').addEventListener('click', async () => {
+  const st = $('#checkin-status'); say(st, 'Checking in…');
+  try { await live.signIn($('[data-name]').value, $('[data-email]').value); await live.checkIn($('#code').value); say(st, `Checked in. Thanks, ${live.user().name}!`, 'ok'); showUser(); }
+  catch (e) { say(st, e.message, 'err'); }
+});
+$$('[data-poll]').forEach(poll => {
+  const id = poll.dataset.poll, st = $(`[data-poll-status="${id}"]`);
+  $$('.opt', poll).forEach((btn, i) => btn.addEventListener('click', async () => {
+    if (!await ensureUser(st)) return;
+    $$('.opt', poll).forEach(b => b.classList.toggle('picked', b === btn));
+    say(st, 'Sending…');
+    try { await live.vote(id, i); say(st, 'Answer recorded. You can change it until the poll closes.', 'ok'); }
+    catch (e) { say(st, e.message, 'err'); }
+  }));
+});
+$$('[data-reveal]').forEach(b => b.addEventListener('click', () => {
+  const poll = $(`[data-poll="${b.dataset.reveal}"]`);
+  const right = Number(poll.dataset.correct);
+  $$('.opt', poll).forEach((o, i) => { o.classList.toggle('right', i === right); o.classList.toggle('wrong', o.classList.contains('picked') && i !== right); });
+}));
+</script>
+</body>
+</html>

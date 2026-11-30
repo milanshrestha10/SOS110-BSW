@@ -488,21 +488,6 @@
      "id": "m7-s2"
     },
     {
-     "topic": "Institutional approach to sustainability",
-     "readings": "S&M Ch. 19",
-     "due": "Review Exercise 3: Systems Analysis for Sustainability",
-     "kind": "lecture",
-     "terms": [
-      "Institution",
-      "Governance",
-      "Property Rights",
-      "Regulation",
-      "Public Policy",
-      "Stakeholder"
-     ],
-     "id": "m7-s3"
-    },
-    {
      "topic": "Review Exercise 3: Systems analysis for sustainability",
      "readings": "",
      "due": "Review Exercise 3: Systems Analysis for Sustainability",
@@ -529,6 +514,10 @@
      "due": "Final project presentation",
      "kind": "lecture",
      "terms": [
+      "Institution",
+      "Governance",
+      "Property Rights",
+      "Regulation",
       "Public Policy",
       "Stakeholder",
       "Adaptive Governance"
