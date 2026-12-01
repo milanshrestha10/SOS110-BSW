@@ -4,7 +4,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lecture 22 Policy and governance · SOS110</title>
+<title>Lecture 22 Policy and Governance in Sustainability · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30c">
@@ -257,6 +257,58 @@ p,li{text-wrap:pretty}
 .m7-hi span{font-size:28px;line-height:1.3;color:#e6f1f4}
 .m7-hi a{color:var(--golden);font-weight:700}
 .m7-hi.prep{background:#2b2b2b}
+/* reference deck layouts (Milan's Lecture 22 PDF) */
+.card.bad{border-top:8px solid #8c1d40}
+.wu{display:grid;grid-template-columns:1fr 480px;gap:40px;flex:1;min-height:0;align-items:stretch}
+.wu .poll{grid-template-columns:1fr 1fr}
+.wu .fig img{width:100%;height:100%;max-height:600px;object-fit:cover;border-radius:14px}
+.flow3{display:grid;grid-template-columns:1fr 50px 1fr 50px 1fr;gap:10px;align-items:stretch}
+.flow3 .arr{align-self:center;text-align:center;font:400 46px var(--display);color:var(--accent)}
+.flow3 .card h3{font:400 38px/1.15 var(--display);margin:6px 0 10px}
+.big3{display:grid;grid-template-columns:repeat(3,1fr);gap:0;flex:1;min-height:0}
+.big3>div{padding:10px 40px;border-left:4px solid var(--golden)}.big3>div:first-child{border-left:0;padding-left:0}
+.big3 .n{display:block;font:400 110px/1 var(--display);color:var(--Sky)}
+.big3>div:nth-child(3) .n{color:var(--accent)}
+.big3 h3{font:700 44px/1.2 var(--display);margin:26px 0 20px}
+.big3 p{font-size:32px;line-height:1.4;color:var(--mute)}
+.chain{list-style:none;margin:0;padding:0;display:grid;gap:10px;flex:1;min-height:0;align-content:space-evenly}
+.chain li{display:grid;grid-template-columns:110px 1fr;align-items:center;border-bottom:2px solid var(--paper-2);padding:10px 0}
+.chain li b{font:400 54px var(--display);color:#8c1d40}
+.chain h3{font:700 40px/1.2 var(--body);margin:0 0 6px}.chain p{font-size:30px;margin:0;color:var(--mute)}
+.story{display:grid;grid-template-columns:1fr 640px;gap:44px;flex:1;min-height:0}
+.story .lead-p{font-size:34px;line-height:1.4;margin:0 0 26px}.story .lead-p em{color:var(--accent);font-style:normal}
+.story .fig img{width:100%;height:100%;max-height:660px;object-fit:cover;border-radius:14px}
+.nums{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.nums li{display:grid;grid-template-columns:70px 1fr;align-items:center;font-size:32px;line-height:1.3}
+.nums b,.push b{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#2b2b2b;color:#fff;font:700 28px var(--body)}
+.nums b.g,.push b.g{background:#2e7d5b}.nums b.o,.push b.o{background:var(--accent)}.push b.r{background:#b3452c}
+.lv4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;flex:1;min-height:0}
+.lv4 .card{display:flex;flex-direction:column}.lv4 .card h3{font:400 38px/1.15 var(--display);margin:4px 0 12px}.lv4 .card p{font-size:27px}
+.rows4{display:grid;gap:10px;align-content:start}
+.rows4 .hl{display:inline-block;justify-self:start;background:var(--golden);font:700 28px var(--body);padding:4px 14px;margin:0 0 6px}
+.rows4>div{border-bottom:2px solid var(--paper-2);padding:8px 0 14px}
+.rows4 h3{font:700 36px var(--body);margin:0 0 4px}.rows4 p{font-size:28px;margin:0;color:var(--mute)}
+.sq{display:grid;grid-template-columns:1fr 480px;gap:30px;flex:1;min-height:0;align-items:stretch}
+.qq.rq{margin:0;display:flex;flex-direction:column;justify-content:center;padding:30px 34px}
+.sq .qq.rq h3{font:400 40px/1.2 var(--display)}.sq .qq.rq h3 em{color:var(--accent);font-style:normal}.sq .qq.rq .ans-text{font-size:27px;line-height:1.4}
+.tbl3{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font:400 46px var(--display);border-bottom:4px solid var(--golden);padding-bottom:10px;margin-bottom:16px}
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.steps4>div{background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:20px 24px}
+.steps4 h3{font:400 40px var(--display);margin:0 0 8px}.steps4 h3 b{color:var(--accent);font-weight:400}.steps4 p{font-size:27px;margin:0}
+.insight{display:grid;grid-template-columns:1fr 420px;gap:24px;margin-top:22px;align-items:stretch}
+.insight .take{margin:0}.insight img{width:100%;height:190px;object-fit:cover;border-radius:14px}
+.push{list-style:none;margin:0;padding:0;display:grid;gap:18px;flex:1;min-height:0;align-content:stretch}
+.push li{display:grid;grid-template-columns:80px 460px 1fr;align-items:center;background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:16px 24px}
+.push h3{font:400 40px var(--display);margin:0}.push p{font-size:29px;margin:0;color:var(--mute)}
+.push.two-col{grid-template-columns:1fr 1fr;align-content:stretch}
+.push.two-col li{grid-template-columns:80px 1fr;grid-template-rows:auto auto;align-content:center}
+.push.two-col li b{grid-row:1/3}.push.two-col p{grid-column:2}
+.ag{display:grid;grid-template-columns:1fr 640px;gap:40px;flex:1;min-height:0}
+.oer{display:grid;grid-template-columns:200px 1fr;gap:20px 20px;margin:30px 0 0;align-items:baseline}
+.oer dt{font:700 40px var(--body);color:#8c1d40}.oer dd{margin:0;font-size:31px;line-height:1.35}
+.ag-r{display:grid;grid-template-rows:auto 1fr;gap:20px;min-height:0}
+.ag-r .card h3{font:400 38px var(--display);margin:4px 0 8px}
+.ag-r img{width:100%;height:100%;min-height:0;object-fit:contain}
 .photo-credit{position:absolute;right:24px;bottom:14px;font:600 16px var(--body);color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.75);z-index:3}
 .c4{display:grid;grid-template-columns:1fr 1fr;gap:20px;flex:1;min-height:0;align-content:stretch}
 .c4 .card{display:flex;flex-direction:column;justify-content:center}
@@ -318,9 +370,9 @@ p,li{text-wrap:pretty}
 <div class="hero-scrim"></div>
 <div class="hero-text">
 <div class="hero-badge reveal"><b>M<em>08</em></b><span data-fill="module-title">Collaboration, Partnership and Sustainable Futures</span></div>
-<div class="title-k reveal d2">Lecture 22 · Reading: S&amp;M Chapter 20</div>
-<h1 class="reveal d2" style="font-size:100px"><em>Policy</em> and governance in sustainability</h1>
-<p class="hero-sub reveal d3" style="max-width:900px">Who makes the rules, who is affected, and how the rules keep up with a changing world.</p>
+<div class="title-k reveal d2">Lecture 22 · Reading: S&amp;M Chapters 19 and 20</div>
+<h1 class="reveal d2" style="font-size:104px">Policy &amp; governance in <em>sustainability</em></h1>
+<p class="hero-sub reveal d3" style="max-width:900px">How rules, organizations and stakeholders turn good intentions into lasting change.</p>
 <div class="goldline"></div>
 </div>
 <div class="photo-credit">Mark Wilson / Getty Images</div>
@@ -331,19 +383,19 @@ p,li{text-wrap:pretty}
 <div class="rail"><b>22</b><span>Module 8</span></div>
 <div class="content fill">
 <div class="k reveal">Module <span data-fill="module-num">8</span> · <span data-fill="module-title">Collaboration, Partnership and Sustainable Futures</span></div>
-<h2 class="reveal d2">Topics and what's <em>due</em></h2>
+<h2 class="reveal d2">Upcoming <em>assignments</em></h2>
 <div class="m7">
 <div class="card accent reveal d3"><span class="tag">Lecture topics in this module</span>
 <ol class="m7-topics">
 <li class="now"><b>Lecture 22</b><span>Policy and governance in sustainability</span><i>Today</i></li>
 <li><b>Lecture 23</b><span>Sustainable futures and course recap</span></li>
 </ol>
-<p class="m7-also"><b>Also due in this module:</b> Final project presentation · Final project reflection and peer feedback · Course evaluation</p>
+<p class="m7-also"><b>Also due in this module:</b> Final project reflection and peer feedback</p>
 </div>
 <div class="m7-due reveal d4">
 <span class="tag">Assignments due · mark these</span>
-<div class="m7-hi"><b>Final project presentation</b><span>Due with Lecture 22. See the requirements on the <a href="../final-project-video/" target="_blank" rel="noopener">final video page</a></span></div>
-<div class="m7-hi"><b>Reflection, peer feedback and course evaluation</b><span>Due with Lecture 23, Sustainable futures and course recap</span></div>
+<div class="m7-hi"><b>Capstone · Final project presentation and 2+ comments</b><span>Presentation due with Lecture 22. Watch at least five classmates' videos and comment on 2 or more by Lecture 23. See the <a href="../final-project-video/" target="_blank" rel="noopener">final video page</a></span></div>
+<div class="m7-hi prep"><b>Course evaluation</b><span>Due with Lecture 23. You will have about 10 minutes to complete it in class.</span></div>
 </div>
 </div>
 </div>
@@ -354,19 +406,24 @@ p,li{text-wrap:pretty}
 <div class="rail"><b>22</b><span>Key terms</span></div>
 <div class="content fill">
 <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
-<h2 class="reveal d2">Key <em>terms</em> for today</h2>
-<div class="vocab eight reveal d3" data-vocab></div>
+<h2 class="reveal d2">Vocabulary for this <em>week</em></h2>
+<div class="vocab eight six reveal d3" data-vocab></div>
 </div>
 </section>
 
 <!-- 4 -->
 <section class="slide">
 <div class="rail"><b>22</b><span>Warm-up poll</span></div>
-<div class="content center">
+<div class="content fill">
 <div class="k reveal">Warm-up · make your best guess, we will check it soon</div>
-<h2 class="reveal d2" style="font-size:60px;max-width:1600px">Phoenix is hotter every summer. Which can do the <em>most</em> to protect people at scale?</h2>
-<div class="poll reveal d3" data-poll="warmup"><button class="opt" type="button"><b>A</b>Each person drinking more water</button><button class="opt" type="button"><b>B</b>A city policy that requires shade and cooling in public places</button><button class="opt" type="button"><b>C</b>Hoping for a cooler year</button><button class="opt" type="button"><b>D</b>Nothing, heat cannot be managed</button></div>
+<h2 class="reveal d2" style="font-size:60px;max-width:1600px">Which can do more to shrink a large university's <em>footprint</em>?</h2>
+<div class="wu reveal d3">
+<div>
+<div class="poll" data-poll="warmup"><button class="opt" type="button"><b>A</b>One student who recycles carefully</button><button class="opt" type="button"><b>B</b>The university changing its buying and building rules</button><button class="opt" type="button"><b>C</b>Ten students who turn off their lights</button><button class="opt" type="button"><b>D</b>Neither, a footprint cannot change</button></div>
 <div class="status" data-poll-status="warmup"></div>
+</div>
+<figure class="fig pic"><img src="img/warmup-asu-solar.jpg" alt="A solar panel canopy over a parking area on an ASU campus, with an ASU banner on a column"></figure>
+</div>
 </div>
 </section>
 
@@ -374,16 +431,16 @@ p,li{text-wrap:pretty}
 <section class="slide">
 <div class="rail"><b>22</b><span>Big ideas</span></div>
 <div class="content center">
-<div class="k reveal">Theme · today's logic chain in five steps</div>
-<h2 class="reveal d2" style="font-size:62px;max-width:1650px">Sustainability needs good policy, and good policy needs <em>everyone</em> at the table</h2>
-<div class="grid bigs reveal d3" style="grid-template-columns:repeat(5,1fr);gap:18px">
-<div class="card accent"><span class="tag">1 · The limit</span><h3 style="font-size:34px">Choices hit a limit</h3><p style="font-size:24px">One person cannot build a rail line or protect a river.</p></div>
-<div class="card green"><span class="tag">2 · The levels</span><h3 style="font-size:34px">Many levels decide</h3><p style="font-size:24px">Cities, states, tribes and nations share the rules.</p></div>
-<div class="card gold"><span class="tag">3 · The tools</span><h3 style="font-size:34px">Tools steer choices</h3><p style="font-size:24px">Rules, payments, penalties and persuasion.</p></div>
-<div class="card sky"><span class="tag">4 · The people</span><h3 style="font-size:34px">Everyone needs a voice</h3><p style="font-size:24px">Stakeholders are everyone affected, so list them first.</p></div>
-<div class="card accent"><span class="tag">5 · The update</span><h3 style="font-size:34px">Rules must adapt</h3><p style="font-size:24px">Watch the data and change the rules when it changes.</p></div>
+<div class="k reveal">Theme · three big ideas</div>
+<h2 class="reveal d2" style="font-size:62px;max-width:1650px">Sustainability needs <em>good policy</em>, and good policy needs <em>everyone</em> at the table</h2>
+<div class="flow3 reveal d3">
+<div class="card accent"><span class="ico"><svg aria-hidden="true"><use href="#i-scale"/></svg></span><span class="tag">1 · Policy tools</span><h3>How do governments steer choices?</h3><p>Rules, payments, penalties and persuasion each move people in a different way.</p></div>
+<span class="arr" aria-hidden="true">→</span>
+<div class="card green"><span class="ico green"><svg aria-hidden="true"><use href="#i-users"/></svg></span><span class="tag">2 · Stakeholders</span><h3>Who has a say?</h3><p>Everyone affected by a decision is a stakeholder, so fair policy starts by listing them.</p></div>
+<span class="arr" aria-hidden="true">→</span>
+<div class="card gold"><span class="ico gold"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span><span class="tag">3 · Adaptive governance</span><h3>How do rules keep up?</h3><p>Good governance watches the data and updates the rules when conditions change.</p></div>
 </div>
-<div class="take reveal d4"><b>Key takeaway</b>Good policy is made with people, and updated as the world changes.</div>
+<div class="take reveal d4"><b>Takeaway</b>Good policy is made with people and updated as the world changes.</div>
 </div>
 </section>
 
@@ -422,16 +479,23 @@ p,li{text-wrap:pretty}
 
 <!-- 8 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Anchor story</span></div>
+<div class="rail"><b>22</b><span>Stakeholders</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-sun"/></svg></span>Anchor story · a made-up story we will return to</div>
-<h2 class="reveal d2" style="font-size:66px">A bus stop in <em>July</em></h2>
-<div class="two l reveal d3" style="grid-template-columns:900px 1fr">
-<figure class="fig pic"><img src="img/orbit-cng-bus.jpg" alt="A blue and white Tempe Orbit circulator bus parked at a stop" style="width:100%;height:100%;max-height:680px;object-fit:cover"><figcaption>A Tempe Orbit circulator bus.</figcaption></figure>
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 2 · stakeholders</div>
+<h2 class="reveal d2" style="font-size:68px">Who is a <em>stakeholder</em>?</h2>
+<div class="two l reveal d3" style="grid-template-columns:960px 1fr">
+<div class="dia" style="padding:10px"><svg viewBox="0 0 1000 640" role="img" aria-label="A policy decision in the center linked to residents, businesses, government agencies and community groups"><defs><marker id="ar8" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2b2b2b"/></marker></defs>
+<rect width="1000" height="640" fill="#f7f5ef"/>
+<g fill="none" stroke="#2b2b2b" stroke-width="7" marker-start="url(#ar8)" marker-end="url(#ar8)"><path d="M410 255 295 195"/><path d="M590 255 705 195"/><path d="M410 385 295 445"/><path d="M590 385 705 445"/></g>
+<g stroke="#2b2b2b" stroke-width="4"><circle cx="500" cy="320" r="120" fill="#2b2b2b"/><circle cx="210" cy="150" r="105" fill="#C4851C"/><circle cx="790" cy="150" r="105" fill="#C4851C"/><circle cx="210" cy="490" r="105" fill="#C4851C"/><circle cx="790" cy="490" r="105" fill="#C4851C"/></g>
+<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="34"><text x="500" y="312">A policy</text><text x="500" y="354">decision</text></g>
+<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="28"><text x="210" y="158">Residents</text><text x="790" y="158">Businesses</text><text x="210" y="482">Government</text><text x="210" y="516">agencies</text><text x="790" y="482">Community</text><text x="790" y="516">groups</text></g>
+</svg></div>
 <div class="side"><div class="mini">
-<div class="sc"><b>The story</b>Ana is a first-year student. Every July afternoon she waits 20 minutes for the bus at a stop with no shade. The metal bench is too hot to sit on.</div>
-<div class="sc gold"><b>The limit</b>Ana can carry water and wear a hat. She cannot add shade, change the bus schedule or fund the stop. Someone else decides those things.</div>
-<div class="rq" data-def><h3>Quick question: who decides?</h3><p class="think">Tap to check.</p><p class="ans-text">A city council, a transit agency and a budget all decide. That is governance. We will follow Ana's stop through five steps.</p></div>
+<div class="sc"><b>Residents</b>People who live, work or breathe in the area.</div>
+<div class="sc"><b>Businesses</b>Owners and workers who pay costs or gain from the rule.</div>
+<div class="sc"><b>Agencies</b>The staff who write, carry out and enforce the rule.</div>
+<div class="sc"><b>Community groups</b>Nonprofits, tribes and neighborhood groups that speak for those with less power.</div>
 </div></div>
 </div>
 </div>
@@ -439,198 +503,330 @@ p,li{text-wrap:pretty}
 
 <!-- 9 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Who decides</span></div>
+<div class="rail"><b>22</b><span>Today's big ideas</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-map"/></svg></span>Step 2 · governance happens at many levels</div>
-<h2 class="reveal d2" style="font-size:68px">Who <em>decides</em>?</h2>
-<div class="c4 sm reveal d3">
-<div class="card accent"><span class="tag">Local</span><h3>City and county</h3><p>Zoning, shade, transit, trash pickup and local water rules. Phoenix and Tempe decide here.</p></div>
-<div class="card green"><span class="tag">State and tribal</span><h3>Arizona and tribal nations</h3><p>State water law, utility rules and tribal governments that manage their own lands and water.</p></div>
-<div class="card sky"><span class="tag">National</span><h3>Federal agencies</h3><p>Clean air and clean water standards, public land and national energy policy.</p></div>
-<div class="card gold"><span class="tag">International</span><h3>Agreements</h3><p>Treaties and agreements on shared problems, like climate change and the Colorado River.</p></div>
+<div class="k reveal">The institutional approach to sustainability</div>
+<h2 class="reveal d2">Today's big <em>ideas</em></h2>
+<div class="big3 reveal d3">
+<div><b class="n">01</b><h3>Organizations</h3><p>Groups pool resources and make decisions that affect many people.</p></div>
+<div><b class="n">02</b><h3>Inside and outside</h3><p>Employees can change an organization. Stakeholders can press it to act.</p></div>
+<div><b class="n">03</b><h3>Adaptive rules</h3><p>Institutions can learn and revise rules as conditions change.</p></div>
 </div>
-<div class="rq reveal d4" data-def style="margin-top:22px"><h3>Quick question: what is governance?</h3><p class="think">Tap to check.</p><p class="ans-text">The whole system of decision-making and rules that communities and organizations use to direct public affairs.</p></div>
+<div class="take reveal d4"><b>Takeaway</b>You do not need to be the boss to help change an organization, but rules do matter.</div>
 </div>
 </section>
 
 <!-- 10 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Policy tools</span></div>
+<div class="rail"><b>22</b><span>Logic chain</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-vote"/></svg></span>Step 3 · policy tools</div>
-<h2 class="reveal d2" style="font-size:66px">Four tools to <em>steer</em> choices</h2>
-<div class="c4 sm reveal d3">
-<div class="card accent"><span class="tag">1 · Rules</span><h3>Prescriptive regulation</h3><p>A mandatory standard. Example: legal limits on exhaust from factories.</p></div>
-<div class="card green"><span class="tag">2 · Payments</span><h3>Incentives</h3><p>Money that rewards a good choice. Example: a rebate for installing solar panels.</p></div>
-<div class="card gold"><span class="tag">3 · Penalties</span><h3>Fines and fees</h3><p>A cost for causing harm. Example: a fine for dumping waste.</p></div>
-<div class="card sky"><span class="tag">4 · Persuasion</span><h3>Information</h3><p>Messages that change minds. Example: a public heat safety campaign.</p></div>
-</div>
-<div class="take reveal d4" style="margin-top:22px"><b>Key insight</b>Most real policies mix tools. A rule sets the floor, a payment helps people meet it, and a campaign explains why.</div>
+<div class="k reveal">Logic chain · five steps we will follow today</div>
+<h2 class="reveal d2" style="font-size:64px"><em>Logic chain</em> of how institutional change can last</h2>
+<ol class="chain reveal d3">
+<li><b>01</b><div><h3>Rules shape individual choices</h3><p>Available infrastructure and routine decisions limit what one person can do.</p></div></li>
+<li><b>02</b><div><h3>Organizations can change conditions</h3><p>Shared budgets and purchasing power make larger changes possible.</p></div></li>
+<li><b>03</b><div><h3>Cooperation makes change possible</h3><p>Links across groups connect knowledge with influence.</p></div></li>
+<li><b>04</b><div><h3>Evidence and pressure support action</h3><p>A funded pilot provides evidence. Stakeholders can demand a response.</p></div></li>
+<li><b>05</b><div><h3>Learning keeps rules effective</h3><p>People monitor results and revise rules as conditions change.</p></div></li>
+</ol>
 </div>
 </section>
 
 <!-- 11 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Policy cycle</span></div>
+<div class="rail"><b>22</b><span>Anchor story</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Step 3 · how a policy is made</div>
-<h2 class="reveal d2" style="font-size:66px">The <em>policy cycle</em> never really ends</h2>
-<div class="dia tall reveal d3"><svg viewBox="0 0 1600 430" role="img" aria-label="Five stages in a row with arrows: problem, options, decision, action, review"><defs><marker id="ar11" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2b2b2b"/></marker></defs>
-<rect width="1600" height="430" fill="#f7f5ef"/>
-<g fill="none" stroke="#2b2b2b" stroke-width="7" marker-end="url(#ar11)"><path d="M260 140H350"/><path d="M570 140H660"/><path d="M880 140H970"/><path d="M1190 140H1280"/></g>
-<g stroke="#2b2b2b" stroke-width="4"><circle cx="150" cy="140" r="100" fill="#0d7397"/><circle cx="460" cy="140" r="100" fill="#2e7d5b"/><circle cx="770" cy="140" r="100" fill="#C4851C"/><circle cx="1080" cy="140" r="100" fill="#42a8bf"/><circle cx="1390" cy="140" r="100" fill="#75a29f"/></g>
-<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="34"><text x="150" y="130">1</text><text x="150" y="172">Problem</text><text x="460" y="130">2</text><text x="460" y="172">Options</text><text x="770" y="130">3</text><text x="770" y="172">Decision</text><text x="1080" y="130">4</text><text x="1080" y="172">Action</text><text x="1390" y="130">5</text><text x="1390" y="172">Review</text></g>
-<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#2b2b2b" text-anchor="middle" font-size="26"><text x="150" y="300">Name the issue</text><text x="150" y="332">and who is hurt</text><text x="460" y="300">Compare tools</text><text x="460" y="332">and costs</text><text x="770" y="300">Leaders vote</text><text x="770" y="332">or agencies rule</text><text x="1080" y="300">Agencies and</text><text x="1080" y="332">people carry it out</text><text x="1390" y="300">Check the data,</text><text x="1390" y="332">then adjust</text></g>
-</svg></div>
-<div class="take reveal d4" style="margin-top:22px"><b>Key insight</b>Review feeds back into step 1. A policy that is never checked can keep failing for years.</div>
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-sun"/></svg></span>Anchor story · a made-up case we will return to</div>
+<h2 class="reveal d2" style="font-size:66px">A delivery on a <em>115°F</em> day</h2>
+<div class="story reveal d3">
+<div>
+<p class="lead-p">A worker crosses exposed asphalt and notices delivery vehicles around the loading area. The worker cares about health and emissions but <em>cannot authorize shade structures or rewrite delivery contracts</em>.</p>
+<ol class="nums">
+<li><b>1</b>Heat and vehicle emissions affect everyone at the site.</li>
+<li><b class="g">2</b>The worker can change some habits, but the employer controls parking design and delivery contracts.</li>
+<li><b class="o">3</b>Who can change the condition for everyone?</li>
+</ol>
+</div>
+<figure class="fig pic"><img src="img/delivery-site.jpg" alt="An illustrated desert workplace with a hot, unshaded parking lot, a delivery truck at the loading door and a worker walking across the asphalt"></figure>
+</div>
 </div>
 </section>
 
 <!-- 12 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Stakeholders</span></div>
+<div class="rail"><b>22</b><span>Structural ceiling</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Step 4 · stakeholders</div>
-<h2 class="reveal d2" style="font-size:68px">Who is a <em>stakeholder</em>?</h2>
-<div class="two l reveal d3" style="grid-template-columns:960px 1fr">
-<div class="dia" style="padding:10px"><svg viewBox="0 0 1000 640" role="img" aria-label="A decision in the center linked to residents, businesses, government agencies and community groups"><defs><marker id="ar12" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2b2b2b"/></marker></defs>
-<rect width="1000" height="640" fill="#f7f5ef"/>
-<g fill="none" stroke="#2b2b2b" stroke-width="7" marker-start="url(#ar12)" marker-end="url(#ar12)"><path d="M410 255 295 195"/><path d="M590 255 705 195"/><path d="M410 385 295 445"/><path d="M590 385 705 445"/></g>
-<g stroke="#2b2b2b" stroke-width="4"><circle cx="500" cy="320" r="120" fill="#0d7397"/><circle cx="210" cy="150" r="105" fill="#2e7d5b"/><circle cx="790" cy="150" r="105" fill="#C4851C"/><circle cx="210" cy="490" r="105" fill="#42a8bf"/><circle cx="790" cy="490" r="105" fill="#75a29f"/></g>
-<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="34"><text x="500" y="312">A policy</text><text x="500" y="354">decision</text></g>
-<g font-family="PT Serif,Georgia,serif" font-weight="700" fill="#fff" text-anchor="middle" font-size="28"><text x="210" y="158">Residents</text><text x="790" y="158">Businesses</text><text x="210" y="482">Government</text><text x="210" y="516">agencies</text><text x="790" y="482">Community</text><text x="790" y="516">groups</text></g>
-</svg></div>
+<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Logic 1 of 5 · rules shape individual choices, which hit a limit</div>
+<h2 class="reveal d2" style="font-size:66px">Why individual choices hit a <em>structural ceiling</em></h2>
+<div class="two l reveal d3" style="grid-template-columns:620px 1fr">
 <div class="side"><div class="mini">
-<div class="sc"><b>Residents</b>People who live, work or breathe in the area.</div>
-<div class="sc gold"><b>Businesses</b>Owners and workers who pay costs or gain from the rule.</div>
-<div class="sc sky"><b>Agencies</b>The staff who write, carry out and enforce the rule.</div>
-<div class="sc green"><b>Community groups</b>Nonprofits, tribes and neighborhood groups that speak for those with less power.</div>
+<div class="sc"><b>Takeaway</b>Last lecture: habits, defaults and nudges shape personal choices.</div>
+<div class="sc gold"><b>Key idea</b>The limit: even a motivated student cannot build a light-rail line, rewrite a building code or decarbonize a hospital supply chain alone.</div>
+<div class="rq" data-def><h3>Quick question: what decides if you can commute without a car?</h3><p class="think">Tap to check.</p><p class="ans-text">Transit boards, zoning rules and campus shuttles help decide which trips are realistic and affordable.</p></div>
 </div></div>
+<figure class="fig pic"><img src="img/transit-street.jpg" alt="An illustrated desert street with light rail, a bus stop, bike lanes, shade trees and solar-roofed buildings" style="width:100%;height:100%;max-height:640px;object-fit:contain;background:#fff"></figure>
 </div>
 </div>
 </section>
 
 <!-- 13 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Stakeholder analysis</span></div>
+<div class="rail"><b>22</b><span>Who decides</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Step 4 · stakeholder analysis</div>
-<h2 class="reveal d2" style="font-size:66px">Three questions for <em>every</em> stakeholder</h2>
-<div class="grid g3 reveal d3" style="flex:1">
-<div class="card accent"><span class="tag">1</span><h3>What do they gain or lose?</h3><p>List the benefits and costs for each group, including costs that are easy to miss.</p></div>
-<div class="card green"><span class="tag">2</span><h3>How much power do they have?</h3><p>Some groups vote, fund or enforce. Others have little say unless someone invites them.</p></div>
-<div class="card gold"><span class="tag">3</span><h3>Who is missing?</h3><p>Ask who is not in the room. Fair policy hears from people who bear the risk but hold less power.</p></div>
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-map"/></svg></span>Big idea 1 · governance happens at many levels</div>
+<h2 class="reveal d2" style="font-size:68px">Who <em>decides</em>?</h2>
+<div class="sc reveal d3" style="font-size:30px;margin-bottom:20px"><b>Governance</b>The whole system of decision-making and rules that communities and organizations use to direct public affairs.</div>
+<div class="lv4 reveal d3">
+<div class="card accent"><span class="tag">1 · Local</span><h3>City and county</h3><p>Zoning, shade, transit, trash pickup and local water rules. Phoenix and Tempe decide here.</p></div>
+<div class="card bad"><span class="tag">2 · State and tribal</span><h3>Arizona and tribal nations</h3><p>State water law, utility rules and tribal governments that manage their own lands and water.</p></div>
+<div class="card gold"><span class="tag">3 · National</span><h3>Federal agencies</h3><p>Clean air and clean water standards, public land and national energy policy.</p></div>
+<div class="card sky"><span class="tag">4 · International</span><h3>Agreements</h3><p>Treaties and agreements on shared problems, like climate change and the Colorado River.</p></div>
 </div>
-<div class="take reveal d4" style="margin-top:22px"><b>Final project link</b>Use these three questions to choose stakeholders for your solution.</div>
-</div>
-</section>
-
-<!-- 17 -->
-<section class="slide">
-<div class="rail"><b>22</b><span>Fair policy</span></div>
-<div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Step 4 · policy and fairness</div>
-<h2 class="reveal d2" style="font-size:66px">Good policy is <em>fair</em> policy</h2>
-<table class="tbl reveal d3"><thead><tr><th style="width:50%">Policy trap</th><th>Better practice</th></tr></thead><tbody>
-<tr><td><b>Left out.</b> The people most affected never see the draft.</td><td><b>Invite them early.</b> Hold meetings where and when residents can come.</td></tr>
-<tr><td><b>Hidden costs.</b> A fee hits low-income households hardest.</td><td><b>Check who pays.</b> Pair fees with rebates or sliding scales.</td></tr>
-<tr><td><b>Set and forget.</b> No one measures results.</td><td><b>Build in review.</b> Name a measure, an owner and a date to check.</td></tr>
-</tbody></table>
-<div class="rq reveal d4" data-def style="margin-top:22px"><h3>Quick question: why list stakeholders before choosing a policy tool?</h3><p class="think">Tap to check.</p><p class="ans-text">The best tool depends on who is affected and who holds the power. A fee that works for a company may hurt a family.</p></div>
 </div>
 </section>
 
 <!-- 14 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Case: Phoenix heat</span></div>
+<div class="rail"><b>22</b><span>Organizations</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-flame"/></svg></span>Anchor story revisited · a city responds to extreme heat</div>
-<h2 class="reveal d2" style="font-size:66px">Phoenix treats heat as a <em>public policy</em> issue</h2>
-<div class="c4 sm reveal d3">
-<div class="card accent"><span class="tag">Organize</span><h3>A heat office</h3><p>In 2021 Phoenix created an Office of Heat Response and Mitigation to plan for extreme heat.</p></div>
-<div class="card green"><span class="tag">Protect</span><h3>Cooling and shade</h3><p>Cooling centers, shade structures and cool pavement pilots reach the places people wait and walk.</p></div>
-<div class="card sky"><span class="tag">Persuade</span><h3>Heat safety messages</h3><p>Public campaigns teach people to spot heat illness and plan outdoor time.</p></div>
-<div class="card gold"><span class="tag">Stakeholders</span><h3>Who bears the risk?</h3><p>Outdoor workers, older adults, unhoused neighbors and renters without air conditioning face the most danger.</p></div>
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Logic 2 of 5 · organizations can change conditions</div>
+<h2 class="reveal d2" style="font-size:66px">Organizations <em>multiply</em> the effect</h2>
+<div class="two l reveal d3" style="grid-template-columns:620px 1fr">
+<figure class="fig pic"><img src="img/shared-standards.jpg" alt="A large field of solar panels on a campus" style="width:100%;height:100%;max-height:600px;object-fit:cover"><figcaption>Shared standards</figcaption></figure>
+<div class="rows4">
+<p class="hl">One decision can change thousands of choices</p>
+<div><h3>Pool resources</h3><p>Combine budgets, skills and buying power.</p></div>
+<div><h3>Keep memory</h3><p>Policies and procedures outlast staff turnover.</p></div>
+<div><h3>Reduce effort</h3><p>A shared buying standard replaces repeated research.</p></div>
+<div><h3>Amplify voice</h3><p>Coalitions carry more weight than lone consumers.</p></div>
 </div>
-<p class="src reveal d4">City details are from public City of Phoenix information. Check them against current city sources.</p>
+</div>
+<p class="src reveal d4">Buying power example: U.S. universities, school districts, hospitals and city governments together spend more than $1.5 trillion a year, according to the instructor's slides.</p>
 </div>
 </section>
 
 <!-- 15 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Adaptive governance</span></div>
+<div class="rail"><b>22</b><span>Social capital</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Step 5 · rules that keep learning</div>
-<h2 class="reveal d2" style="font-size:66px"><em>Adaptive governance</em></h2>
-<div class="claim reveal d3" style="background:var(--Blue);color:#fff;border-radius:18px;padding:22px 34px;font:400 38px/1.25 var(--display);margin-bottom:22px">A flexible, learning-focused way of governing that updates rules and plans as new environmental data arrives.</div>
-<div class="c4 sm reveal d3" style="grid-template-columns:1fr 1fr 1fr">
-<div class="card accent"><span class="tag">1</span><h3>Monitor</h3><p>Collect real data, like river flow, reservoir levels or street temperatures.</p></div>
-<div class="card green"><span class="tag">2</span><h3>Learn</h3><p>Ask what the data says about whether the rule is working.</p></div>
-<div class="card gold"><span class="tag">3</span><h3>Adjust</h3><p>Change the rule or plan on a set schedule, not only after a crisis.</p></div>
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Logic 3 of 5 · S&amp;M 19.1 · how are we connected?</div>
+<h2 class="reveal d2" style="font-size:68px"><em>Social capital</em> lets groups act together</h2>
+<div class="sq reveal d3">
+<div class="c4 sm">
+<div class="card accent"><span class="tag">Inside a group</span><h3>Bonding capital</h3><p>Tight trust among similar people, like your dorm floor or a club. It builds loyalty.</p></div>
+<div class="card accent"><span class="tag">Across groups</span><h3>Bridging capital</h3><p>Links between different majors, neighborhoods or sectors. It is essential for complex problems.</p></div>
+<div class="card accent"><span class="tag">The commons</span><h3>Rules beat collapse</h3><p>Without shared rules, people drain open resources like aquifers and fisheries.</p></div>
+<div class="card accent"><span class="tag">Elinor Ostrom</span><h3>Communities can manage</h3><p>Her research showed local groups avoid collapse with clear boundaries, monitoring and fair penalties.</p></div>
+</div>
+<div class="qq rq" data-def><h3>Quick question: why does <em>bridging</em> matter on campus?</h3><p class="think">Tap to check.</p><p class="ans-text">A nursing student flags heat risk, an engineer designs a shaded bus stop, and a business student models the cost. Each sees only part of the answer.</p></div>
 </div>
 </div>
 </section>
 
 <!-- 16 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Case: water</span></div>
+<div class="rail"><b>22</b><span>Four sectors</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-drop"/></svg></span>Step 5 · governing a shared water supply</div>
-<h2 class="reveal d2" style="font-size:66px">Arizona water: <em>rules</em> that adapt</h2>
-<div class="c4 sm reveal d3">
-<div class="card accent"><span class="tag">State law</span><h3>Groundwater Management Act</h3><p>Passed in 1980. The Phoenix area became an Active Management Area with limits on pumping groundwater.</p></div>
-<div class="card green"><span class="tag">Planning rule</span><h3>Assured water supply</h3><p>New neighborhoods in the area must show a 100-year water supply before building.</p></div>
-<div class="card sky"><span class="tag">Colorado River</span><h3>Cuts follow Lake Mead</h3><p>Shortage levels are tied to the lake's water level, so cuts grow as the lake drops.</p></div>
-<div class="card gold"><span class="tag">Stakeholders</span><h3>Many seats at the table</h3><p>States, tribes, cities, farms and businesses all negotiate shares of the river.</p></div>
+<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>Logic 3 of 5 · organizations change conditions in different sectors and levels</div>
+<h2 class="reveal d2" style="font-size:66px">Four <em>sectors</em> in a sustainable transition</h2>
+<div class="two l reveal d3" style="grid-template-columns:1000px 1fr">
+<figure class="fig pic"><img src="img/four-sectors.jpg" alt="An illustrated desert town with a university, hospital, shops, a community garden and a market" style="width:100%;height:100%;max-height:620px;object-fit:contain;background:#fff"></figure>
+<div class="side"><div class="mini">
+<div class="sc"><b>Anchor institutions</b>Universities, hospitals and schools invest locally.</div>
+<div class="sc gold"><b>Businesses</b>Supply chains, product design and investment.</div>
+<div class="sc sky"><b>Civil society</b>Nonprofits and NGOs advocate and monitor.</div>
+<div class="sc green"><b>Peer and civic groups</b>Professional, labor and faith groups mobilize people.</div>
+</div></div>
 </div>
-<p class="src reveal d4">Summaries are from public Arizona Department of Water Resources and Bureau of Reclamation information. Check dates and numbers before quoting them.</p>
+</div>
+</section>
+
+<!-- 17 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Change from inside</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Logic 3 of 5 · cooperation makes change possible</div>
+<h2 class="reveal d2" style="font-size:68px">You do not need to be the <em>CEO</em></h2>
+<div class="lv4 reveal d3">
+<div class="card sky"><span class="tag">Step 1</span><h3>Build a green team</h3><p>A team across facilities, finance, HR and frontline staff earns trust and shares the work.</p></div>
+<div class="card sky"><span class="tag">Step 2</span><h3>Speak their language</h3><p>Frame it as cost savings, risk reduction, keeping talent or patient and student health.</p></div>
+<div class="card sky"><span class="tag">Step 3</span><h3>Start with a pilot</h3><p>Try six months in one building. Gather real savings data before asking for more.</p></div>
+<div class="card sky"><span class="tag">Step 4</span><h3>Make it the default</h3><p>Double-sided printing, plant-forward catering and green buying checklists work without asking.</p></div>
+</div>
+<div class="sc sky reveal d4" style="font-size:30px;margin-top:22px"><b>Definition</b>Intrapreneurs: employees, nurses, engineers, teachers and students who drive change from within.</div>
 </div>
 </section>
 
 <!-- 18 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Your final project</span></div>
+<div class="rail"><b>22</b><span>Triple bottom line</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-check"/></svg></span>S&amp;M Chapter 20 · from ideas to action</div>
-<h2 class="reveal d2" style="font-size:68px">What can <em>I</em> do?</h2>
-<div class="c4 sm reveal d3">
-<div class="card accent"><span class="tag">1</span><h3>Name the policy</h3><p>Which law, rule or budget would help your solution work at scale?</p></div>
-<div class="card gold"><span class="tag">2</span><h3>Pick a tool</h3><p>Would a rule, a payment, a penalty or persuasion fit best?</p></div>
-<div class="card green"><span class="tag">3</span><h3>List stakeholders</h3><p>Name who gains, who pays and who needs a voice.</p></div>
-<div class="card sky"><span class="tag">4</span><h3>Take part</h3><p>Vote, speak at public comment and join local groups that shape rules.</p></div>
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-trend"/></svg></span>Organizational strategy and accountability · S&amp;M 19.3</div>
+<h2 class="reveal d2" style="font-size:66px">From compliance to the <em>triple bottom line</em></h2>
+<div class="tbl3 reveal d3"><span>People</span><span>Planet</span><span>Prosperity</span></div>
+<div class="steps4 reveal d3">
+<div><h3><b>1</b> Audit</h3><p>Measure carbon, water and waste</p></div>
+<div><h3><b>2</b> Goals</h3><p>Set science-based targets and an owner</p></div>
+<div><h3><b>3</b> Redesign</h3><p>Rework suppliers, fleets and energy use</p></div>
+<div><h3><b>4</b> Report</h3><p>Publish results with a standard format</p></div>
+</div>
+<div class="insight reveal d4">
+<div class="take"><b>Key insight</b>Scope 3 includes value-chain emissions, such as suppliers, travel and product use. Accountability extends beyond on-site operations.</div>
+<img src="img/tbl-strategy.jpg" alt="A hand drawing icons of wind turbines, solar panels, gears and a light bulb on a green background">
 </div>
 </div>
 </section>
 
 <!-- 19 -->
 <section class="slide">
-<div class="rail"><b>22</b><span>Exit poll</span></div>
-<div class="content center">
-<div class="k reveal">Exit poll · one answer</div>
-<h2 class="reveal d2" style="font-size:56px;max-width:1600px">A river agency sets water cuts based on this season's reservoir level. This is an example of what?</h2>
-<div class="poll reveal d3" data-poll="exit" data-correct="2"><button class="opt" type="button"><b>A</b>A fixed rule that never changes</button><button class="opt" type="button"><b>B</b>Persuasion</button><button class="opt" type="button"><b>C</b>Adaptive governance</button><button class="opt" type="button"><b>D</b>Greenwashing</button></div>
-<div class="status" data-poll-status="exit"></div>
+<div class="rail"><b>22</b><span>Greenwashing</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-alert"/></svg></span>A claim needs a clear scope and evidence</div>
+<h2 class="reveal d2" style="font-size:66px"><em>Greenwashing</em> or real change?</h2>
+<div class="sq reveal d3">
+<table class="tbl"><thead><tr><th style="width:50%">✕ Red flags</th><th>✓ Signs of the real thing</th></tr></thead><tbody>
+<tr><td><b>Vague buzzwords.</b> Labels like "all-natural" with no numbers.</td><td><b>Third-party checks.</b> Independent audits such as B Corp, LEED, Energy Star or Fair Trade.</td></tr>
+<tr><td><b>Hidden trade-offs.</b> One recyclable cap, toxic waste ignored.</td><td><b>Full life-cycle data.</b> Total water, carbon, labor and waste, shared openly.</td></tr>
+<tr><td><b>Distant pledges.</b> "Net zero by 2050" while lobbying against rules today.</td><td><b>Near-term targets.</b> Verified 2030 milestones backed by budgets.</td></tr>
+</tbody></table>
+<div class="qq rq" data-def><h3>Quick question: what is a certified <em>B Corporation</em>?</h3><p class="think">Tap to check.</p><p class="ans-text">A company that changes its legal charter to balance profit with purpose, and is scored on workers, community, customers and the environment.</p></div>
+</div>
 </div>
 </section>
 
 <!-- 20 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Exercise 1</span></div>
+<div class="content center">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Class Exercise 22 · Exercise 1 · about 5 minutes</div>
+<h2 class="reveal d2" style="font-size:66px">Audit an <em>organization</em> in your field</h2>
+<p class="lead reveal d3" style="max-width:1400px">Pick an organization tied to your major or career. Find one rule that locks in an unsustainable result, then propose one change.</p>
+<div class="reveal d4" style="margin-top:36px"><a class="btn" style="text-decoration:none;display:inline-block" href="../m8-l1-exercises/#3" target="_blank" rel="noopener">Open Class Exercise 22</a></div>
+</div>
+</section>
+
+<!-- 21 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Case: ASU</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Logic 4 of 5 · evidence and pressure support action · ASU as an example</div>
+<h2 class="reveal d2" style="font-size:66px">ASU as an <em>institutional</em> laboratory</h2>
+<div class="c4 sm reveal d3">
+<div class="card accent"><span class="tag">Charter</span><h3>Responsibility to the community</h3><p>ASU's charter commits it to take fundamental responsibility for the economic, social, cultural and overall health of the communities it serves.</p></div>
+<div class="card accent"><span class="tag">Operations</span><h3>Energy, waste and buildings</h3><p>Large solar arrays, campus zero waste sorting, green building standards and sustainable food buying.</p></div>
+<div class="card accent"><span class="tag">Students</span><h3>Student-led change</h3><p>Student government, campus sustainability groups and student-voted fees have helped fund solar, bike co-ops, hydration stations and gardens.</p></div>
+<div class="card accent"><span class="tag">Milestone</span><h3>Carbon neutral buildings</h3><p>ASU reports carbon neutrality for Scope 1 and 2 building emissions in 2019, ahead of its original 2025 goal.</p></div>
+</div>
+<p class="src reveal d4">Facts from the instructor's slides. Check the numbers against ASU sources.</p>
+</div>
+</section>
+
+<!-- 22 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Change from outside</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-volume"/></svg></span>Logic 4 of 5 · evidence and pressure support action</div>
+<h2 class="reveal d2" style="font-size:66px">When reform is <em>resisted</em>, stakeholders push</h2>
+<ol class="push reveal d3">
+<li><b>1</b><h3>Investors and divestment</h3><p>Pension funds and endowments file resolutions demanding climate disclosure or sell fossil fuel holdings.</p></li>
+<li><b class="g">2</b><h3>Boycotts and buycotts</h3><p>Boycotts withhold spending from harmful brands. Buycotts reward verified sustainable ones.</p></li>
+<li><b class="o">3</b><h3>Watchdogs and scorecards</h3><p>Independent groups publish public rankings that expose deforestation or labor abuse.</p></li>
+<li><b class="r">4</b><h3>Coalitions and lawsuits</h3><p>Neighborhoods organize hearings, media campaigns and justice lawsuits to block polluting facilities.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- 23 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Exercise 2</span></div>
+<div class="content center">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Class Exercise 22 · Exercise 2 · about 6 minutes · teams</div>
+<h2 class="reveal d2" style="font-size:66px">Inside or outside: a <em>Phoenix employer</em></h2>
+<p class="lead reveal d3" style="max-width:1400px">Back to our anchor story. Team A pitches from inside the company. Team B builds a campaign from outside.</p>
+<div class="reveal d4" style="margin-top:36px"><a class="btn" style="text-decoration:none;display:inline-block" href="../m8-l1-exercises/#4" target="_blank" rel="noopener">Open Class Exercise 22</a></div>
+</div>
+</section>
+
+<!-- 24 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Adaptive governance</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Logic 5 of 5 · learning keeps rules effective</div>
+<h2 class="reveal d2" style="font-size:66px"><em>Adaptive governance</em> and leadership</h2>
+<div class="ag reveal d3">
+<div>
+<div class="sc" style="font:400 36px/1.3 var(--display);border-left-width:10px">A flexible, learning-focused way of governing that updates rules and plans as new environmental data arrives.</div>
+<dl class="oer">
+<dt>Observe</dt><dd>Track environmental and social conditions.</dd>
+<dt>Evaluate</dt><dd>Compare results with agreed goals.</dd>
+<dt>Revise</dt><dd>Update rules with the people affected.</dd>
+</dl>
+</div>
+<div class="ag-r">
+<div class="card accent"><span class="tag">Example</span><h3>Colorado River water</h3><p>Seasonal water amounts adjust to snowpack and reservoir levels, not to old assumptions.</p></div>
+<img src="img/reservoir-valley.jpg" alt="An illustrated desert valley with a reservoir held behind a dam and a river flowing out below">
+</div>
+</div>
+</div>
+</section>
+
+<!-- 25 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Case: Phoenix heat</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-flame"/></svg></span>Anchor story revisited · a city responds to extreme heat</div>
+<h2 class="reveal d2" style="font-size:66px">Phoenix treats heat as a <em>public policy</em> issue</h2>
+<div class="c4 sm reveal d3">
+<div class="card gold"><span class="tag">Organize</span><h3>A heat office</h3><p>In 2021 Phoenix created an Office of Heat Response and Mitigation to plan for extreme heat.</p></div>
+<div class="card gold"><span class="tag">Protect</span><h3>Cooling and shade</h3><p>Cooling centers, shade structures and cool pavement pilots reach the places people wait and walk.</p></div>
+<div class="card gold"><span class="tag">Persuade</span><h3>Heat safety messages</h3><p>Public campaigns teach people to spot heat illness and plan outdoor time.</p></div>
+<div class="card gold"><span class="tag">Stakeholders</span><h3>Who bears the risk?</h3><p>Outdoor workers, older adults, unhoused neighbors and renters without air conditioning face the most danger.</p></div>
+</div>
+<p class="src reveal d4">City details are from public City of Phoenix information. Check them against current city sources.</p>
+</div>
+</section>
+
+<!-- 26 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>What can I do?</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-check"/></svg></span>S&amp;M 19.6 · from personal to institutional action</div>
+<h2 class="reveal d2" style="font-size:68px">What can <em>I</em> do?</h2>
+<ol class="push two-col reveal d3">
+<li><b>1</b><h3>Shape groups you already join</h3><p>Bring sustainability into engineering societies, business clubs, pre-health groups, teams and hall councils.</p></li>
+<li><b class="g">2</b><h3>Ask in interviews</h3><p>Ask employers about sustainability measures, heat safety and community commitments.</p></li>
+<li><b class="o">3</b><h3>Align money and voice</h3><p>Choose banks that avoid fossil expansion, back local businesses and speak at public comment sessions.</p></li>
+<li><b class="r">4</b><h3>Link to public policy</h3><p>Organizations do best when government sets fair ground rules for everyone.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- 27 -->
+<section class="slide">
+<div class="rail"><b>22</b><span>Exit poll</span></div>
+<div class="content center">
+<div class="k reveal">Exit poll · one answer</div>
+<h2 class="reveal d2" style="font-size:56px;max-width:1600px">A company calls a product "eco-friendly" with no numbers or certification. Which <em>red flag</em> is this?</h2>
+<div class="poll reveal d3" data-poll="exit" data-correct="1"><button class="opt" type="button"><b>A</b>A third-party certification</button><button class="opt" type="button"><b>B</b>A vague buzzword</button><button class="opt" type="button"><b>C</b>Full life-cycle data</button><button class="opt" type="button"><b>D</b>A near-term science-based target</button></div>
+<div class="status" data-poll-status="exit"></div>
+</div>
+</section>
+
+<!-- 28 -->
 <section class="slide hero">
-<img class="hero-img" style="object-position:center 35%" src="img/capitol.jpg" alt="The U.S. Capitol dome at sunrise" aria-hidden="true">
+<img class="hero-img" style="object-position:center 30%" src="img/solar-installer.jpg" alt="A worker in orange safety gear kneels on a roof to install solar panels" aria-hidden="true">
 <div class="hero-scrim"></div>
 <div class="hero-text" style="width:1140px">
-<div class="hero-badge reveal"><b>L<em>22</em></b><span>Policy and governance</span></div>
+<div class="hero-badge reveal"><b>L<em>22</em></b><span>Institutional approach</span></div>
 <div class="title-k reveal d2">Key takeaway</div>
-<p class="hero-lead reveal d3" style="font-size:52px">Good policy is made <em>with</em> people, and updated as the world changes.</p>
-<ol class="num reveal d3" style="font-size:27px">
-<li>Choices hit a limit, so we need public decisions.</li>
-<li>Many levels of government share the rules.</li>
-<li>Rules, payments, penalties and persuasion steer choices.</li>
-<li>Stakeholders are everyone affected, so list them first.</li>
-<li>Adaptive governance watches the data and updates the rules.</li>
+<p class="hero-lead reveal d3" style="font-size:52px">Organizations turn scattered intentions into <em>lasting change</em>.</p>
+<ol class="num reveal d3" style="font-size:30px">
+<li>Institutions are the laws, organizations and customs that shape how we use resources.</li>
+<li>Social capital and collective action overcome the tragedy of the commons.</li>
+<li>Change needs insiders and outsiders, guided by adaptive governance.</li>
 </ol>
-<p class="reveal d4" style="font-size:26px;margin-top:18px">For Ana’s bus stop, and for your final project: name the policy, the tool and the stakeholders.</p>
+<p class="reveal d4" style="font-size:26px;margin-top:18px">For your final project, name the institutions, rules, incentives and stakeholders your solution needs.</p>
 </div>
-<div class="photo-credit">Mark Wilson / Getty Images</div>
 </section>
 
 </main></div>
@@ -644,10 +840,16 @@ const LECTURE = 'm8-s1';
 const icon = (i, tone = '', sm = 'sm') => `<span class="ico ${sm} ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`;
 
 /* === KEY TERMS === glossary terms for this lecture: the rules-and-policy terms plus adaptive governance */
-const KEY_TERMS = [['Institution', 'building', 'gold'], ['Governance', 'map', 'sky'], ['Property Rights', 'home', 'green'], ['Regulation', 'scale', 'sky'], ['Public Policy', 'vote', 'gold'], ['Stakeholder', 'users', 'green'], ['Adaptive Governance', 'cycle', 'gold']];
+const KEY_TERMS = [
+  ['Institution', 'building', 'gold', 'The laws, organizations and customs that shape how we use resources.'],
+  ['Governance', 'map', 'sky', 'How a group makes, applies and enforces the rules and decisions it shares.'],
+  ['Property Rights', 'home', 'green', 'Rules that set who may use, earn from, sell or keep others out of a resource.'],
+  ['Stakeholder', 'users', 'gold', "Any person or group affected by an organization's choices, or able to affect them."],
+  ['Adaptive Governance', 'cycle', 'sky', 'A learning-focused way of governing that updates rules and plans as new environmental data arrives.'],
+  ['Sustainable Transition', 'trend', 'green', 'A long-term shift in society, technology and industry, such as buses, rail and bike lanes replacing car trips.']];
 function showTerms({ course }) {
   const gloss = course.glossary.flatMap(g => g.terms);
-  $('[data-vocab]').innerHTML = KEY_TERMS.map(([name, i, tone]) => { const t = gloss.find(x => x.term === name); return flipCard({ term: t.term, definition: `<p>${esc(t.definition)}</p>`, example: t.example, significance: t.significance }, icon(i, tone)); }).join('');
+  $('[data-vocab]').innerHTML = KEY_TERMS.map(([name, i, tone, def]) => { const t = gloss.find(x => x.term === name); return flipCard({ term: t.term, definition: `<p>${esc(def)}</p>`, example: t.example, significance: t.significance }, icon(i, tone)); }).join('');
   wireFlips($('[data-vocab]'));
 }
 loadSession(LECTURE).then(d => { $$('.slide').forEach(s => fill(s, d)); showTerms(d); }).catch(() => {
