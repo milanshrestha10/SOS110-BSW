@@ -272,6 +272,17 @@ p,li{text-wrap:pretty}
 .ex2 textarea.fld{height:120px}
 .ex2 label{display:block;font:700 27px/1.25 var(--body);margin:6px 0 4px}
 .ex2 .tm{display:flex;gap:12px;margin:4px 0 8px}.ex2 .tm .btn{font-size:26px;padding:10px 24px}.ex2 .tm .btn.on{background:var(--Blue);border-color:var(--Blue);color:#fff}
+.anc{display:grid;grid-template-columns:1fr 760px;gap:40px;flex:1;min-height:0}
+.anc .card p{font-size:30px;line-height:1.4;margin:0}
+.anc-l{display:grid;gap:22px;align-content:start}
+.anc .nums{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.anc .nums li{display:grid;grid-template-columns:64px 1fr;align-items:center;font-size:28px;line-height:1.35}
+.anc .nums b{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:#2b2b2b;color:#fff;font:700 26px var(--body)}
+.anc .nums b.g{background:#2e7d5b}.anc .nums b.o{background:var(--accent)}
+.anc-r{display:flex;flex-direction:column;gap:8px;min-height:0}
+.anc-r img{width:100%;height:330px;object-fit:cover;border-radius:14px}
+.anc-r label{font:700 28px/1.25 var(--body);margin-top:6px}
+.anc-r textarea.fld{width:100%;height:130px;font-size:27px;resize:none}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-10-30">
 </head>
@@ -348,11 +359,36 @@ p,li{text-wrap:pretty}
 </div>
 </section>
 
+<!-- ANCHOR STORY -->
+<section class="slide" id="anchor">
+<div class="rail"><b>22</b><span>Anchor story · Who decides?</span></div>
+<div class="content fill">
+<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-sun"/></svg></span>Anchor story · about 4 minutes · submit one answer each</div>
+<h2 class="reveal d2" style="font-size:62px">A delivery on a <em>115°F</em> day</h2>
+<div class="anc reveal d3">
+<div class="anc-l">
+<div class="card accent"><span class="tag">The scene · a made-up case</span><p>A large Phoenix health care or retail employer has heavy delivery emissions and unshaded parking lots. Outdoor workers and customers face 115°F heat.</p></div>
+<ol class="nums">
+<li><b>1</b><span><strong>The facts.</strong> Trucks idle at the loading area all day, and the asphalt lot has no shade.</span></li>
+<li><b class="g">2</b><span><strong>The link.</strong> Heat and vehicle emissions affect everyone at the site: workers, drivers and customers.</span></li>
+<li><b class="o">3</b><span><strong>The limit.</strong> A worker can change some habits, but the employer controls parking design and delivery contracts.</span></li>
+</ol>
+</div>
+<div class="anc-r">
+<img src="../m8-l1-policy-governance/img/delivery-site.jpg" alt="An illustrated desert workplace with a hot, unshaded parking lot, a delivery truck at the loading door and a worker walking across the asphalt">
+<label for="w-who">Who can change the condition for everyone? Name them and say why.</label>
+<textarea class="fld" id="w-who" maxlength="500" placeholder="Type your answer here."></textarea>
+<div class="go-row"><button class="btn" type="button" id="w-save">Submit</button><span class="status" id="w-status"></span></div>
+</div>
+</div>
+</div>
+</section>
+
 <!-- EXERCISE 1 -->
 <section class="slide" id="audit">
-  <div class="rail"><b>22</b><span>Exercise 1 of 2 · Audit</span></div>
+  <div class="rail"><b>22</b><span>Exercise 2 of 3 · Audit</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Exercise 1 of 2 · about 5 minutes · submit one answer each</div>
+    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Exercise 2 of 3 · about 5 minutes · submit one answer each</div>
     <h2 class="reveal d2" style="font-size:60px">Audit an <em>organization</em> in your field</h2>
     <div class="ex2 reveal d3">
       <div class="mini">
@@ -373,9 +409,9 @@ p,li{text-wrap:pretty}
 
 <!-- EXERCISE 2 -->
 <section class="slide" id="insideout">
-  <div class="rail"><b>22</b><span>Exercise 2 of 2 · Inside or outside</span></div>
+  <div class="rail"><b>22</b><span>Exercise 3 of 3 · Inside or outside</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 of 2 · about 6 minutes · submit your team's pitch</div>
+    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 3 of 3 · about 6 minutes · submit your team's pitch</div>
     <h2 class="reveal d2" style="font-size:58px">Inside or outside: a <em>Phoenix employer</em></h2>
     <div class="ex2 reveal d3">
       <div class="mini">
@@ -431,6 +467,16 @@ $('#checkin').addEventListener('click', async () => {
 });
 const words = v => v.trim().split(/\s+/).filter(Boolean).length;
 const val = id => $(id).value.trim();
+
+/* === SAVE: ANCHOR STORY === */
+$('#w-save').addEventListener('click', async () => {
+  const st = $('#w-status'), who = $('#w-who').value.trim();
+  if (words(who) < 3) { say(st, 'Write a short answer first.', 'err'); return; }
+  if (!await ensureUser(st)) return;
+  say(st, 'Sending…');
+  try { await live.saveSim('who-decides', { answer: who }); Deck.sent($('#w-save'), 'Submitted'); say(st, 'Submitted. Thanks!', 'ok'); }
+  catch (e) { say(st, e.message, 'err'); }
+});
 
 /* === SAVE: EXERCISES 1 AND 2 === */
 $('#a-save').addEventListener('click', async () => {
