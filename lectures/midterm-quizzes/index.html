@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mid-term quizzes · SOS110</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eeeae0;--card:#fff;--ink:#222;--mute:#555;--gold:#C4851C;--green:#2e7d5b;--red:#c42f2f;--line:#e6e1d4;--ease:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 20px/1.45 'Archivo Narrow','Helvetica Neue','Arial Narrow',Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:28px 18px 64px}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;margin:0}
+h1{font-size:44px;line-height:1.1}
+.kick{font:700 14px 'Archivo Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.lead{color:var(--mute);margin:10px 0 26px;font-size:21px}
+.group{font:700 14px 'Archivo Narrow',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:26px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.mods{display:grid;gap:12px}
+.mod{display:grid;grid-template-columns:1fr auto;gap:8px 18px;align-items:center}
+.mod h3{font-size:26px;line-height:1.2}
+.mod .meta{color:var(--mute);font-size:17px}
+.pips{display:flex;gap:6px;margin-top:6px}
+.pip{width:14px;height:14px;border-radius:50%;border:2px solid var(--gold)}
+.pip.used{background:var(--gold)}
+button{font:700 18px 'Archivo Narrow',sans-serif;border:0;border-radius:999px;padding:11px 24px;background:var(--red);color:#fff;cursor:pointer;transition:transform .16s var(--ease),background .16s var(--ease)}
+button:hover{background:#d3302f}button:active{transform:scale(.97)}
+button.quiet{background:transparent;color:var(--ink);border:2px solid var(--line)}
+button:disabled{background:#c9c4b6;color:#fff;cursor:not-allowed;transform:none}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0 22px}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .3s var(--ease)}
+.q{font:400 30px/1.25 'DM Serif Display',Georgia,serif;margin:6px 0 18px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:flex-start;text-align:left;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:14px 16px;font:400 20px/1.35 'Archivo Narrow',sans-serif;width:100%}
+.opt:hover{background:#faf8f2;border-color:var(--gold)}
+.opt b{flex:none;width:30px;height:30px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:16px}
+.opt.sel{border-color:var(--gold);background:#fbf3e2}
+.opt.right{border-color:var(--green);background:#e8f4ee}.opt.wrong{border-color:var(--red);background:#fbeaea}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:20px;gap:12px}
+.score{font:400 72px/1 'DM Serif Display',serif;color:var(--gold)}
+.rev{margin-top:14px;display:grid;gap:12px}
+.rev .card{padding:16px 18px}.rev .t{font-weight:700}
+.tag{display:inline-block;font:700 13px 'Archivo Narrow',sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:99px;padding:2px 10px;margin-right:8px}
+.tag.ok{background:#e8f4ee;color:var(--green)}.tag.no{background:#fbeaea;color:var(--red)}
+.why{color:var(--mute);font-size:18px;margin-top:6px}
+.hist{margin-top:10px;color:var(--mute);font-size:17px}
+.back{margin-bottom:14px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(max-width:560px){h1{font-size:34px}.q{font-size:25px}.mod{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="kick">SOS110 · Review</div>
+  <h1>Mid-term quizzes</h1>
+  <p class="lead">Each module has a bank of 40 questions that test whether you understand the ideas. Every attempt gives you 10 questions picked at random from the bank. You have 3 attempts per module, and your best score counts.</p>
+
+  <section id="home">
+    <div class="group">Mid-term 1 · Modules 1 to 3</div><div class="mods" id="g1"></div>
+    <div class="group">Mid-term 2 · Modules 4 to 6</div><div class="mods" id="g2"></div>
+  </section>
+
+  <section id="run" hidden>
+    <button class="quiet back" id="leave" type="button">← All modules</button>
+    <div class="card">
+      <div class="kick" id="rkick"></div>
+      <div class="bar"><i id="prog"></i></div>
+      <div id="qbox"></div>
+      <div class="nav"><button class="quiet" id="prev" type="button">Back</button><button id="next" type="button">Next</button></div>
+    </div>
+  </section>
+
+  <section id="done" hidden>
+    <button class="quiet back" id="home2" type="button">← All modules</button>
+    <div class="card">
+      <div class="kick" id="dkick"></div>
+      <div class="score" id="dscore"></div>
+      <p id="dmsg" style="color:var(--mute)"></p>
+      <div class="nav"><button id="again" type="button">Start another attempt</button></div>
+    </div>
+    <h2 style="margin:26px 0 4px;font-size:30px">Review your answers</h2>
+    <div class="rev" id="rev"></div>
+  </section>
+</main>
+
+<script src="q1.js"></script><script src="q2.js"></script><script src="q3.js"></script>
+<script src="q4.js"></script><script src="q5.js"></script><script src="q6.js"></script>
+<script>
+(function(){
+var TITLES={1:'Sustainability for Our Planet',2:'Why Do We Need Healthy Ecosystems?',3:'Societal Role in Maintaining Healthy Life-Supporting Systems',4:'Systems Dynamics in Sustainability',5:'Interconnected SETs and Sustainability Issues',6:'Complex Socio-economic Issues and Sustainable Innovations'};
+var PICK=10,MAX=3,KEY='sos110-midterm-quiz-v1';
+var $=function(i){return document.getElementById(i)};
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
+function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function mod(d,m){return d[m]||(d[m]={attempts:[],cur:null})}
+var cur=null; // {m, items:[{q,order,sel}], i}
+function show(id){['home','run','done'].forEach(function(s){$(s).hidden=s!==id});window.scrollTo(0,0)}
+function esc(s){return String(s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+
+function home(){
+  var d=load();$('g1').innerHTML='';$('g2').innerHTML='';
+  for(var m=1;m<=6;m++){
+    var md=mod(d,m),n=md.attempts.length+(md.cur?1:0),used=Math.min(n,MAX);
+    var best=md.attempts.reduce(function(b,a){return Math.max(b,a.score)},-1);
+    var pips='';for(var k=0;k<MAX;k++)pips+='<span class="pip'+(k<used?' used':'')+'"></span>';
+    var label=md.cur?'Resume attempt':(md.attempts.length>=MAX?'No attempts left':(md.attempts.length?'Start attempt '+(md.attempts.length+1):'Start'));
+    var el=document.createElement('div');el.className='card mod';
+    el.innerHTML='<div><h3>Module '+m+': '+esc(TITLES[m])+'</h3><div class="meta">'+(best>=0?'Best score '+best+' out of '+PICK+' · ':'')+md.attempts.length+' of '+MAX+' attempts finished</div><div class="pips" aria-hidden="true">'+pips+'</div></div><button data-m="'+m+'" '+(md.attempts.length>=MAX&&!md.cur?'disabled':'')+'>'+label+'</button>';
+    $(m<=3?'g1':'g2').appendChild(el);
+  }
+  [].forEach.call(document.querySelectorAll('#home button[data-m]'),function(b){b.onclick=function(){start(+b.dataset.m)}});
+  show('home');
+}
+function start(m){
+  var d=load(),md=mod(d,m);
+  if(!md.cur){
+    if(md.attempts.length>=MAX)return;
+    var bank=window.QB[m],ids=shuffle(bank.map(function(_,i){return i})).slice(0,PICK);
+    md.cur={items:ids.map(function(id){return{id:id,order:shuffle([0,1,2,3]),sel:-1}}),i:0};
+    save(d);
+  }
+  cur={m:m,items:md.cur.items,i:md.cur.i};render();show('run');
+}
+function persist(){var d=load(),md=mod(d,cur.m);md.cur={items:cur.items,i:cur.i};save(d)}
+function render(){
+  var it=cur.items[cur.i],q=window.QB[cur.m][it.id];
+  $('rkick').textContent='Module '+cur.m+' · Attempt '+(mod(load(),cur.m).attempts.length+1)+' of '+MAX+' · Question '+(cur.i+1)+' of '+PICK;
+  $('prog').style.width=((cur.i+1)/PICK*100)+'%';
+  var h='<div class="q">'+esc(q[0])+'</div><div class="opts">';
+  it.order.forEach(function(o,k){h+='<button type="button" class="opt'+(it.sel===k?' sel':'')+'" data-k="'+k+'"><b>'+'ABCD'[k]+'</b><span>'+esc(q[1][o])+'</span></button>'});
+  $('qbox').innerHTML=h+'</div>';
+  [].forEach.call(document.querySelectorAll('.opt'),function(b){b.onclick=function(){it.sel=+b.dataset.k;persist();render()}});
+  $('prev').disabled=cur.i===0;
+  $('next').textContent=cur.i===PICK-1?'Finish attempt':'Next';
+  $('next').disabled=it.sel<0;
+}
+$('prev').onclick=function(){if(cur.i>0){cur.i--;persist();render()}};
+$('next').onclick=function(){
+  if(cur.i<PICK-1){cur.i++;persist();render();return}
+  finish();
+};
+function finish(){
+  var score=0,rec=cur.items.map(function(it){var ok=window.QB[cur.m][it.id][1][it.order[it.sel]]&&it.order[it.sel]===0;if(ok)score++;return{id:it.id,order:it.order,sel:it.sel}});
+  var d=load(),md=mod(d,cur.m);md.attempts.push({score:score,items:rec});md.cur=null;save(d);
+  result(cur.m,md.attempts.length-1);
+}
+function result(m,idx){
+  var d=load(),md=mod(d,m),a=md.attempts[idx];cur={m:m};
+  $('dkick').textContent='Module '+m+' · Attempt '+(idx+1)+' of '+MAX;
+  $('dscore').textContent=a.score+' / '+PICK;
+  var left=MAX-md.attempts.length,best=md.attempts.reduce(function(b,x){return Math.max(b,x.score)},0);
+  $('dmsg').textContent='Best score so far: '+best+' out of '+PICK+'. '+(left>0?'You have '+left+' attempt'+(left>1?'s':'')+' left. Each one draws a fresh set of questions.':'You have used all '+MAX+' attempts.');
+  $('again').hidden=left<=0;$('again').onclick=function(){start(m)};
+  var h='';a.items.forEach(function(it,n){
+    var q=window.QB[m][it.id],ok=it.order[it.sel]===0;
+    h+='<div class="card"><div class="t"><span class="tag '+(ok?'ok':'no')+'">'+(ok?'Correct':'Not yet')+'</span>'+(n+1)+'. '+esc(q[0])+'</div>';
+    h+='<div class="opts" style="margin-top:10px">'+it.order.map(function(o,k){var c=o===0?' right':(k===it.sel?' wrong':'');return '<div class="opt'+c+'" style="cursor:default"><b>'+'ABCD'[k]+'</b><span>'+esc(q[1][o])+'</span></div>'}).join('')+'</div>';
+    h+='<div class="why">'+esc(q[2])+'</div></div>';
+  });
+  $('rev').innerHTML=h;show('done');
+}
+$('leave').onclick=home;$('home2').onclick=home;
+var p=new URLSearchParams(location.search).get('m');
+home();
+if(p&&TITLES[+p]){/* open the module list scrolled to that module */var b=document.querySelector('button[data-m="'+(+p)+'"]');if(b&&b.parentNode)b.parentNode.scrollIntoView()}
+})();
+</script>
+</body>
+</html>
