@@ -294,7 +294,7 @@
   <img class="hero-img" src="img/phoenix-edge.jpg" alt="Aerial view of new apartment buildings and homes under construction at the edge of open Sonoran Desert, with desert mountains behind">
   <div class="hero-scrim"></div>
   <div class="hero-text">
-    <div class="hero-badge reveal"><b>M<em>04</em></b><span data-fill="module-title">Systems Dynamics in Sustainability</span></div>
+    <div class="hero-badge reveal"><b>M<em>04</em></b><span data-fill="module-title">Earth Systems Dynamics and Biogeochemical Cycles</span></div>
     <div class="title-k reveal d2">Lecture 11 · S&amp;M Chapter 9</div>
     <h1 class="reveal d2">Geosphere, soil, and <em>land use</em></h1>
     <p class="hero-sub reveal d3">How the ground under our feet supports life, and how we change it.</p>
@@ -307,7 +307,7 @@
 <section class="slide">
   <div class="rail"><b>11</b><span>Module 4</span></div>
   <div class="content fill">
-    <div class="k reveal">Module <span data-fill="module-num">4</span> · <span data-fill="module-title">Systems Dynamics in Sustainability</span></div>
+    <div class="k reveal">Module <span data-fill="module-num">4</span> · <span data-fill="module-title">Earth Systems Dynamics and Biogeochemical Cycles</span></div>
     <h2 class="reveal d2">Where this module is <em>going</em></h2>
     <div class="glance">
       <div class="card accent reveal d3"><span class="tag">Learning objectives · by the end of Module 4 you can</span>
@@ -868,7 +868,7 @@
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, termList } from '../../shared/course.js';
 
 const LECTURE = 'm4-s1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -903,7 +903,7 @@ const KEY_TERMS = [
   ['Regeneration', 'sprout', 'green', 'Restoring land or soil so it can heal and support life again.', 'Cover crops and no-till farming rebuild healthy soil.'],
 ];
 function showTerms({ course }) {
-  const gloss = course.glossary.flatMap(g => g.terms);
+  const gloss = termList(course);
   const cards = KEY_TERMS.map(([term, i, tone, definition, example]) => {
     const g = gloss.find(x => x.term === term);
     const t = definition ? { term, definition, example } : { term, definition: g.definition, example: g.example };

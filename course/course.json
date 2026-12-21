@@ -8,7 +8,7 @@
   "Explore the social, economic, political, and cultural factors that influence sustainability and human-environmental wellbeing",
   "Evaluate and communicate sustainability-informed approaches to addressing contemporary environmental and societal challenges"
  ],
- "notes": "Session term lists are a draft mapping of the glossary onto the sessions; the fourth session of each module is the TA-led review session.",
+ "notes": "Glossary and module structure follow the SOS110 Course Vocabulary Glossary (updated Dec 20, 2026): seven modules, each with a big question and its glossary topics. Module 8 was merged into Module 7. Session ids are unchanged. Each session's terms list assigns glossary topics to class sessions; the fourth session of each module is the TA-led review session. Terms the glossary lists under (introduced) and (expanded) appear in the module where they are introduced and expanded. Per the glossary contents page, population terms sit in Module 3 and the climate terms in Module 5. supporting_terms holds older course terms that are not glossary topics; decks may still use them.",
  "modules": [
   {
    "module": 0,
@@ -31,7 +31,7 @@
   },
   {
    "module": 1,
-   "title": "Sustainability for Our Planet",
+   "title": "Our Planet and Sustainability Thinking",
    "glossary_module": 1,
    "objectives": [
     "Triple bottom line sustainability",
@@ -51,9 +51,9 @@
      "due": "Group division",
      "kind": "lecture",
      "terms": [
-      "Sustainability",
-      "Triple Bottom Line (TBL)",
-      "Sustainable Development Goals (SDGs)",
+      "Definitions and Dimensions of Sustainability",
+      "Triple Bottom Line",
+      "SDGs (Sustainable Development Goals)",
       "Wicked Problems"
      ],
      "id": "m1-s1"
@@ -64,10 +64,10 @@
      "due": "Short Survey 1",
      "kind": "lecture",
      "terms": [
+      "Earth as a System",
       "Intrinsic Value",
       "Utilitarian Value",
-      "Resilience",
-      "Tipping Point"
+      "Resilience"
      ],
      "id": "m1-s2"
     },
@@ -77,11 +77,12 @@
      "due": "Introduce yourself (video)",
      "kind": "lecture",
      "terms": [
+      "Economic Decisions",
       "Externality",
       "Trade-off",
       "Tragedy of the Commons",
       "Collective Action",
-      "Environmental Justice"
+      "Environmental Justice (introduced)"
      ],
      "id": "m1-s3"
     },
@@ -91,16 +92,17 @@
      "due": "Review Exercise practice",
      "kind": "review",
      "terms": [
-      "Socio-Ecological-Technological System (SETs)",
-      "Feedback Loop"
+      "SETs (Socio-Ecological-Technological Systems)",
+      "Feedback Loop (introduced)"
      ],
      "id": "m1-s4"
     }
-   ]
+   ],
+   "big_question": "What does it mean to sustain something, and how does the social-ecological-technological systems (SETs) framework guide us?"
   },
   {
    "module": 2,
-   "title": "Why Do We Need Healthy Ecosystems?",
+   "title": "Human Impacts on Ecosystems and Ecosystem Services",
    "glossary_module": 2,
    "objectives": [
     "Planetary boundaries and sustainability",
@@ -121,9 +123,10 @@
      "due": "",
      "kind": "lecture",
      "terms": [
-      "First Law of Thermodynamics",
-      "Second Law of Thermodynamics",
-      "Net Primary Productivity (NPP)",
+      "Ecosystems and Biomes",
+      "Thermodynamics Laws",
+      "Energy Flow and Productivity",
+      "Net Primary Production",
       "Food Web",
       "Trophic Cascade"
      ],
@@ -135,13 +138,9 @@
      "due": "WWYD 1 video",
      "kind": "lecture",
      "terms": [
-      "Biodiversity",
-      "Restoration Ecology",
-      "Rewilding",
+      "Biodiversity and Its Drivers",
       "Ecosystem Services",
-      "Provisioning Services",
-      "Regulating Services",
-      "Cultural Services"
+      "Restoring and Protecting Ecosystems"
      ],
      "id": "m2-s2"
     },
@@ -162,16 +161,17 @@
      "kind": "review",
      "terms": [
       "Planetary Boundaries",
-      "Demographic Transition",
-      "Ecological Footprint"
+      "Anthropogenic Impact",
+      "Conservation"
      ],
      "id": "m2-s4"
     }
-   ]
+   ],
+   "big_question": "How do human activities change ecosystems, and what do we lose when ecosystem services decline?"
   },
   {
    "module": 3,
-   "title": "Societal Role in Maintaining Healthy Life-Supporting Systems",
+   "title": "Healthy Life-Supporting Systems",
    "glossary_module": 3,
    "objectives": [
     "Life support from air, water, and land",
@@ -191,10 +191,10 @@
      "due": "",
      "kind": "lecture",
      "terms": [
-      "Life-support Systems",
-      "Demographic Transition Model (DTM)",
-      "Ecological Footprint",
-      "Carrying Capacity"
+      "Population Theories",
+      "Carrying Capacity",
+      "Demographic Transition",
+      "Ecological Footprint"
      ],
      "id": "m3-s1"
     },
@@ -217,9 +217,8 @@
      "due": "",
      "kind": "lecture",
      "terms": [
-      "Primary Pollutant",
-      "Secondary Pollutant",
-      "Ozone",
+      "Pollution Types",
+      "Ozone Types",
       "Acid Rain"
      ],
      "id": "m3-s3"
@@ -230,18 +229,17 @@
      "due": "Mid-term Test 1",
      "kind": "review",
      "terms": [
-      "Soil Erosion",
-      "Land Use Change",
-      "Conservation",
-      "Anthropogenic Impact"
+      "Air, Water, and Soil as Life-Support Systems",
+      "Soil Erosion"
      ],
      "id": "m3-s4"
     }
-   ]
+   ],
+   "big_question": "What keeps air, water, soil, and land healthy enough to support life, and how close are we to their limits?"
   },
   {
    "module": 4,
-   "title": "Systems Dynamics in Sustainability",
+   "title": "Earth Systems Dynamics and Biogeochemical Cycles",
    "glossary_module": 4,
    "objectives": [
     "System dynamics, causal loops and pressure points",
@@ -261,9 +259,9 @@
      "due": "",
      "kind": "lecture",
      "terms": [
-      "Open System",
-      "Closed System",
-      "Threshold"
+      "Systems Thinking",
+      "Threshold",
+      "Tipping Point"
      ],
      "id": "m4-s1"
     },
@@ -273,14 +271,11 @@
      "due": "WWYD 2 video",
      "kind": "lecture",
      "terms": [
-      "Stock",
-      "Flow",
-      "Positive Feedback Loop",
-      "Negative Feedback Loop",
+      "Stocks and Flows",
+      "Feedback Loops",
       "Leverage Point",
-      "Causal Loop Diagram (CLD)",
-      "System Dynamics",
-      "Tipping Point"
+      "Causal Loop Diagram",
+      "Systems Mapping"
      ],
      "id": "m4-s2"
     },
@@ -290,10 +285,9 @@
      "due": "",
      "kind": "lecture",
      "terms": [
-      "Mitigation",
-      "Adaptation",
-      "Adaptive Capacity",
-      "Precautionary Principle"
+      "Carbon Cycle",
+      "Nitrogen Cycle",
+      "Phosphorus Cycle"
      ],
      "id": "m4-s3"
     },
@@ -302,14 +296,22 @@
      "readings": "",
      "due": "Review Exercise 2: Biogeochemical Cycles and Human Impacts",
      "kind": "review",
-     "terms": [],
+     "terms": [
+      "Biogeochemical Cycle",
+      "Reservoir",
+      "Flux",
+      "Source",
+      "Sink",
+      "Residence Time"
+     ],
      "id": "m4-s4"
     }
-   ]
+   ],
+   "big_question": "How do energy and materials move through natural and human systems?"
   },
   {
    "module": 5,
-   "title": "Interconnected SETs and Sustainability Issues",
+   "title": "Complex Sustainability Challenges - 1",
    "glossary_module": 5,
    "objectives": [
     "Historical changes in food and energy systems",
@@ -330,9 +332,10 @@
      "due": "",
      "kind": "lecture",
      "terms": [
+      "Food Systems",
+      "Food Security and Sovereignty",
       "Agricultural Intensification",
-      "Food Security",
-      "Food Sovereignty"
+      "Regenerative Agriculture"
      ],
      "id": "m5-s1"
     },
@@ -342,10 +345,12 @@
      "due": "WWYD 3 video",
      "kind": "lecture",
      "terms": [
-      "Food-Energy-Water (FEW) Nexus",
+      "Food-Energy-Water Nexus",
       "Fossil Fuel",
       "Carbon Emissions",
-      "Energy Return on Investment (EROI)"
+      "Greenhouse Gases",
+      "Greenhouse Effect",
+      "Climate Drivers and Impacts"
      ],
      "id": "m5-s2"
     },
@@ -355,10 +360,10 @@
      "due": "",
      "kind": "lecture",
      "terms": [
+      "Decarbonization",
       "Renewable Energy",
       "Energy Transition",
-      "Energy Efficiency",
-      "Decarbonization"
+      "Energy Efficiency"
      ],
      "id": "m5-s3"
     },
@@ -369,18 +374,18 @@
      "kind": "review",
      "terms": [
       "Coupled Systems",
-      "Cascading Risk",
-      "Sustainability Trade-off",
-      "Anthropogenic Pressure",
-      "Systems Mapping"
+      "Mitigation",
+      "Adaptation",
+      "Adaptive Capacity"
      ],
      "id": "m5-s4"
     }
-   ]
+   ],
+   "big_question": "How do food, energy, water, and climate interconnect, and what trade-offs shape the solutions?"
   },
   {
    "module": 6,
-   "title": "Complex Socio-economic Issues and Sustainable Innovations",
+   "title": "Complex Sustainability Challenges - 2",
    "glossary_module": 6,
    "objectives": [
     "Reducing waste and implementing a circular economy",
@@ -430,7 +435,8 @@
       "Epidemiology",
       "Hazard",
       "Vulnerability",
-      "Risk"
+      "Risk",
+      "Cascading Risk"
      ],
      "id": "m6-s3"
     },
@@ -441,16 +447,18 @@
      "kind": "review",
      "terms": [
       "Environmental Equity",
-      "Environmental Justice",
+      "Distributive and Substantive Justice",
+      "Environmental Justice (expanded)",
       "Community Resilience"
      ],
      "id": "m6-s4"
     }
-   ]
+   ],
+   "big_question": "How do risk, health, and equity play out in communities, cities, and the economy, and how do we build resilience?"
   },
   {
    "module": 7,
-   "title": "Institutional Change for Sustainability",
+   "title": "Institutional Change and Leadership for Sustainability",
    "glossary_module": 7,
    "objectives": [
     "Indigenous sustainability and lessons",
@@ -461,7 +469,10 @@
    "assessments": [
     "InQuizitive 18, 19 and 20",
     "Quiz: Indigenous Sustainability",
-    "Review Exercise 3: Systems Analysis for Sustainability"
+    "Review Exercise 3: Systems Analysis for Sustainability",
+    "Final project presentation",
+    "Final project reflection and peer feedback",
+    "Course evaluation"
    ],
    "sessions": [
     {
@@ -471,7 +482,7 @@
      "kind": "lecture",
      "terms": [
       "Indigenous Knowledge",
-      "Traditional Ecological Knowledge (TEK)"
+      "Traditional Ecological Knowledge"
      ],
      "id": "m7-s1"
     },
@@ -482,8 +493,8 @@
      "kind": "lecture",
      "terms": [
       "Behavioral Economics",
-      "Incentive",
-      "Ecosystem Valuation"
+      "Ecosystem Valuation",
+      "Incentive"
      ],
      "id": "m7-s2"
     },
@@ -494,20 +505,7 @@
      "kind": "review",
      "terms": [],
      "id": "m7-s4"
-    }
-   ]
-  },
-  {
-   "module": 8,
-   "title": "Collaboration, Partnership and Sustainable Futures",
-   "glossary_module": 7,
-   "objectives": [],
-   "assessments": [
-    "Final project presentation",
-    "Final project reflection and peer feedback",
-    "Course evaluation"
-   ],
-   "sessions": [
+    },
     {
      "topic": "Policy and governance in sustainability",
      "readings": "S&M Ch. 20",
@@ -517,9 +515,10 @@
       "Institution",
       "Governance",
       "Property Rights",
+      "Regulation",
+      "Public Policy",
       "Stakeholder",
-      "Adaptive Governance",
-      "Sustainable Transition"
+      "Adaptive Governance"
      ],
      "id": "m8-s1"
     },
@@ -534,693 +533,935 @@
      ],
      "id": "m8-s2"
     }
-   ]
+   ],
+   "big_question": "How do societies decide and act, and what values and leadership make solutions work?"
   }
  ],
  "glossary": [
   {
    "module": 1,
-   "focus": "Foundations of sustainability, ethical choices, environmental policy, economic impacts, and system interactions.",
+   "title": "Our Planet and Sustainability Thinking",
+   "big_question": "What does it mean to sustain something, and how does the social-ecological-technological systems (SETs) framework guide us?",
    "terms": [
     {
-     "term": "Sustainability",
-     "definition": "Using natural resources in a way that meets current needs without exhausting them or preventing future generations from meeting their own needs.",
-     "example": "Harvesting timber at a rate that allows forests to naturally grow back.",
-     "significance": "Ensures humans can live well today while preserving a healthy planet for tomorrow."
+     "term": "Definitions and Dimensions of Sustainability",
+     "definition": "Meeting today's needs without exhausting natural resources or undermining the ability of future generations to meet theirs, balanced across environmental, social, and economic dimensions.",
+     "example": "Harvesting timber at a rate that lets a forest regrow while supporting local jobs and community well-being.",
+     "significance": "Provides the core lens for aligning human prosperity with the long-term health of the planet.",
+     "aliases": [
+      "Sustainability"
+     ]
     },
     {
-     "term": "Triple Bottom Line (TBL)",
-     "definition": "A framework that measures success using three areas: environmental protection (Planet), social well-being (People), and economic health (Prosperity).",
-     "example": "A company choosing packaging that cuts plastic waste, pays workers fair wages, and still turns a profit.",
-     "significance": "Encourages organizations to look beyond money and consider environmental and human impacts."
+     "term": "Triple Bottom Line",
+     "definition": "A decision-making framework that measures success across three areas: People (social well-being), Planet (environmental health), and Prosperity/Profit (economic viability).",
+     "example": "A company switching to recyclable packaging, paying fair wages, and maintaining steady business earnings.",
+     "significance": "Encourages organizations and communities to weigh human and environmental outcomes alongside financial results.",
+     "aliases": [
+      "Triple Bottom Line (TBL)"
+     ]
     },
     {
-     "term": "Sustainable Development Goals (SDGs)",
-     "definition": "A collection of 17 global goals created to tackle major global issues like poverty, climate change, clean water, and inequality.",
-     "example": "A city upgrading its water facilities to support the goal for clean water and sanitation.",
-     "significance": "Provides a shared global roadmap to improve human life and safeguard the planet."
+     "term": "SDGs (Sustainable Development Goals)",
+     "definition": "A set of 17 interconnected global goals aimed at ending poverty, protecting the environment, and promoting fair, healthy societies worldwide.",
+     "example": "A city upgrading clean water access and renewable power to align with global water and climate targets.",
+     "significance": "Gives governments, businesses, and communities a shared roadmap for tackling linked global challenges.",
+     "aliases": [
+      "Sustainable Development Goals (SDGs)"
+     ]
     },
     {
      "term": "Wicked Problems",
-     "definition": "Complex, interconnected problems that are difficult to solve because they have no simple answers, shifting requirements, and multiple conflicting perspectives.",
-     "example": "Addressing global climate change, which involves economics, energy, equity, and politics across all nations.",
-     "significance": "Reminds decision-makers that major sustainability challenges require flexible, ongoing, multi-faceted solutions."
+     "definition": "Complex, interconnected problems that have no single right answer because their causes are tangled, conditions keep shifting, and stakeholders hold competing values.",
+     "example": "Addressing fast fashion or climate change, where affordability, jobs, culture, and pollution all pull in different directions.",
+     "significance": "Shows why major sustainability issues require ongoing, collaborative, and adaptable approaches rather than one-time fixes."
+    },
+    {
+     "term": "Earth as a System",
+     "definition": "Viewing Earth as a single connected whole made of interacting air, water, land, and living systems where a change in one part ripples into others.",
+     "example": "Clearing large tropical forests altering local rainfall patterns, soil quality, and global air temperatures.",
+     "significance": "Reminds us that local human actions can have wide-reaching regional and global consequences."
+    },
+    {
+     "term": "Economic Decisions",
+     "definition": "Choices made by individuals, businesses, and governments about how to allocate limited money, time, labor, and natural resources among competing needs.",
+     "example": "A city deciding whether to spend its budget on widening highways or expanding electric public transit.",
+     "significance": "Shapes what gets produced, consumed, and protected—directly driving environmental and social outcomes."
     },
     {
      "term": "Externality",
-     "definition": "A side effect or consequence of an economic activity that affects people who were not involved in that activity, usually without financial compensation.",
-     "example": "Smoke from a factory causing breathing issues for local residents who receive no compensation.",
-     "significance": "Shows how costs are often passed on to the public or nature rather than paid by the polluter."
+     "definition": "An unintended cost or benefit of an economic activity that falls on people or ecosystems not involved in the transaction, without being reflected in the market price.",
+     "example": "Dye pollution from a textile factory harming a downstream town's drinking water while the clothing remains cheap at the store.",
+     "significance": "Explains why markets often overproduce polluting goods when hidden environmental and health costs are left unpaid."
     },
     {
      "term": "Trade-off",
-     "definition": "A compromise where giving up or reducing one option allows you to gain another.",
-     "example": "Using land to grow crops for biofuel instead of food crops.",
-     "significance": "Helps people weigh competing options when making environmental and economic choices."
+     "definition": "A situation where gaining one desired benefit requires giving up or reducing something else of value.",
+     "example": "Building a solar farm on desert land to cut carbon emissions while disturbing local wildlife habitat.",
+     "significance": "Highlights that sustainability choices rarely have zero downsides and require weighing competing priorities openly."
     },
     {
      "term": "Tragedy of the Commons",
-     "definition": "A situation where individuals freely use a shared public resource for their own benefit, ultimately overusing and ruining it for everyone.",
-     "example": "Overfishing in open oceans where no single country controls the water.",
-     "significance": "Highlights why shared resources require community rules or government guidelines to survive."
+     "definition": "A pattern where individuals act in their own short-term self-interest to use a shared, unregulated resource, eventually overusing and depleting it for everyone.",
+     "example": "Unregulated fishing fleets catching as many fish as possible in open waters until the fish population collapses.",
+     "significance": "Demonstrates why shared natural resources need clear rules, cooperation, or stewardship to survive."
     },
     {
      "term": "Collective Action",
-     "definition": "People or groups working together to address a shared problem or reach a common goal.",
-     "example": "Local farmers forming a cooperative to set fair groundwater pumping limits.",
-     "significance": "Proves that communities can protect shared natural resources by cooperating."
+     "definition": "People, communities, or organizations working together toward a shared goal that none of them could achieve alone.",
+     "example": "Farmers in a valley forming a shared water association to monitor pumping and keep their aquifer from running dry.",
+     "significance": "Shows that cooperation and shared agreements can protect common resources sustainably."
     },
     {
-     "term": "Environmental Justice",
-     "definition": "Fair treatment for all people, regardless of background or income, regarding how environmental policies are made and enforced.",
-     "example": "Stopping industrial dump sites from always being placed in low-income neighborhoods.",
-     "significance": "Ensures environmental burdens and benefits are shared fairly across society."
+     "term": "Environmental Justice (introduced)",
+     "definition": "The principle that all people—regardless of race, income, or background—deserve fair treatment, equal protection from environmental harm, and a voice in environmental decisions.",
+     "example": "Ensuring hazardous waste sites and polluting highways are not repeatedly placed in low-income neighborhoods.",
+     "significance": "Connects environmental protection directly to human rights, fairness, and community health."
     },
     {
      "term": "Intrinsic Value",
-     "definition": "The belief that living things and ecosystems have value simply by existing, regardless of whether they are useful to humans.",
-     "example": "Protecting a rare, non-edible wildflower just because it belongs in nature and it has value of its own.",
-     "significance": "Encourages human respect and care for nature beyond its material usefulness."
+     "definition": "The ethical view that living things, species, and natural places have value simply because they exist, regardless of whether they are useful to humans.",
+     "example": "Protecting an endangered desert wildflower purely because it has a right to exist in nature.",
+     "significance": "Broadens environmental care beyond human profit or convenience."
     },
     {
      "term": "Utilitarian Value",
-     "definition": "The value a natural resource has based on how useful it is for human needs or financial gain.",
-     "example": "Valuing a forest based on the dollar amount of lumber it can yield.",
-     "significance": "Reflects standard economic thinking where natural elements are viewed as practical resources."
+     "definition": "The value of a natural resource or ecosystem based on its practical usefulness to humans, such as food, materials, income, or recreation.",
+     "example": "Valuing a forest primarily for the lumber, shade, or tourism dollars it provides to people.",
+     "significance": "Reflects practical, human-centered reasoning that commonly guides budgets and resource planning."
     },
     {
-     "term": "Socio-Ecological-Technological System (SETs)",
-     "definition": "A way of viewing the world where people, nature, and technology are all closely linked and constantly affecting each other.",
-     "example": "A modern city where power grids (technology) rely on river flows (ecology) and power usage by residents (society).",
-     "significance": "Helps us understand modern environmental challenges that involve both human behavior and technology."
+     "term": "SETs (Socio-Ecological-Technological Systems)",
+     "definition": "A framework that views human societies (social), natural environments (ecological), and built infrastructure or tools (technological) as deeply linked and constantly shaping one another.",
+     "example": "A city's water supply combining rivers and rainfall (ecological), pipes and treatment plants (technological), and household habits and water laws (social).",
+     "significance": "Prevents one-sided solutions by showing how technology, nature, and human behavior interact.",
+     "aliases": [
+      "Socio-Ecological-Technological System (SETs)"
+     ]
     },
     {
-     "term": "Feedback Loop",
-     "definition": "A process where the output of a system speeds up (positive feedback) or slows down (negative feedback) the original action.",
-     "example": "Rising temperatures melting ice, which uncovers dark sea water that absorbs more heat and melts more ice.",
-     "significance": "Crucial for understanding how environmental changes can rapidly grow or stay balanced."
-    },
-    {
-     "term": "Tipping Point",
-     "definition": "A critical limit where a small extra change causes a rapid, massive, and often irreversible shift in a system.",
-     "example": "A lake suddenly shifting from clear to covered in permanent green algae due to gradual fertilizer buildup.",
-     "significance": "Warns us about dangerous boundaries where ecological damage cannot easily be undone."
+     "term": "Feedback Loop (introduced)",
+     "definition": "A chain of cause and effect in a system where an outcome circles back to either speed up (reinforce) or slow down (balance) the original change.",
+     "example": "Ultra-cheap clothes encouraging people to buy and throw away more, which drives even higher fast-fashion production.",
+     "significance": "Helps explain why some sustainability problems snowball quickly while others stay stable."
     },
     {
      "term": "Resilience",
-     "definition": "The ability of a system, community, or ecosystem to handle a sudden shock or change and still recover its original function.",
-     "example": "A forest recovering and growing back after a natural wildfire.",
-     "significance": "Focuses on helping natural and human systems withstand unexpected changes and disasters."
+     "definition": "The ability of an ecosystem, community, or infrastructure system to absorb a shock or disturbance, adapt, and keep its core functions working.",
+     "example": "A coastal town with restored wetlands and backup solar power recovering quickly after a major storm.",
+     "significance": "Shifts sustainability planning toward building strength and adaptability in an unpredictable world."
     }
    ]
   },
   {
    "module": 2,
-   "focus": "Energy flow, food webs, ecosystem health, biological diversity, nature-inspired design, and planetary limits.",
+   "title": "Human Impacts on Ecosystems and Ecosystem Services",
+   "big_question": "How do human activities change ecosystems, and what do we lose when ecosystem services decline?",
    "terms": [
     {
      "term": "Planetary Boundaries",
-     "definition": "A set of nine environmental limits (such as climate change, ocean acidification, and land use) within which humanity can safely live and thrive.",
-     "example": "Keeping global carbon emissions low enough to prevent dangerous climate destabilization.",
-     "significance": "Defines safe ecological boundaries to prevent severe, large- scale damage to Earth's systems."
+     "definition": "Nine key environmental limits—such as climate stability, freshwater use, and biodiversity—that define a safe operating space for humanity on Earth.",
+     "example": "Limiting greenhouse gas emissions and habitat loss so Earth's climate and ecosystems remain stable enough for human society to thrive.",
+     "significance": "Acts as a global dashboard showing how close human activities are to triggering large-scale environmental disruption."
     },
     {
-     "term": "First Law of Thermodynamics",
-     "definition": "Energy cannot be created or destroyed; it can only change from one form to another.",
-     "example": "Plants converting sunlight into chemical energy stored in leaves during photosynthesis.",
-     "significance": "Reminds us that energy in nature must come from somewhere and simply changes form."
+     "term": "Ecosystems and Biomes",
+     "definition": "An ecosystem is a local community of living organisms interacting with their non-living environment (water, soil, air), while a biome is a broad regional category of ecosystems sharing a similar climate and vegetation.",
+     "example": "A single desert river wetland is an ecosystem, while the broader hot desert region it sits in is a desert biome.",
+     "significance": "Helps us understand how life is organized from local habitats up to global climate zones."
     },
     {
-     "term": "Second Law of Thermodynamics",
-     "definition": "Whenever energy changes form, some of it is lost as heat, meaning usable energy decreases over time.",
-     "example": "Animals losing most of their food energy as body heat while moving and living.",
-     "significance": "Explains why energy decreases as it moves up from plants to herbivores and carnivores."
+     "term": "Thermodynamics Laws",
+     "definition": "Two fundamental rules of energy: energy cannot be created or destroyed, only transformed (First Law), and every time energy changes form, some usable energy is lost as heat (Second Law).",
+     "example": "Sunlight turns into plant energy, and when animals eat plants, most of that energy escapes as body heat rather than becoming new animal tissue.",
+     "significance": "Explains why ecosystems need a constant input of sunlight and why energy shrinks at each step up the food chain."
     },
     {
-     "term": "Net Primary Productivity (NPP)",
-     "definition": "The amount of new plant growth created in an ecosystem after plants use the energy they need to survive.",
-     "example": "The total weight of new wood, leaves, and roots produced in a forest each year.",
-     "significance": "Shows the total plant energy available to feed all animal life on Earth."
+     "term": "Energy Flow and Productivity",
+     "definition": "The one-way movement of energy from sunlight through plants to animals and decomposers, and the rate at which living organisms capture and convert that energy into growth.",
+     "example": "Warm, wet tropical forests capturing far more solar energy and producing more plant growth each year than dry tundra.",
+     "significance": "Determines how much life an ecosystem can support and how much food and biomass nature can generate."
+    },
+    {
+     "term": "Net Primary Production",
+     "definition": "The amount of new plant biomass (leaves, stems, roots) an ecosystem produces after subtracting the energy plants use for their own survival.",
+     "example": "The total weight of new grass, shrubs, and tree growth added across a meadow in a single growing season.",
+     "significance": "Forms the base energy supply that feeds all herbivores, predators, and human agriculture on Earth.",
+     "aliases": [
+      "Net Primary Productivity (NPP)"
+     ]
     },
     {
      "term": "Food Web",
-     "definition": "A network of interconnected food chains showing what eats what in a natural community.",
-     "example": "Insects eating grass, frogs eating insects, snakes eating frogs, and hawks eating snakes.",
-     "significance": "Provides a full picture of how energy moves through different living organisms in nature."
+     "definition": "A network of overlapping food chains showing how energy and nutrients move among producers, consumers, and decomposers in an ecosystem.",
+     "example": "River algae feeding insects and fish, which in turn feed birds, frogs, and mammals, while bacteria break down dead matter.",
+     "significance": "Shows how species depend on one another and how losing one species can ripple across the entire community."
     },
     {
      "term": "Trophic Cascade",
-     "definition": "A dramatic ripple effect through an ecosystem caused by removing or adding a top predator.",
-     "example": "Bringing wolves back to an area, which reduces overgrazing by deer and lets trees grow tall again.",
-     "significance": "Shows that top predators are essential for keeping entire ecosystems healthy and balanced."
+     "definition": "A chain reaction that ripples down through multiple levels of a food web when a top predator is added or removed.",
+     "example": "Removing wolves from a landscape allows deer populations to surge, leading to overgrazed young trees and eroded stream banks.",
+     "significance": "Demonstrates that top predators play an outsized role in keeping ecosystems balanced and healthy."
     },
     {
-     "term": "Biodiversity",
-     "definition": "The total variety of life on Earth, including different genes, species, and types of ecosystems.",
-     "example": "A healthy meadow containing dozens of wildflower species, insects, birds, and soil microbes.",
-     "significance": "Makes ecosystems stronger, more flexible, and better able to recover from disturbances."
-    },
-    {
-     "term": "Restoration Ecology",
-     "definition": "The practice of repairing and rebuilding ecosystems that have been damaged or destroyed by human activities.",
-     "example": "Planting native grass and removing weeds in a damaged wetland area.",
-     "significance": "Helps reverse environmental damage and bring back lost natural habitats."
-    },
-    {
-     "term": "Rewilding",
-     "definition": "A conservation strategy focused on restoring natural ecosystem processes and reintroducing missing key wildlife species.",
-     "example": "Reintroducing native species like beavers to build dams and create natural wetlands.",
-     "significance": "Allows nature to heal itself and function naturally with less human effort."
-    },
-    {
-     "term": "Ecosystem Services",
-     "definition": "The free benefits and resources that healthy natural ecosystems provide to people.",
-     "example": "Trees cleaning air, wetlands filtering water, and bees pollinating food crops.",
-     "significance": "Demonstrates how human health and economics directly rely on nature."
-    },
-    {
-     "term": "Provisioning Services",
-     "definition": "Direct physical resources collected from nature to meet basic human needs.",
-     "example": "Fresh drinking water, wood for building, wild fish, and medicinal plants.",
-     "significance": "Supplies the basic physical materials needed for daily human survival and industry."
-    },
-    {
-     "term": "Regulating Services",
-     "definition": "Benefits provided when ecosystems naturally manage and balance environmental conditions.",
-     "example": "Forests storing carbon to balance climate, or plant roots stopping soil erosion during storms.",
-     "significance": "Keeps local and global weather, water, and air conditions stable and safe."
-    },
-    {
-     "term": "Cultural Services",
-     "definition": "Non-material benefits people gain from nature, such as recreation, artistic inspiration, and mental well-being.",
-     "example": "Hiking in a national park, fishing, or finding spiritual peace in natural settings.",
-     "significance": "Supports human mental health, outdoor recreation, and cultural traditions."
-    },
-    {
-     "term": "Demographic Transition",
-     "definition": "A long-term shift where a population moves from high birth and death rates to low birth and death rates as living standards improve.",
-     "example": "Countries experiencing smaller family sizes as healthcare, education, and economic conditions rise.",
-     "significance": "Helps us forecast population trends and long-term demand for global resources."
-    },
-    {
-     "term": "Ecological Footprint",
-     "definition": "A measure of how much land and water area a person or community needs to produce what they use and absorb their waste.",
-     "example": "Comparing how many planet Earths would be needed if everyone lived like an average urban resident.",
-     "significance": "Reveals whether human consumption habits are staying within Earth's natural limits."
+     "term": "Biodiversity and Its Drivers",
+     "definition": "The variety of life across genes, species, and ecosystems, shaped by human pressures such as habitat loss, overuse of resources, climate change, pollution, and invasive species.",
+     "example": "Clearing native wetlands for development and introducing fast-spreading invasive plants that crowd out local birds and pollinators.",
+     "significance": "High biodiversity makes ecosystems more productive and resilient, while understanding its threats guides effective protection.",
+     "aliases": [
+      "Biodiversity"
+     ]
     },
     {
      "term": "Biomimicry",
-     "definition": "Designing products, buildings, and systems by copying clever patterns and solutions found in nature.",
-     "example": "Designing quiet high-speed trains based on the shape of a kingfisher's bird beak.",
-     "significance": "Encourages sustainable innovation based on millions of years of natural design."
+     "definition": "Solving human design and engineering challenges by copying time-tested shapes, materials, and strategies found in nature.",
+     "example": "Designing energy-saving building ventilation inspired by how termite mounds naturally regulate indoor air temperature.",
+     "significance": "Encourages cleaner, more efficient technologies modeled on nature's proven sustainability."
+    },
+    {
+     "term": "Ecosystem Services",
+     "definition": "The free, essential benefits people receive from healthy ecosystems, including material goods (provisioning), natural hazard control (regulating), soil and nutrient cycles (supporting), and recreation or meaning (cultural).",
+     "example": "A restored urban river corridor filtering stormwater, cooling nearby neighborhoods, and giving residents shaded walking trails.",
+     "significance": "Makes clear that human health, safety, and economies directly depend on intact natural systems."
+    },
+    {
+     "term": "Restoring and Protecting Ecosystems",
+     "definition": "Active efforts to repair degraded habitats (restoration) alongside setting aside and managing healthy areas to prevent damage in the first place (protection).",
+     "example": "Removing invasive salt cedar and replanting native cottonwoods along a degraded river while shielding intact upstream forests from logging.",
+     "significance": "Helps rebuild lost biodiversity and recover vital ecosystem services for both wildlife and people."
+    },
+    {
+     "term": "Conservation",
+     "definition": "The responsible management, protection, and sustainable use of natural resources and wildlife so they remain healthy for future generations.",
+     "example": "Setting seasonal catch limits and protected breeding zones so coastal fisheries stay productive over time.",
+     "significance": "Balances ongoing human needs with long-term ecological protection."
+    },
+    {
+     "term": "Anthropogenic Impact",
+     "definition": "Changes, stress, or damage to natural ecosystems and Earth's cycles caused directly by human activities.",
+     "example": "Urban sprawl, chemical runoff, and habitat fragmentation transforming a once-flowing desert river into a dry channel.",
+     "significance": "Identifies human activities as the primary driver of modern ecological change—and the key place where solutions must begin."
     }
    ]
   },
   {
    "module": 3,
-   "focus": "Human impacts on air, water, and soil systems, resource management, pollution types, and nature protection.",
+   "title": "Healthy Life-Supporting Systems",
+   "big_question": "What keeps air, water, soil, and land healthy enough to support life, and how close are we to their limits?",
    "terms": [
     {
-     "term": "Life-support Systems",
-     "definition": "The natural biophysical networks—including air, clean water, fertile soil, and climate regulation—that provide the essential conditions necessary for living organisms to survive.",
-     "example": "The global water cycle continuously purifying and delivering fresh water across continents.",
-     "significance": "Emphasizes that human society and economics completely depend on healthy natural systems."
+     "term": "Air, Water, and Soil as Life-Support Systems",
+     "definition": "The interconnected natural foundations—breathable atmosphere, freshwater cycles, and fertile topsoil—that provide the basic conditions required for all life to survive.",
+     "example": "Clean air, steady rainfall, and microbe-rich topsoil working together to grow crops and sustain human communities.",
+     "significance": "Underscores that human societies and economies cannot function if Earth's core life-support systems break down.",
+     "aliases": [
+      "Life-support Systems"
+     ]
     },
     {
-     "term": "Demographic Transition Model (DTM)",
-     "definition": "A chart model that shows how population growth changes over time as societies develop better sanitation, healthcare, and education.",
-     "example": "Watching population growth slow down as a nation becomes more urbanized.",
-     "significance": "Useful for predicting how human resource needs will change in the future."
-    },
-    {
-     "term": "Ecological Footprint",
-     "definition": "The amount of productive natural space needed to supply an individual or group with food, energy, and waste disposal.",
-     "example": "Measuring the total environmental space needed to support a city's daily food and fuel demands.",
-     "significance": "Shows where human lifestyles exceed local and global environmental capacities."
-    },
-    {
-     "term": "Water Budget",
-     "definition": "A balance sheet tracking all water entering, flowing through, and leaving a water basin or area over time.",
-     "example": "Comparing annual rainfall in a valley against water pumped out for farms and homes.",
-     "significance": "Prevents running out of freshwater by tracking water supply versus water use."
-    },
-    {
-     "term": "Eutrophication",
-     "definition": "A process where excessive nutrients in water cause rapid algae growth, leading to oxygen loss and harming fish and aquatic life.",
-     "example": "Fertilizer washing off farms into a pond, turning the water green and suffocating fish.",
-     "significance": "Shows how agricultural runoff can disrupt and ruin aquatic environments."
-    },
-    {
-     "term": "Watershed",
-     "definition": "An area of land where all rain and melted snow drain into a single river, lake, or ocean outlet.",
-     "example": "A mountain valley where all streams flow down into one main central river.",
-     "significance": "Serves as the main practical area for managing clean water supplies and runoff."
-    },
-    {
-     "term": "Groundwater",
-     "definition": "Water held underground in soil and in deep rock formations known as aquifers.",
-     "example": "Pumping water from deep underground wells to irrigate crop fields.",
-     "significance": "Acts as an essential source of drinking and farming water that needs careful management."
-    },
-    {
-     "term": "Primary Pollutant",
-     "definition": "A harmful substance put directly into the air or environment from an identifiable source.",
-     "example": "Exhaust gases coming directly out of an automobile tailpipe or factory chimney.",
-     "significance": "Directly targeted by laws and clean air policies to stop pollution at the source."
-    },
-    {
-     "term": "Secondary Pollutant",
-     "definition": "A pollutant that forms in the air when primary pollutants react chemically with sunlight, moisture, or other chemicals.",
-     "example": "Smog and ground-level ozone forming on hot, sunny afternoons from vehicle fumes.",
-     "significance": "Requires addressing multiple pollution sources at once because it forms in the atmosphere."
-    },
-    {
-     "term": "Ozone",
-     "definition": "A gas made of three oxygen atoms that protects us high in the atmosphere but causes harmful smog when near ground level.",
-     "example": "Ground-level ozone irritating lungs and damaging crops during warm summer months.",
-     "significance": "Demonstrates how a substance can be helpful high up in nature but toxic down where people breathe."
-    },
-    {
-     "term": "Acid Rain",
-     "definition": "Rain made unusually acidic by air pollution from burning coal and oil, which damages trees, soils, and lakes.",
-     "example": "Pollution from power stations creating rain that damages forest leaves and acidifies streams.",
-     "significance": "Shows how air pollution can travel long distances and harm distant ecosystems."
-    },
-    {
-     "term": "Soil Erosion",
-     "definition": "The wearing away and loss of topsoil caused by water, wind, or poor farming practices.",
-     "example": "Heavy rain washing topsoil off bare, plowed fields into nearby rivers.",
-     "significance": "Endangers farming and food production by removing the fertile soil layer."
-    },
-    {
-     "term": "Land Use Change",
-     "definition": "Conversion or modification of one land type like forests, prairies, or wetlands to agricultural, urban, or industrial areas, or vice versa.",
-     "example": "Clearing natural forests to build suburban housing or farm pasture.",
-     "significance": "The leading direct cause of habitat loss and wildlife declines worldwide."
+     "term": "Population Theories",
+     "definition": "Ideas explaining how human population growth interacts with food supplies, natural resources, technology, and living standards over time.",
+     "example": "Debating whether a growing population will outstrip local water and food limits or spur new agricultural and water-saving innovations.",
+     "significance": "Helps frame how population size and consumption habits together shape environmental pressure."
     },
     {
      "term": "Carrying Capacity",
-     "definition": "The maximum number of individuals of a species that an area can support long-term without damaging the environment.",
-     "example": "Determining how many cattle can graze on a pasture without turning it into desert land.",
-     "significance": "Helps establish safe limits for resource use and population growth."
+     "definition": "The maximum population size of a species that an environment can sustainably support over the long term without degrading its food, water, or habitat.",
+     "example": "Determining how many livestock a desert rangeland can support before overgrazing destroys the grass and topsoil.",
+     "significance": "Establishes that every environment has real physical limits that cannot be exceeded indefinitely."
     },
     {
-     "term": "Conservation",
-     "definition": "The wise, sustainable use and protection of natural resources and wild areas so they last for future generations.",
-     "example": "Setting seasonal limits on fishing so fish populations can reproduce and stay healthy.",
-     "significance": "Balances human resource needs with long-term ecosystem health."
+     "term": "Demographic Transition",
+     "definition": "The historical shift in which a society moves from high birth and death rates to low birth and death rates as healthcare, sanitation, education, and living standards improve.",
+     "example": "A developing country seeing death rates fall first with better medicine, followed later by smaller family sizes as urbanization and education rise.",
+     "significance": "Explains why global population growth eventually slows down and helps predict future resource demand.",
+     "aliases": [
+      "Demographic Transition Model (DTM)"
+     ]
     },
     {
-     "term": "Anthropogenic Impact",
-     "definition": "Changes, damage, or shifts in natural environments caused directly by human actions.",
-     "example": "Plastic trash accumulating in oceans due to human manufacturing and waste disposal.",
-     "significance": "Focuses attention on human responsibility for environmental changes."
+     "term": "Ecological Footprint",
+     "definition": "A measure of how much biologically productive land and water area is needed to supply the resources a person, city, or nation consumes and absorb its waste.",
+     "example": "Calculating how many planet Earths would be needed if everyone worldwide consumed energy, food, and goods at the average U.S. rate.",
+     "significance": "Translates everyday lifestyle and consumption choices into a clear comparison against Earth's finite capacity."
+    },
+    {
+     "term": "Pollution Types",
+     "definition": "Categories of harmful substances entering air, water, or soil— including point-source (from a single pipe or smokestack) vs. non-point-source (spread across farms or roads), and primary (emitted directly) vs. secondary (formed by reactions in the environment).",
+     "example": "Factory smokestack exhaust (point-source, primary) compared to fertilizer washing off thousands of acres of farmland (non-point-source).",
+     "significance": "Knowing how and where pollution originates determines which policies or technologies can actually stop it."
+    },
+    {
+     "term": "Ozone Types",
+     "definition": "The distinction between \"good\" stratospheric ozone high in the upper atmosphere, which shields life from harmful UV rays, and \"bad\" ground-level (tropospheric) ozone, a toxic smog pollutant formed when vehicle and industrial fumes react in sunlight.",
+     "example": "High summer heat and traffic exhaust in a city creating ground-level ozone alerts that trigger asthma.",
+     "significance": "Shows how the same chemical protects life in one layer of the atmosphere while harming human lungs and crops in another.",
+     "aliases": [
+      "Ozone"
+     ]
+    },
+    {
+     "term": "Acid Rain",
+     "definition": "Rain, snow, or fog made unusually acidic when air pollutants from burning fossil fuels (like sulfur dioxide and nitrogen oxides) mix with atmospheric moisture.",
+     "example": "Coal power plant emissions drifting downwind and falling as acidic rain that weakens mountain forests and harms lake fish.",
+     "significance": "Illustrates how air pollution travels across borders to damage distant water and soil systems."
+    },
+    {
+     "term": "Water Budget",
+     "definition": "An accounting balance of all water entering a region or watershed (inflows like rain or treated water), leaving it (outflows like evaporation, river flow, and human use), and changing in storage (like reservoirs and aquifers).",
+     "example": "Tracking whether a desert city's river diversions and aquifer pumping stay within its annual rainfall and recharge supply.",
+     "significance": "Prevents chronic water shortages by revealing when water withdrawals exceed natural replenishment."
+    },
+    {
+     "term": "Eutrophication",
+     "definition": "The over-enrichment of a water body with nutrients like nitrogen and phosphorus, triggering massive algae blooms that die, decay, and strip oxygen from the water.",
+     "example": "Excess lawn and farm fertilizer washing into a lake or coastal bay, creating low-oxygen \"dead zones\" where fish cannot survive.",
+     "significance": "Demonstrates how excess nutrients in the wrong place can rapidly suffocate aquatic ecosystems."
+    },
+    {
+     "term": "Watershed",
+     "definition": "An area of land where all rainfall, snowmelt, and surface runoff drain downhill into a single shared stream, river, lake, or ocean outlet.",
+     "example": "A mountain-to-valley basin where runoff from farms, suburbs, and highways all flows into the same central river.",
+     "significance": "Connects upstream land use directly to downstream water quality and flood risk, making it the natural unit for water management."
+    },
+    {
+     "term": "Groundwater",
+     "definition": "Freshwater stored beneath Earth's surface in tiny soil spaces and permeable underground rock layers called aquifers.",
+     "example": "Deep agricultural and municipal wells pumping aquifer water to irrigate crops and supply tap water during dry years.",
+     "significance": "Serves as a critical hidden freshwater bank that can take centuries to refill if pumped faster than it recharges."
+    },
+    {
+     "term": "Soil Erosion",
+     "definition": "The wearing away and loss of nutrient-rich topsoil by wind, water, or heavy tillage when protective plant cover is removed.",
+     "example": "Heavy storms washing bare, plowed farmland soil into nearby rivers, muddying water and stripping away fertility.",
+     "significance": "Threatens long-term food production because lost topsoil takes generations to naturally rebuild."
     }
    ]
   },
   {
    "module": 4,
-   "focus": "Understanding how system components fit together, feedback loops, key places to intervene, climate adaptation, and dynamic planning.",
+   "title": "Earth Systems Dynamics and Biogeochemical Cycles",
+   "big_question": "How do energy and materials move through natural and human systems?",
    "terms": [
     {
-     "term": "Stock",
-     "definition": "An accumulation or reservoir of material, energy, or information that builds up or drains over time.",
-     "example": "The amount of water stored in a lake, or the total amount of greenhouse gas in the atmosphere.",
-     "significance": "Buffers systems against sudden changes and gives them stability or inertia."
+     "term": "Systems Thinking",
+     "definition": "A way of understanding complex problems by focusing on the connections, relationships, feedback loops, and whole-system patterns rather than looking at isolated parts.",
+     "example": "Studying a river's flooding, farm runoff, shipping economy, and coastal wetlands together instead of treating each as a separate issue.",
+     "significance": "Helps uncover root causes and prevents well-meaning solutions from creating unintended side effects elsewhere."
     },
     {
-     "term": "Flow",
-     "definition": "The speed or rate at which material, energy, or information moves into or out of a stock over time.",
-     "example": "The amount of water flowing into a reservoir through rain versus out through pipes.",
-     "significance": "Changing flows is the main way to change the amount of material in a stock."
+     "term": "Stocks and Flows",
+     "definition": "A stock is the amount of material, water, energy, or information accumulated in a system at a given moment, while flows are the rates at which it enters (inflows) or leaves (outflows) over time.",
+     "example": "Water stored in a reservoir is the stock; river snowmelt entering is the inflow, and evaporation plus city water withdrawals are the outflows.",
+     "significance": "Explains why systems build up, stay steady, or run dry—and why stocks take time to change even after flows shift."
     },
     {
-     "term": "Open System",
-     "definition": "A system that continuously takes in and gives out both energy and physical matter to its surrounding environment.",
-     "example": "A river ecosystem taking in rainwater and sunlight while letting leaves and water flow downstream.",
-     "significance": "Matches how most real natural systems interact freely with their surroundings."
-    },
-    {
-     "term": "Closed System",
-     "definition": "A system that exchanges energy with the outside world, but keeps all of its physical matter inside.",
-     "example": "Planet Earth, which receives solar energy and radiates heat, but keeps the same physical matter on the planet.",
-     "significance": "Reminds us that physical resources on Earth are limited and must be recycled."
-    },
-    {
-     "term": "Positive Feedback Loop",
-     "definition": "A cycle where a change in a system causes actions that amplify, reinforce and speed up that same change.",
-     "example": "Warming temperatures melting ice, which absorbs more solar heat and speeds up warming.",
-     "significance": "Pushes systems toward fast growth or sudden collapse."
-    },
-    {
-     "term": "Negative Feedback Loop",
-     "definition": "A self-correcting cycle where a change triggers a response that brings the system back toward balance.",
-     "example": "Sweating to cool your body down when you get too hot.",
-     "significance": "Maintains stability and keeps systems working within safe boundaries."
+     "term": "Feedback Loops",
+     "definition": "Circular cause-and-effect chains where a system's output feeds back as an input, either amplifying change (positive/reinforcing loop) or counteracting change to maintain stability (negative/balancing loop).",
+     "example": "Thawing permafrost releasing greenhouse gases that cause more warming (reinforcing), versus wetland plants absorbing extra nutrients to keep river water clear (balancing).",
+     "significance": "Drives stability, runaway growth, or sudden collapse in both natural and human systems.",
+     "aliases": [
+      "Feedback Loop"
+     ]
     },
     {
      "term": "Leverage Point",
-     "definition": "A specific place within a system where making a small change can produce big, lasting improvements.",
-     "example": "Changing community rules or goals rather than just tweaking small numbers like fine amounts.",
-     "significance": "Helps people focus efforts on high-impact solutions for complex problems."
+     "definition": "A strategic place in a complex system where a relatively small change can trigger a large, lasting shift in how the whole system behaves.",
+     "example": "Changing the legal rules or goals of a regional water agreement (high leverage) rather than making minor tweaks to water fees (low leverage).",
+     "significance": "Helps sustainability leaders focus limited time and resources where they will have the greatest impact."
     },
     {
      "term": "Threshold",
-     "definition": "A point where a small extra step causes a sudden, dramatic shift in how a system works.",
-     "example": "Adding a little more phosphorus to a pond, causing it to suddenly turn green and cloudy.",
-     "significance": "Shows why we must keep environmental pressures below dangerous limits."
+     "definition": "A specific limit or level in a system where a small additional push causes a sudden, sharp change in behavior or condition.",
+     "example": "Dissolved oxygen in coastal waters dropping below a critical level where fish and shellfish suddenly die off.",
+     "significance": "Warns managers that gradual environmental stress can lead to abrupt, non-linear consequences."
     },
     {
      "term": "Tipping Point",
-     "definition": "The moment of no return where a system changes into a completely new state that is hard or impossible to reverse.",
-     "example": "A dense forest turning into a dry grassland due to severe drought and fire.",
-     "significance": "Highlights critical warning signs in climate and ecological health."
+     "definition": "A critical threshold beyond which a system shifts into a completely new state that is very difficult or impossible to reverse.",
+     "example": "A coastal marsh losing so much sediment and elevation that it permanently turns into open ocean water.",
+     "significance": "Highlights the urgency of acting before ecosystems cross points of no return."
     },
     {
-     "term": "Causal Loop Diagram (CLD)",
-     "definition": "A visual diagram showing how different variables in a system affect each other through connected feedback loops.",
-     "example": "Drawing arrows to connect traffic levels, air pollution, public health costs, and transit funding.",
-     "significance": "Helps people see hidden connections and avoid unintended consequences."
+     "term": "Causal Loop Diagram",
+     "definition": "A visual map using variables and labeled arrows (+ or −) to show how different factors influence each other and form reinforcing or balancing feedback loops.",
+     "example": "Drawing arrows linking fertilizer use, soil erosion, crop yields, and downstream water pollution to spot repeating cycles.",
+     "significance": "Makes hidden system patterns easy to see, discuss, and test before choosing policies.",
+     "aliases": [
+      "Causal Loop Diagram (CLD)"
+     ]
     },
     {
-     "term": "Adaptive Capacity",
-     "definition": "The ability of a community, system, or organization to adjust, handle damage, and recover from environmental disruptions.",
-     "example": "A town building sea walls and planting coastal mangroves to manage sea level rise.",
-     "significance": "Determines how well communities survive climate shocks and changing conditions."
+     "term": "Systems Mapping",
+     "definition": "The broader process of visually laying out all key parts, actors, resource flows, and connections in a complex system.",
+     "example": "Mapping the Mississippi River watershed to show how Midwest farms, barges, levees, and Gulf fisheries all connect.",
+     "significance": "Builds shared understanding among stakeholders and reveals where interventions or trade-offs occur."
     },
     {
-     "term": "Mitigation",
-     "definition": "Direct actions taken to reduce or stop the root causes of environmental problems like climate change.",
-     "example": "Switching power plants from coal to solar energy to cut carbon emissions.",
-     "significance": "Stops environmental problems from getting worse in the future."
+     "term": "Biogeochemical Cycle",
+     "definition": "The continuous natural circulation of essential chemical elements—like carbon, nitrogen, and phosphorus—between living organisms and non-living air, water, soil, and rock.",
+     "example": "Plants taking in carbon from the air, animals eating plants, and decomposers returning carbon to the soil and atmosphere.",
+     "significance": "Keeps Earth's finite supply of life-essential elements constantly recycled and available."
     },
     {
-     "term": "Adaptation",
-     "definition": "Changing habits, designs, or structures to handle environmental changes that are already happening.",
-     "example": "Farming drought-tolerant crops in areas where rainfall has decreased.",
-     "significance": "Keeps communities safe and functioning despite ongoing environmental changes."
+     "term": "Reservoir",
+     "definition": "A major storage pool in a biogeochemical cycle where an element or substance is held for a period of time.",
+     "example": "Oceans, forests, soils, rocks, and the atmosphere acting as major storage pools for carbon.",
+     "significance": "Shows where Earth's elements are stored and how much is currently locked away versus actively circulating."
     },
     {
-     "term": "Precautionary Principle",
-     "definition": "Taking protective action to prevent severe environmental harm, even if full scientific certainty is not yet established.",
-     "example": "Restricting a new industrial chemical before decades of testing prove its exact long-term harm.",
-     "significance": "Puts safety first when dealing with high-risk environmental choices."
+     "term": "Flux",
+     "definition": "The rate at which an element or material moves from one reservoir to another over a given period of time.",
+     "example": "The amount of carbon dioxide moving from the atmosphere into ocean water or growing forests each year.",
+     "significance": "Measures how fast cycles are moving and reveals when human activities speed up transfers out of balance."
     },
     {
-     "term": "System Dynamics",
-     "definition": "A method for studying and modeling how complex systems change over time using stocks, flows, and feedback loops.",
-     "example": "Using computer models to see how city growth, water use, and rainfall connect over decades.",
-     "significance": "Helps planners test solutions in a model before trying them in real life."
+     "term": "Source",
+     "definition": "Any process or reservoir that releases more of a substance into a given part of a cycle (like the atmosphere or a river) than it absorbs.",
+     "example": "Burning coal and oil acting as a major source of carbon dioxide entering the atmosphere.",
+     "significance": "Pinpoints where excess pollutants or nutrients are entering natural cycles."
+    },
+    {
+     "term": "Sink",
+     "definition": "Any process or reservoir that absorbs and stores more of a substance than it releases.",
+     "example": "Healthy forests, peatlands, and oceans acting as carbon sinks by pulling carbon dioxide out of the air.",
+     "significance": "Protects climate and water quality by buffering human emissions and nutrient runoff."
+    },
+    {
+     "term": "Residence Time",
+     "definition": "The average length of time a molecule or unit of material stays inside a particular reservoir before moving out.",
+     "example": "Water staying in the atmosphere for about a week, compared to staying in a deep underground aquifer for hundreds or thousands of years.",
+     "significance": "Explains why pollution or depletion in slow-moving reservoirs (like deep groundwater or the atmosphere) lasts so long."
+    },
+    {
+     "term": "Carbon Cycle",
+     "definition": "The movement of carbon among the atmosphere, oceans, soils, rocks, fossil fuels, and living organisms through photosynthesis, respiration, decay, and combustion.",
+     "example": "Burning buried fossil fuels moving long-stored carbon rapidly into the atmosphere, where it traps heat.",
+     "significance": "Regulates Earth's global temperature and forms the chemical backbone of all living things."
+    },
+    {
+     "term": "Nitrogen Cycle",
+     "definition": "The movement of nitrogen between the air, soil, water, and living things, largely driven by microbes that convert nitrogen gas into forms plants can use and back again.",
+     "example": "Synthetic farm fertilizers adding far more usable nitrogen to soils than crops can absorb, causing excess nitrate to wash into rivers.",
+     "significance": "Essential for plant growth and food production, but easily disrupted into water and air pollution when overloaded."
+    },
+    {
+     "term": "Phosphorus Cycle",
+     "definition": "The slow movement of phosphorus from weathered rocks into soil, plants, animals, and water sediments—unlike carbon and nitrogen, it has no major atmospheric gas phase.",
+     "example": "Mined phosphate rock used in farm fertilizer washing off fields into lakes, where it lingers in sediments and fuels algae blooms.",
+     "significance": "A finite, essential nutrient for global agriculture that causes stubborn waterway eutrophication when mismanaged."
     }
    ]
   },
   {
    "module": 5,
-   "focus": "The Food-Energy-Water nexus, connected human and natural systems, farming trends, clean energy transitions, and system mapping.",
+   "title": "Complex Sustainability Challenges - 1",
+   "big_question": "How do food, energy, water, and climate interconnect, and what trade-offs shape the solutions?",
    "terms": [
     {
-     "term": "Food-Energy-Water (FEW) Nexus",
-     "definition": "The close connection between food, energy, and water systems, where changes in one directly affect the other two.",
-     "example": "Using water to grow crops for biofuels, which leaves less water for drinking and food crops.",
-     "significance": "Prevents managing food, water, or energy in isolation without seeing the big picture."
+     "term": "Food Systems",
+     "definition": "The complete web of activities, people, resources, and infrastructure involved in growing, processing, transporting, selling, eating, and disposing of food.",
+     "example": "Everything connecting a lettuce farm's irrigation water and farmworkers to refrigerated trucks, grocery stores, home kitchens, and compost bins.",
+     "significance": "Shows that fixing food sustainability requires looking at the entire chain, not just what happens on the farm."
     },
     {
-     "term": "Coupled Systems",
-     "definition": "Systems where human society and natural environments are closely connected and constantly influence one another.",
-     "example": "A coastal fishing town whose local economy directly depends on healthy local coral reefs.",
-     "significance": "Shows that human communities and natural ecosystems share a single connected future."
-    },
-    {
-     "term": "Cascading Risk",
-     "definition": "A chain reaction where a failure or disruption in one system causes a series of failures in connected systems.",
-     "example": "A severe heatwave causing power outages, which then shuts down water treatment plants.",
-     "significance": "Highlights vulnerabilities across modern connected city services and infrastructure."
+     "term": "Food Security and Sovereignty",
+     "definition": "Food security means all people have reliable access to enough safe, nutritious food, while food sovereignty goes further—giving communities the right to control their own culturally appropriate and sustainable food systems.",
+     "example": "Ensuring affordable neighborhood grocery access (security) while supporting local and Indigenous farmers in growing traditional crops on their own terms (sovereignty).",
+     "significance": "Connects nutrition and hunger prevention directly to local self-determination and fairness."
     },
     {
      "term": "Agricultural Intensification",
-     "definition": "Increasing crop production on existing farmland using technology, fertilizer, irrigation, and better methods.",
-     "example": "Using precision watering and targeted fertilizers to double crop yields per field.",
-     "significance": "Produces more food on less land, though it must be managed to avoid soil damage."
+     "definition": "Producing more food from existing farmland by increasing inputs such as irrigation, synthetic fertilizers, pesticides, machinery, and high-yield crop varieties.",
+     "example": "Large-scale single-crop cornfields using precision irrigation and chemical fertilizers to maximize bushels per acre.",
+     "significance": "Helps feed a growing population on less land, but can degrade soil, strain water supplies, and pollute rivers if poorly managed."
     },
     {
-     "term": "Food Security",
-     "definition": "When all people have consistent, reliable access to enough safe and nutritious food to live a healthy life.",
-     "example": "A region maintaining affordable food markets and emergency grain stores during droughts.",
-     "significance": "A fundamental goal for human health, community stability, and social well-being."
+     "term": "Regenerative Agriculture",
+     "definition": "Farming and grazing practices designed to rebuild topsoil health, restore biodiversity, hold more water in the ground, and store carbon while producing food.",
+     "example": "Using cover crops, reduced plowing, crop rotation, and compost so farmland grows more fertile over time.",
+     "significance": "Turns agriculture from a source of soil loss and emissions into a tool for ecological recovery."
     },
     {
-     "term": "Food Sovereignty",
-     "definition": "The right of people and communities to control how food is produced, distributed, and consumed in ways that are socially, culturally, and environmentally sustainable.",
-     "example": "A local farming community choosing to grow traditional crops using sustainable farming practices rather than relying on imported food or industrial agriculture",
-     "significance": "Food sovereignty promotes local control, food security, cultural preservation, environmental stewardship, and resilient food systems."
+     "term": "Coupled Systems",
+     "definition": "Human and natural systems that are tightly linked so that changes in one continuously reshape the other.",
+     "example": "A desert river basin where snowfall, reservoir rules, city growth, and farm irrigation constantly constrain one another.",
+     "significance": "Shows that human economies and natural ecosystems cannot be managed separately."
+    },
+    {
+     "term": "Food-Energy-Water Nexus",
+     "definition": "The tight interdependence among food, energy, and water— water is needed to grow food and generate power, energy is needed to pump and treat water and farm crops, and crops can even be turned into fuel.",
+     "example": "Falling water levels at Lake Mead simultaneously threatening desert farm irrigation and Hoover Dam electricity generation.",
+     "significance": "Prevents solving a shortage in one sector in a way that accidentally triggers a crisis in the other two.",
+     "aliases": [
+      "Food-Energy-Water (FEW) Nexus"
+     ]
     },
     {
      "term": "Fossil Fuel",
-     "definition": "Non-renewable energy sources like coal, oil, and natural gas formed from ancient plant and animal remains buried underground.",
-     "example": "Burning natural gas in power plants to generate electricity for homes.",
-     "significance": "Powered modern industrial growth, but is the leading cause of greenhouse gas pollution."
+     "definition": "Non-renewable carbon-rich fuels—coal, oil, and natural gas— formed underground over millions of years from ancient plant and animal remains.",
+     "example": "Burning gasoline in cars and natural gas in power plants to supply everyday transport and electricity.",
+     "significance": "Powered modern economic growth, but burning them is the primary driver of human-caused climate change."
     },
     {
      "term": "Carbon Emissions",
-     "definition": "Greenhouse gases like carbon dioxide released into the atmosphere from human activities.",
-     "example": "Exhaust fumes produced by driving gas-powered cars or running coal power stations.",
-     "significance": "Traps heat in the atmosphere, driving global warming and ocean changes."
+     "definition": "The release of carbon-based greenhouse gases—mainly carbon dioxide (CO2) and methane (CH4)—into the atmosphere from burning fuels, industry, farming, and land clearing.",
+     "example": "Tailpipe exhaust from gas vehicles and emissions from cement factories or coal power plants.",
+     "significance": "Directly increases heat-trapping gases in the atmosphere, driving global warming and ocean acidification."
+    },
+    {
+     "term": "Greenhouse Gases",
+     "definition": "Atmospheric gases—including carbon dioxide, methane, nitrous oxide, and water vapor—that absorb and re-emit heat energy.",
+     "example": "Methane released from landfills, livestock, and natural gas leaks trapping heat far more intensely per molecule than carbon dioxide.",
+     "significance": "Identifying which gases warm the planet—and where they come from—guides targeted climate solutions."
+    },
+    {
+     "term": "Greenhouse Effect",
+     "definition": "The natural process by which certain gases in Earth's atmosphere trap outgoing heat from the planet's surface, keeping Earth warm enough for life—and warming it further when those gases build up.",
+     "example": "Sunlight warming Earth's surface while atmospheric gases act like a glass blanket, slowing heat from escaping back to space.",
+     "significance": "Explains the basic physics of why adding heat-trapping gases raises global temperatures."
+    },
+    {
+     "term": "Climate Drivers and Impacts",
+     "definition": "The natural and human factors that push Earth's climate to change (drivers, primarily fossil fuel burning and land-use change) and the resulting real-world effects (impacts, such as heatwaves, droughts, rising seas, and stronger storms).",
+     "example": "Rising greenhouse gas emissions (driver) leading to longer Southwestern megadroughts, shrinking snowpacks, and more extreme summer heat (impacts).",
+     "significance": "Links everyday energy and land choices to tangible risks for communities, food, and ecosystems."
     },
     {
      "term": "Decarbonization",
-     "definition": "The process of phasing out carbon emissions from power generation, transport, heating, and industry.",
-     "example": "Replacing gas-powered city buses with electric buses powered by solar energy.",
-     "significance": "Crucial for stopping climate change and shifting to clean energy systems."
+     "definition": "The process of dramatically reducing or eliminating carbon emissions from electricity, transportation, buildings, and industry.",
+     "example": "Replacing coal and gas power plants with solar, wind, and battery storage while electrifying buses and heating systems.",
+     "significance": "Essential for stabilizing global temperatures and meeting long-term climate goals."
     },
     {
      "term": "Renewable Energy",
-     "definition": "Energy collected from natural resources that naturally replenish themselves faster than they are consumed.",
-     "example": "Generating electricity using wind turbines, solar panels, and geothermal heat.",
-     "significance": "Provides energy without exhausting finite resources or creating carbon pollution."
+     "definition": "Energy harnessed from natural sources—such as sunlight, wind, flowing water, and geothermal heat—that replenish themselves continuously.",
+     "example": "Rooftop solar panels and utility-scale wind farms generating electricity without burning fuel.",
+     "significance": "Supplies clean power without running out of finite fuels or adding ongoing carbon emissions."
     },
     {
      "term": "Energy Transition",
-     "definition": "A major global shift away from fossil fuels toward clean, renewable energy sources.",
-     "example": "Closing down old coal plants and building regional wind and solar farms.",
-     "significance": "Represents one of the biggest infrastructure shifts needed for a sustainable future."
+     "definition": "The large-scale structural shift of society's energy systems away from fossil fuels toward clean, renewable, and low-carbon sources.",
+     "example": "Retiring coal plants, upgrading power grids, building electric vehicle charging networks, and retraining energy workers.",
+     "significance": "Represents one of the largest technological, economic, and social transformations needed for sustainability."
     },
     {
      "term": "Energy Efficiency",
-     "definition": "Using less energy to perform the exact same task or achieve the same goal.",
-     "example": "Switching old incandescent light bulbs to modern LED bulbs that use a fraction of the electricity.",
-     "significance": "Saves money and reduces energy demand and pollution quickly."
+     "definition": "Using less energy to deliver the exact same service, comfort, or output.",
+     "example": "Insulating homes, sealing air leaks, and switching to LED lighting and heat pumps to cut electricity bills.",
+     "significance": "Often the fastest, cheapest way to cut emissions and ease strain on the power grid."
     },
     {
-     "term": "Energy Return on Investment (EROI)",
-     "definition": "The ratio of usable energy delivered by a source compared to the energy spent getting and refining it.",
-     "example": "An oil well yielding 30 barrels of usable oil for every 1 barrel of energy spent drilling.",
-     "significance": "Helps evaluate whether a new energy source delivers a good net energy gain."
+     "term": "Mitigation",
+     "definition": "Actions taken to reduce or prevent the root causes of climate change by cutting greenhouse gas emissions or increasing natural carbon sinks.",
+     "example": "Expanding clean public transit, restoring forests, and shifting power grids to renewable energy.",
+     "significance": "Limits how severe future climate change and environmental disruption will become."
     },
     {
-     "term": "Sustainability Trade-off",
-     "definition": "A situation where making progress toward one green goal creates unintended challenges for another.",
-     "example": "Clearing trees to install large fields of solar panels.",
-     "significance": "Requires balanced planning to ensure solutions do not create new environmental issues."
+     "term": "Adaptation",
+     "definition": "Adjusting infrastructure, habits, ecosystems, and policies to cope with climate changes that are already happening or expected.",
+     "example": "Planting heat-tolerant shade trees, upgrading stormwater drains, and growing drought-resistant crops.",
+     "significance": "Protects lives, livelihoods, and communities from unavoidable climate impacts."
     },
     {
-     "term": "Anthropogenic Pressure",
-     "definition": "The total strain put on nature by human activity, including land development, pollution, and resource extraction.",
-     "example": "Overfishing, chemical runoff, and warm water combined stressing coastal coral reefs.",
-     "significance": "Measures total human burden on the planet's natural ecosystems."
-    },
-    {
-     "term": "Systems Mapping",
-     "definition": "Creating a visual map of a complex process to show how resources, choices, pollution, and people interact.",
-     "example": "Mapping out all the water, energy, transport, and waste steps involved in making jeans.",
-     "significance": "Helps planners find smart places to cut waste and improve efficiency."
+     "term": "Adaptive Capacity",
+     "definition": "The ability of a community, ecosystem, or institution to adjust to environmental changes, limit harm, and recover effectively.",
+     "example": "A city with strong emergency cooling networks, healthy finances, and diverse water sources handling a severe drought better than a city with only one water supply.",
+     "significance": "Explains why two communities facing the same climate hazard can experience very different outcomes."
     }
    ]
   },
   {
    "module": 6,
-   "focus": "Linear versus circular economic models, zero waste goals, urban ecology, health risks, equity, and resilient communities.",
+   "title": "Complex Sustainability Challenges - 2",
+   "big_question": "How do risk, health, and equity play out in communities, cities, and the economy, and how do we build resilience?",
    "terms": [
     {
      "term": "Linear Economy",
-     "definition": "A traditional economic model based on taking raw materials, making products, using them once, and throwing them away as trash.",
-     "example": "Buying single-use plastic water bottles that are thrown straight into the garbage after drinking.",
-     "significance": "Leads to rapid resource loss and huge piles of unnecessary waste."
+     "definition": "The traditional \"take-make-use-dispose\" economic model where raw materials are extracted, turned into products, used briefly, and thrown away as waste.",
+     "example": "Single-use plastic packaging and cheap electronics that end up in landfills after a short lifespan.",
+     "significance": "Rapidly drains finite resources while piling up pollution and waste."
     },
     {
      "term": "Circular Economy",
-     "definition": "An economic model designed to cut waste by keeping products, materials, and resources in use as long as possible.",
-     "example": "Designing mobile phones with easy-to-replace parts so they can be repaired, upgraded, or recycled easily.",
-     "significance": "Allows economic activity while minimizing natural resource extraction and pollution."
+     "definition": "An economic model designed to eliminate waste by keeping products and materials in use as long as possible through repair, reuse, sharing, remanufacturing, and recycling.",
+     "example": "Modular appliances designed to be easily repaired, upgraded, and recycled back into new products rather than discarded.",
+     "significance": "Reduces raw material extraction and landfill waste while creating new service and repair industries."
     },
     {
      "term": "Zero Waste",
-     "definition": "A goal and approach that encourages redesigning products so all materials are reused, recycled, or composted without sending trash to landfills.",
-     "example": "A town mandating food composting, plastic packaging reduction, and widespread recycling.",
-     "significance": "Eliminates wasteful habits and protects land, water, and air from toxic trash buildup."
+     "definition": "A guiding goal and set of practices aimed at redesigning products and habits so that virtually all discarded materials are reused, composted, or recycled rather than landfilled or burned.",
+     "example": "A campus or city banning single-use disposables, composting all food scraps, and using reusable food containers.",
+     "significance": "Pushes communities to prevent waste at the design stage rather than merely managing trash afterward."
     },
     {
      "term": "Sustainable Consumption",
-     "definition": "Buying and using products in ways that fulfill basic needs while minimizing damage to the environment.",
-     "example": "Choosing durable clothing, riding public transit, and eating locally grown foods.",
-     "significance": "Reduces individual and societal demand for wasteful production."
+     "definition": "Choosing, using, and caring for goods and services in ways that meet real human needs while minimizing resource use, toxic materials, and waste.",
+     "example": "Buying durable secondhand items, reducing food waste, and choosing low-impact transportation.",
+     "significance": "Addresses the demand side of environmental footprints alongside cleaner production."
     },
     {
      "term": "Urban Ecology",
-     "definition": "The study of how plants, animals, and humans interact within city and town environments.",
-     "example": "Planting trees along city streets to cool neighborhood air and provide shade and wild bird habitats.",
-     "significance": "Helps design cleaner, greener, and healthier cities for growing populations."
+     "definition": "The study of how living organisms, people, water, climate, and built infrastructure interact inside cities and towns.",
+     "example": "Examining how paved parking lots trap nighttime heat while neighborhood tree canopies cool streets and shelter birds.",
+     "significance": "Guides greener, healthier city design as most of the world's population lives in urban areas."
     },
     {
      "term": "Environmental Health",
-     "definition": "The field of public health that looks at how surrounding environmental factors—like clean water and air—affect human well-being.",
-     "example": "Replacing old lead pipes to make sure drinking water is safe for neighborhood children.",
-     "significance": "Protects communities by ensuring living environments are safe and non-toxic."
+     "definition": "The area of public health focused on how physical, chemical, and biological conditions in our surroundings—such as air, water, heat, and housing—affect human well-being.",
+     "example": "Testing and replacing old lead water pipes and monitoring neighborhood air quality near highways.",
+     "significance": "Protects human health by preventing exposure to environmental hazards before illness occurs."
     },
     {
      "term": "Toxicology",
-     "definition": "The scientific study of harmful effects that synthetic chemicals, poisons, and pollutants have on living bodies and nature.",
-     "example": "Testing how microplastic pollution affects fish and ocean health.",
-     "significance": "Helps set safe health standards and limits for exposure to chemicals."
+     "definition": "The scientific study of how chemicals, pollutants, and poisons harm living organisms and ecosystems, including how dose and exposure determine danger.",
+     "example": "Testing how industrial solvents, pesticides, or microplastics affect fish reproduction or human organ health.",
+     "significance": "Provides the evidence needed to set safe chemical limits and ban hazardous substances."
     },
     {
      "term": "Epidemiology",
-     "definition": "The branch of science that studies patterns, causes, and health effects of illnesses in populations.",
-     "example": "Studying how high traffic air pollution connects to asthma rates in city neighborhoods.",
-     "significance": "Provides clear proof needed to create stronger public health and pollution laws."
+     "definition": "The study of how diseases and health conditions spread, cluster, and connect to environmental or social causes across human populations.",
+     "example": "Tracking higher asthma rates in neighborhoods located next to heavy diesel truck corridors or industrial smokestacks.",
+     "significance": "Connects environmental exposures to real-world community health outcomes to justify protective policies."
     },
     {
      "term": "Hazard",
-     "definition": "A dangerous event, substance, or situation that could cause harm, damage, or loss of life.",
-     "example": "Severe heatwaves, toxic chemical leaks, flash floods, or wild forest fires.",
-     "significance": "The main threat factor examined in safety and environmental risk planning."
+     "definition": "A potentially dangerous natural event, physical condition, or human-made threat capable of causing harm, injury, or damage.",
+     "example": "An extreme desert heatwave, flash flood, wildfire smoke plume, or chemical spill.",
+     "significance": "Identifies the underlying threat that communities must prepare for or reduce."
     },
     {
      "term": "Vulnerability",
-     "definition": "How easily a community, ecosystem, or structure can be harmed by environmental threats or climate disruptions.",
-     "example": "Low-lying homes near rivers being at high risk during seasonal flash flooding.",
-     "significance": "Shows planners where help and protective investments are needed most urgently."
+     "definition": "The degree to which a person, neighborhood, or system is exposed to harm and lacks the resources to cope with or recover from a hazard.",
+     "example": "Older adults living in poorly insulated apartments without reliable air conditioning facing much higher danger during a heatwave.",
+     "significance": "Shows that disasters are not purely \"natural\"—social and economic conditions shape who gets hurt most."
     },
     {
      "term": "Risk",
-     "definition": "The chance or likelihood of damage, loss, or harm happening when a hazard hits an exposed and vulnerable area.",
-     "example": "Calculating potential damage from coastal storms based on storm strength, building design, and location.",
-     "significance": "Forms the baseline for planning disaster safety and neighborhood emergency responses."
+     "definition": "The likelihood and potential severity of harm, injury, or loss that happens when a hazard (such as extreme heat, flooding, or pollution) meets an exposed and vulnerable person, community, or system.",
+     "example": "During a Phoenix summer heatwave, the physical heat is the hazard, while the actual health risk is much higher for an outdoor worker or a resident in an unshaded, poorly cooled apartment than for someone in a shaded, air-conditioned home.",
+     "significance": "Helps communities and planners look beyond the hazard itself to see how housing, shade, income, and infrastructure shape who faces the greatest danger—guiding where safety investments and resilience efforts are needed most."
+    },
+    {
+     "term": "Cascading Risk",
+     "definition": "A chain reaction in which one shock or system failure triggers a series of secondary failures across connected networks.",
+     "example": "Extreme summer heat overloading a power grid, causing blackouts that shut down air conditioning, water pumps, and hospital backups.",
+     "significance": "Highlights hidden fragilities in tightly connected urban infrastructure."
     },
     {
      "term": "Environmental Equity",
-     "definition": "Making sure everyone enjoys equal protection under environmental laws and equal access to clean parks, air, and water.",
-     "example": "Building equal numbers of clean parks and green spaces in both low-income and high-income neighborhoods.",
-     "significance": "Removes unfair differences in environmental quality across different communities."
+     "definition": "Ensuring fair access to healthy environmental benefits (like clean air, parks, and shade) and equal protection from environmental hazards, accounting for different community needs.",
+     "example": "Directing extra tree-planting and cooling-center investments to the hottest, lowest-canopy neighborhoods first.",
+     "significance": "Helps close unfair gaps in environmental quality and health across neighborhoods."
     },
     {
-     "term": "Environmental Justice",
-     "definition": "A social movement working to ensure that no group of people bears an unfair share of environmental pollution or health risks.",
-     "example": "Community members organizing against building a new hazardous waste facility in their neighborhood.",
-     "significance": "Puts human fairness and civil rights at the heart of environmental decision-making."
+     "term": "Distributive and Substantive Justice",
+     "definition": "Distributive justice focuses on how fairly environmental benefits and burdens are shared across society, while substantive justice focuses on ensuring real, tangible outcomes—like actually achieving clean air, safe water, and healthy living conditions.",
+     "example": "Not only stopping new factories from being built in an overburdened neighborhood (distributive), but actually cleaning up polluted soil and lowering asthma rates there (substantive).",
+     "significance": "Ensures justice goes beyond fair intentions on paper to deliver measurable improvements in people's lives."
+    },
+    {
+     "term": "Environmental Justice (expanded)",
+     "definition": "A broader movement and policy framework combining fair distribution of risks and benefits, meaningful community participation in decisions, recognition of diverse voices, and real health and environmental improvements for historically overburdened groups.",
+     "example": "South Phoenix residents co-designing neighborhood heat-relief, air-monitoring, and green-space plans alongside city officials.",
+     "significance": "Centers fairness, power, and community voice in every stage of urban and environmental planning.",
+     "aliases": [
+      "Environmental Justice"
+     ]
     },
     {
      "term": "Community Resilience",
-     "definition": "The ability of a local neighborhood or town to withstand, bounce back from, and adapt to natural disasters or economic shocks.",
-     "example": "A neighborhood opening community solar power and shared food gardens to prepare for power outages.",
-     "significance": "Helps local communities stay strong and self-reliant during crises."
+     "definition": "A neighborhood or town's collective ability to prepare for, withstand, recover from, and adapt to environmental, health, or economic shocks while protecting its most vulnerable members.",
+     "example": "Neighbors maintaining mutual-aid check-in networks, local cooling hubs, and community solar backups during extreme weather.",
+     "significance": "Empowers local residents to stay safe and connected during crises."
     },
     {
      "term": "Sustainable Cities",
-     "definition": "Cities planned and built to cut pollution, save energy, offer great public transit, and provide a high quality of life for residents.",
-     "example": "Cities built with extensive bike lanes, electric buses, energy-saving buildings, and public parks.",
-     "significance": "Turns urban areas into efficient centers of sustainable living."
+     "definition": "Urban areas designed and managed to minimize environmental footprints while maximizing livability, public transit, green spaces, clean energy, and social equity.",
+     "example": "Compact, walkable neighborhoods with shaded sidewalks, electric transit, energy-efficient housing, and water-smart parks.",
+     "significance": "Demonstrates how high-density cities can become hubs of innovation and low-impact living."
     }
    ]
   },
   {
    "module": 7,
-   "focus": "Indigenous traditions, behavioral incentives, community governance, laws, public policy, and adaptive leadership.",
+   "title": "Institutional Change and Leadership for Sustainability",
+   "big_question": "How do societies decide and act, and what values and leadership make solutions work?",
    "terms": [
     {
      "term": "Indigenous Knowledge",
-     "definition": "Local wisdom, understandings, and practices developed by Indigenous peoples over generations of living closely with nature.",
-     "example": "Using traditional controlled burn techniques to clear dry brush and prevent big wildfires.",
-     "significance": "Offers practical and time-tested methods for living sustainably with nature."
+     "definition": "Rich, place-based wisdom, worldviews, and practices developed by Indigenous peoples over generations of living in close relationship with their homelands.",
+     "example": "Indigenous land stewardship approaches that treat rivers, forests, and wildlife as relatives to be cared for rather than commodities to exploit.",
+     "significance": "Broadens sustainability beyond Western technical models by emphasizing reciprocity, responsibility, and long-term care."
     },
     {
-     "term": "Traditional Ecological Knowledge (TEK)",
-     "definition": "A deep body of knowledge, beliefs, and practices about plant, animal, and landscape relationships handed down over generations.",
-     "example": "Traditional native fishing practices that adjust harvest times to keep fish populations strong.",
-     "significance": "Complements modern scientific research with long-term real- world observations."
+     "term": "Traditional Ecological Knowledge",
+     "definition": "A cumulative body of hands-on ecological observations, practices, and beliefs about plants, animals, fire, water, and seasons passed down across generations.",
+     "example": "Cultural burning practices used for centuries to clear dry underbrush, support native plants, and prevent catastrophic wildfires.",
+     "significance": "Offers centuries-long local ecological insight that strengthens modern science and land management.",
+     "aliases": [
+      "Traditional Ecological Knowledge (TEK)"
+     ]
     },
     {
      "term": "Behavioral Economics",
-     "definition": "A field studying how human psychology and habits shape everyday economic choices and decisions.",
-     "example": "Automatically enrolling homeowners in clean energy options unless they choose to opt out.",
-     "significance": "Helps design simple strategies that make sustainable choices easy for everyday people."
+     "definition": "The study of how human psychology, habits, shortcuts, and social norms shape real-world choices—showing that people rarely act like purely rational calculators.",
+     "example": "Enrolling utility customers in clean energy by default (with an option to opt out) or showing households how their water use compares to neighbors.",
+     "significance": "Helps design simple, practical nudges that make sustainable choices the easiest everyday option."
     },
     {
      "term": "Ecosystem Valuation",
-     "definition": "Putting a value—monetary or qualitative—on the benefits provided by nature so they can be considered in planning.",
-     "example": "Estimating how much money a coastal wetland saves a city by preventing flood damage during storms.",
-     "significance": "Helps decision-makers see that natural areas provide immense practical and economic value."
+     "definition": "Estimating the economic or social value of nature's benefits so they can be weighed alongside conventional financial costs in policy and business decisions.",
+     "example": "Calculating the millions of dollars in avoided flood and water-treatment costs provided by an intact river floodplain.",
+     "significance": "Prevents nature's services from being treated as \"worth zero\" in budgets and development plans."
     },
     {
      "term": "Incentive",
-     "definition": "A reward, financial benefit, or push designed to encourage people to make choices aligned with sustainability goals.",
-     "example": "Offering cash rebates or tax savings to people who install solar panels or buy electric cars.",
-     "significance": "Makes sustainable options financially attractive to individuals and businesses."
+     "definition": "A financial reward, penalty, or social motivator designed to encourage individuals or organizations to act in a desired way.",
+     "example": "Tax credits for home solar panels, rebates for replacing thirsty grass lawns, or higher fees for excessive water use.",
+     "significance": "Aligns everyday self-interest with broader public sustainability goals."
     },
     {
      "term": "Institution",
-     "definition": "The established rules, laws, organizations, and cultural customs that shape how a society operates and uses resources.",
-     "example": "Water conservation boards, environmental laws, or community land agreements.",
-     "significance": "Determines how natural resources are shared, managed, and protected across society."
+     "definition": "The formal rules, laws, and agencies—as well as informal customs, norms, and shared agreements—that organize human behavior and resource use.",
+     "example": "Water management boards, zoning codes, environmental agencies, and long-standing community irrigation rules.",
+     "significance": "Shapes what actions are rewarded, allowed, or restricted across society."
     },
     {
      "term": "Governance",
-     "definition": "The overall system of decision-making, rules, and management through which communities, leaders, and organizations direct public affairs.",
-     "example": "Towns, businesses, and environmental groups meeting together to manage a shared river basin.",
-     "significance": "Determines how effectively rules are carried out to protect nature and people."
+     "definition": "The broader set of processes, structures, and relationships through which governments, communities, businesses, and nonprofits make decisions and share power over public issues.",
+     "example": "Cities, tribes, farmers, and state agencies collaborating to negotiate regional water-sharing rules.",
+     "significance": "Determines who gets a seat at the table and whether sustainability plans are fair and effective."
     },
     {
      "term": "Property Rights",
-     "definition": "Legal and social rules defining who owns, can use, or manages land, water, and natural resources.",
-     "example": "Granting local communities official legal rights to manage and protect their surrounding forests.",
-     "significance": "Gives communities clear authority to protect local natural areas from over-use."
+     "definition": "Legal or customary rules defining who owns, can access, use, manage, or exclude others from land, water, or natural resources.",
+     "example": "Granting local forest communities clear legal title to manage their woodlands, reducing illegal logging.",
+     "significance": "Clarifies responsibility and stewardship, helping prevent open-access overuse."
     },
     {
      "term": "Regulation",
-     "definition": "Official rules and mandatory standards created and enforced by government agencies to limit environmental harm.",
-     "example": "Setting strict mandatory legal limits on chemical exhaust from industrial facilities.",
-     "significance": "Sets clear ground rules to protect public health and common natural resources."
+     "definition": "Binding rules, limits, and standards set and enforced by government authorities to protect public health, safety, and the environment.",
+     "example": "Legal caps on power plant air pollution, vehicle fuel-efficiency rules, or bans on toxic pesticides.",
+     "significance": "Establishes clear, enforceable baselines that voluntary pledges alone often fail to achieve."
     },
     {
      "term": "Public Policy",
-     "definition": "Government decisions, plans, laws, and spending priorities created to solve major societal issues.",
-     "example": "Passing national legislation requiring clean electricity across all states by 2050.",
-     "significance": "Uses official public funding and authority to tackle big environmental challenges."
+     "definition": "The overall set of laws, regulations, budgets, programs, and priorities adopted by governments to address societal challenges.",
+     "example": "A state passing a clean-electricity standard paired with funding for home weatherization and public transit.",
+     "significance": "Mobilizes public authority and funding to drive large-scale sustainability progress."
     },
     {
      "term": "Stakeholder",
-     "definition": "Any person, group, or organization affected by, or having an interest in, an issue or community project.",
-     "example": "Local residents, farm owners, business managers, and river guides participating in a water supply meeting.",
-     "significance": "Ensures decisions consider everyone impacted so solutions are fair and lasting."
+     "definition": "Any person, community, organization, or group that is affected by—or can influence—a decision, project, or policy.",
+     "example": "Local residents, utility companies, city planners, and data-center operators all having a stake in desert water and power rules.",
+     "significance": "Engaging all stakeholders early leads to fairer, better-informed, and longer-lasting solutions."
     },
     {
      "term": "Sustainable Transition",
-     "definition": "A long-term transformation across society, technology, and industry toward environmentally friendly practices.",
-     "example": "Overhauling a city's transport system from gas vehicles to electric trains, buses, and safe bike lanes.",
-     "significance": "Guides large-scale shifts toward cleaner and fairer systems."
+     "definition": "A deep, long-term shift in how society's major systems—such as energy, food, housing, and transportation—operate so they stay within ecological limits and support human well-being.",
+     "example": "Moving an entire metropolitan region from car-dependent sprawl and fossil fuels to shaded transit corridors, clean grids, and circular waste systems.",
+     "significance": "Captures the big-picture institutional and cultural changes needed beyond small isolated fixes."
     },
     {
      "term": "Adaptive Governance",
-     "definition": "A flexible, learning-focused way of governing that updates rules and plans based on new environmental data.",
-     "example": "Adjusting water allocation amounts each season based on real-time river flow measurements.",
-     "significance": "Helps institutions handle unexpected weather events and climate shifts effectively."
+     "definition": "A flexible, learning-oriented approach to decision-making that monitors real-world outcomes and updates policies as environmental and social conditions change.",
+     "example": "Adjusting seasonal river water allocations based on real-time snowpack, drought forecasts, and ecosystem monitoring.",
+     "significance": "Helps institutions respond effectively to climate uncertainty and surprises instead of getting stuck in rigid, outdated rules."
     },
     {
      "term": "Sustainability Leadership",
-     "definition": "Guiding, inspiring, and organizing people, businesses, and communities toward ecologically responsible and fair choices.",
-     "example": "A mayor leading a city effort to switch to zero-waste practices and 100% clean power.",
-     "significance": "Spurs positive institutional change and builds momentum for a sustainable future."
+     "definition": "The ability to inspire, convene, and guide individuals, organizations, and communities across boundaries to tackle complex challenges fairly and courageously.",
+     "example": "A community leader bringing together residents, scientists, and local officials to launch a neighborhood cooling and clean-energy initiative.",
+     "significance": "Turns sustainability knowledge and values into real-world institutional action."
     }
    ]
+  }
+ ],
+ "supporting_terms": [
+  {
+   "term": "First Law of Thermodynamics",
+   "definition": "Energy cannot be created or destroyed; it can only change from one form to another.",
+   "example": "Plants converting sunlight into chemical energy stored in leaves during photosynthesis.",
+   "significance": "Reminds us that energy in nature must come from somewhere and simply changes form.",
+   "module": 2,
+   "supporting": true
+  },
+  {
+   "term": "Second Law of Thermodynamics",
+   "definition": "Whenever energy changes form, some of it is lost as heat, meaning usable energy decreases over time.",
+   "example": "Animals losing most of their food energy as body heat while moving and living.",
+   "significance": "Explains why energy decreases as it moves up from plants to herbivores and carnivores.",
+   "module": 2,
+   "supporting": true
+  },
+  {
+   "term": "Restoration Ecology",
+   "definition": "The practice of repairing and rebuilding ecosystems that have been damaged or destroyed by human activities.",
+   "example": "Planting native grass and removing weeds in a damaged wetland area.",
+   "significance": "Helps reverse environmental damage and bring back lost natural habitats.",
+   "module": 2,
+   "supporting": true
+  },
+  {
+   "term": "Rewilding",
+   "definition": "A conservation strategy focused on restoring natural ecosystem processes and reintroducing missing key wildlife species.",
+   "example": "Reintroducing native species like beavers to build dams and create natural wetlands.",
+   "significance": "Allows nature to heal itself and function naturally with less human effort.",
+   "module": 2,
+   "supporting": true
+  },
+  {
+   "term": "Provisioning Services",
+   "definition": "Direct physical resources collected from nature to meet basic human needs.",
+   "example": "Fresh drinking water, wood for building, wild fish, and medicinal plants.",
+   "significance": "Supplies the basic physical materials needed for daily human survival and industry.",
+   "module": 2,
+   "supporting": true
+  },
+  {
+   "term": "Regulating Services",
+   "definition": "Benefits provided when ecosystems naturally manage and balance environmental conditions.",
+   "example": "Forests storing carbon to balance climate, or plant roots stopping soil erosion during storms.",
+   "significance": "Keeps local and global weather, water, and air conditions stable and safe.",
+   "module": 2,
+   "supporting": true
+  },
+  {
+   "term": "Cultural Services",
+   "definition": "Non-material benefits people gain from nature, such as recreation, artistic inspiration, and mental well-being.",
+   "example": "Hiking in a national park, fishing, or finding spiritual peace in natural settings.",
+   "significance": "Supports human mental health, outdoor recreation, and cultural traditions.",
+   "module": 2,
+   "supporting": true
+  },
+  {
+   "term": "Primary Pollutant",
+   "definition": "A harmful substance put directly into the air or environment from an identifiable source.",
+   "example": "Exhaust gases coming directly out of an automobile tailpipe or factory chimney.",
+   "significance": "Directly targeted by laws and clean air policies to stop pollution at the source.",
+   "module": 3,
+   "supporting": true
+  },
+  {
+   "term": "Secondary Pollutant",
+   "definition": "A pollutant that forms in the air when primary pollutants react chemically with sunlight, moisture, or other chemicals.",
+   "example": "Smog and ground-level ozone forming on hot, sunny afternoons from vehicle fumes.",
+   "significance": "Requires addressing multiple pollution sources at once because it forms in the atmosphere.",
+   "module": 3,
+   "supporting": true
+  },
+  {
+   "term": "Land Use Change",
+   "definition": "Conversion or modification of one land type like forests, prairies, or wetlands to agricultural, urban, or industrial areas, or vice versa.",
+   "example": "Clearing natural forests to build suburban housing or farm pasture.",
+   "significance": "The leading direct cause of habitat loss and wildlife declines worldwide.",
+   "module": 3,
+   "supporting": true
+  },
+  {
+   "term": "Stock",
+   "definition": "An accumulation or reservoir of material, energy, or information that builds up or drains over time.",
+   "example": "The amount of water stored in a lake, or the total amount of greenhouse gas in the atmosphere.",
+   "significance": "Buffers systems against sudden changes and gives them stability or inertia.",
+   "module": 4,
+   "supporting": true
+  },
+  {
+   "term": "Flow",
+   "definition": "The speed or rate at which material, energy, or information moves into or out of a stock over time.",
+   "example": "The amount of water flowing into a reservoir through rain versus out through pipes.",
+   "significance": "Changing flows is the main way to change the amount of material in a stock.",
+   "module": 4,
+   "supporting": true
+  },
+  {
+   "term": "Open System",
+   "definition": "A system that continuously takes in and gives out both energy and physical matter to its surrounding environment.",
+   "example": "A river ecosystem taking in rainwater and sunlight while letting leaves and water flow downstream.",
+   "significance": "Matches how most real natural systems interact freely with their surroundings.",
+   "module": 4,
+   "supporting": true
+  },
+  {
+   "term": "Closed System",
+   "definition": "A system that exchanges energy with the outside world, but keeps all of its physical matter inside.",
+   "example": "Planet Earth, which receives solar energy and radiates heat, but keeps the same physical matter on the planet.",
+   "significance": "Reminds us that physical resources on Earth are limited and must be recycled.",
+   "module": 4,
+   "supporting": true
+  },
+  {
+   "term": "Positive Feedback Loop",
+   "definition": "A cycle where a change in a system causes actions that amplify, reinforce and speed up that same change.",
+   "example": "Warming temperatures melting ice, which absorbs more solar heat and speeds up warming.",
+   "significance": "Pushes systems toward fast growth or sudden collapse.",
+   "module": 4,
+   "supporting": true
+  },
+  {
+   "term": "Negative Feedback Loop",
+   "definition": "A self-correcting cycle where a change triggers a response that brings the system back toward balance.",
+   "example": "Sweating to cool your body down when you get too hot.",
+   "significance": "Maintains stability and keeps systems working within safe boundaries.",
+   "module": 4,
+   "supporting": true
+  },
+  {
+   "term": "Precautionary Principle",
+   "definition": "Taking protective action to prevent severe environmental harm, even if full scientific certainty is not yet established.",
+   "example": "Restricting a new industrial chemical before decades of testing prove its exact long-term harm.",
+   "significance": "Puts safety first when dealing with high-risk environmental choices.",
+   "module": 4,
+   "supporting": true
+  },
+  {
+   "term": "System Dynamics",
+   "definition": "A method for studying and modeling how complex systems change over time using stocks, flows, and feedback loops.",
+   "example": "Using computer models to see how city growth, water use, and rainfall connect over decades.",
+   "significance": "Helps planners test solutions in a model before trying them in real life.",
+   "module": 4,
+   "supporting": true
+  },
+  {
+   "term": "Food Security",
+   "definition": "When all people have consistent, reliable access to enough safe and nutritious food to live a healthy life.",
+   "example": "A region maintaining affordable food markets and emergency grain stores during droughts.",
+   "significance": "A fundamental goal for human health, community stability, and social well-being.",
+   "module": 5,
+   "supporting": true
+  },
+  {
+   "term": "Food Sovereignty",
+   "definition": "The right of people and communities to control how food is produced, distributed, and consumed in ways that are socially, culturally, and environmentally sustainable.",
+   "example": "A local farming community choosing to grow traditional crops using sustainable farming practices rather than relying on imported food or industrial agriculture",
+   "significance": "Food sovereignty promotes local control, food security, cultural preservation, environmental stewardship, and resilient food systems.",
+   "module": 5,
+   "supporting": true
+  },
+  {
+   "term": "Energy Return on Investment (EROI)",
+   "definition": "The ratio of usable energy delivered by a source compared to the energy spent getting and refining it.",
+   "example": "An oil well yielding 30 barrels of usable oil for every 1 barrel of energy spent drilling.",
+   "significance": "Helps evaluate whether a new energy source delivers a good net energy gain.",
+   "module": 5,
+   "supporting": true
+  },
+  {
+   "term": "Sustainability Trade-off",
+   "definition": "A situation where making progress toward one green goal creates unintended challenges for another.",
+   "example": "Clearing trees to install large fields of solar panels.",
+   "significance": "Requires balanced planning to ensure solutions do not create new environmental issues.",
+   "module": 5,
+   "supporting": true
+  },
+  {
+   "term": "Anthropogenic Pressure",
+   "definition": "The total strain put on nature by human activity, including land development, pollution, and resource extraction.",
+   "example": "Overfishing, chemical runoff, and warm water combined stressing coastal coral reefs.",
+   "significance": "Measures total human burden on the planet's natural ecosystems.",
+   "module": 5,
+   "supporting": true
   }
  ]
 }

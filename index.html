@@ -57,6 +57,8 @@ h2 { font:400 clamp(28px, 4vw, 40px)/1.1 var(--display); color:var(--head); marg
 .card.review { border-top-color:var(--head); }
 .card .meta { font:600 14px var(--body); letter-spacing:.12em; text-transform:uppercase; color:var(--mute); }
 .card h3 { font:400 26px/1.15 var(--display); color:var(--head); margin:8px 0 10px; }
+.module .bq { font:400 19px/1.4 var(--body); color:var(--mute); margin:-6px 0 20px; }
+.module .bq b { color:var(--head); }
 .card .go { display:inline-flex; align-items:center; gap:8px; font:700 17px var(--body); color:var(--red); }
 
 /* === ACCESS GATE === the lecture list shows after the access code or instructor sign-in */
@@ -128,7 +130,8 @@ footer { border-top:1px solid var(--line); padding:28px 16px 40px; font-size:17p
        this hides the list; it does not make the files secret. -->
   <template id="lectures">
   <section class="module">
-    <h2><span>Module 1</span>Sustainability for Our Planet</h2>
+    <h2><span>Module 1</span>Our Planet and Sustainability Thinking</h2>
+    <p class="bq"><b>Big question:</b> What does it mean to sustain something, and how does the social-ecological-technological systems (SETs) framework guide us?</p>
     <div class="grid">
       <a class="card" href="lectures/m1-l1-triple-bottom-line/"><div class="meta">Lecture 2 · M1 L1</div><h3>The Triple Bottom Line of Sustainability</h3><span class="go">Open lecture →</span></a>
       <a class="card" href="lectures/m1-l2-environmental-science/"><div class="meta">Lecture 3 · M1 L2</div><h3>Environmental science in sustainability</h3><span class="go">Open lecture →</span></a>
@@ -137,13 +140,15 @@ footer { border-top:1px solid var(--line); padding:28px 16px 40px; font-size:17p
     </div>
   </section>
   <section class="module">
-    <h2><span>Module 2</span>Why Do We Need Healthy Ecosystems?</h2>
+    <h2><span>Module 2</span>Human Impacts on Ecosystems and Ecosystem Services</h2>
+    <p class="bq"><b>Big question:</b> How do human activities change ecosystems, and what do we lose when ecosystem services decline?</p>
     <div class="grid">
       <a class="card review" href="lectures/m2-review-grand-canyon/"><div class="meta">M2 · TA-led review</div><h3>Ecosystem Services of the Grand Canyon</h3><span class="go">Open lecture →</span></a>
     </div>
   </section>
   <section class="module">
-    <h2><span>Module 3</span>Societal Role in Maintaining Healthy Life-Supporting Systems</h2>
+    <h2><span>Module 3</span>Healthy Life-Supporting Systems</h2>
+    <p class="bq"><b>Big question:</b> What keeps air, water, soil, and land healthy enough to support life, and how close are we to their limits?</p>
     <div class="grid">
       <a class="card" href="lectures/m3-l1-demographic-transition/"><div class="meta">Lecture 8 · M3 L1</div><h3>Population and consumption</h3><span class="go">Open lecture →</span></a>
       <a class="card" href="lectures/m3-l3-atmosphere/"><div class="meta">Lecture 10 · M3 L3</div><h3>Atmosphere, weather, and pollution</h3><span class="go">Open lecture →</span></a>
@@ -151,7 +156,8 @@ footer { border-top:1px solid var(--line); padding:28px 16px 40px; font-size:17p
     </div>
   </section>
   <section class="module">
-    <h2><span>Module 4</span>Systems Dynamics in Sustainability</h2>
+    <h2><span>Module 4</span>Earth Systems Dynamics and Biogeochemical Cycles</h2>
+    <p class="bq"><b>Big question:</b> How do energy and materials move through natural and human systems?</p>
     <div class="grid">
       <a class="card" href="lectures/m4-l1-geosphere-soil-land-use/"><div class="meta">Lecture 11 · M4 L1</div><h3>Geosphere, soil, and land use</h3><span class="go">Open lecture →</span></a>
       <a class="card" href="lectures/m4-l1-exercises/"><div class="meta">Lecture 11 · M4 L1</div><h3>Geosphere, soil, and land use: in-class exercises</h3><span class="go">Open exercises →</span></a>
@@ -163,7 +169,8 @@ footer { border-top:1px solid var(--line); padding:28px 16px 40px; font-size:17p
     </div>
   </section>
   <section class="module">
-    <h2><span>Module 5</span>Interconnected SETs and Sustainability Issues</h2>
+    <h2><span>Module 5</span>Complex Sustainability Challenges - 1</h2>
+    <p class="bq"><b>Big question:</b> How do food, energy, water, and climate interconnect, and what trade-offs shape the solutions?</p>
     <div class="grid">
       <a class="card" href="lectures/m5-l1-food-agriculture-systems/"><div class="meta">Lecture 14 · M5 L1</div><h3>Sustainable food and agricultural systems</h3><span class="go">Open lecture →</span></a>
       <a class="card" href="lectures/m5-l1-exercises/"><div class="meta">Lecture 14 · M5 L1</div><h3>Class Exercise 14: food systems</h3><span class="go">Open exercises →</span></a>
@@ -175,7 +182,8 @@ footer { border-top:1px solid var(--line); padding:28px 16px 40px; font-size:17p
     </div>
   </section>
   <section class="module">
-    <h2><span>Module 6</span>Complex Socio-economic Issues and Sustainable Innovations</h2>
+    <h2><span>Module 6</span>Complex Sustainability Challenges - 2</h2>
+    <p class="bq"><b>Big question:</b> How do risk, health, and equity play out in communities, cities, and the economy, and how do we build resilience?</p>
     <div class="grid">
       <a class="card" href="lectures/m6-l1-waste-circular-economy/"><div class="meta">Lecture 17 · M6 L1</div><h3>Waste and the circular economy</h3><span class="go">Open lecture →</span></a>
       <a class="card" href="lectures/m6-l1-exercises/"><div class="meta">Lecture 17 · M6 L1</div><h3>Class Exercise 17: ASU Zero Waste, iPhone life cycle and a more sustainable residence hall</h3><span class="go">Open exercises →</span></a>
@@ -187,18 +195,14 @@ footer { border-top:1px solid var(--line); padding:28px 16px 40px; font-size:17p
     </div>
   </section>
   <section class="module">
-    <h2><span>Module 7</span>Institutional Change for Sustainability</h2>
+    <h2><span>Module 7</span>Institutional Change and Leadership for Sustainability</h2>
+    <p class="bq"><b>Big question:</b> How do societies decide and act, and what values and leadership make solutions work?</p>
     <div class="grid">
       <a class="card" href="lectures/m7-l2-collective-action/"><div class="meta">Lecture 21 · M7 L2</div><h3>Human Behavior and Decision Making</h3><span class="go">Open lecture →</span></a>
       <a class="card" href="lectures/m7-l2-exercises/"><div class="meta">Lecture 21 · M7 L2</div><h3>Class Exercise 21: drive until you qualify?</h3><span class="go">Open exercises →</span></a>
       <a class="card review" href="lectures/m7-review-systems-analysis/"><div class="meta">M7 · Class Exercise</div><h3>Systems analysis for sustainability: the LA River</h3><span class="go">Open exercise →</span></a>
-    </div>
-  </section>
-  <section class="module">
-    <h2><span>Module 8</span>Collaboration, Partnership and Sustainable Futures</h2>
-    <div class="grid">
-      <a class="card" href="lectures/m8-l1-policy-governance/"><div class="meta">Lecture 22 · M8 L1</div><h3>Policy and governance in sustainability</h3><span class="go">Open lecture →</span></a>
-      <a class="card" href="lectures/m8-l1-exercises/"><div class="meta">Lecture 22 · M8 L1</div><h3>Class Exercise 22: stakeholders, policy tools and adaptive rules</h3><span class="go">Open exercises →</span></a>
+      <a class="card" href="lectures/m8-l1-policy-governance/"><div class="meta">Lecture 22 · M7 L4</div><h3>Policy and governance in sustainability</h3><span class="go">Open lecture →</span></a>
+      <a class="card" href="lectures/m8-l1-exercises/"><div class="meta">Lecture 22 · M7 L4</div><h3>Class Exercise 22: stakeholders, policy tools and adaptive rules</h3><span class="go">Open exercises →</span></a>
     </div>
   </section>
   <section class="module">

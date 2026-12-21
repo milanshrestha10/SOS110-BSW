@@ -8,14 +8,27 @@
    =========================================== */
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
+/* Every glossary term as a flat list: the official glossary topics first, then the
+   older names they replace (aliases) and supporting terms, so decks that look a term
+   up by an older name still find it. */
+export function termList(course) {
+  const out = [];
+  course.glossary.forEach(g => g.terms.forEach(t => {
+    out.push({ ...t, glossary_module: g.module });
+    (t.aliases || []).forEach(a => out.push({ ...t, term: a, glossary_module: g.module }));
+  }));
+  (course.supporting_terms || []).forEach(t => out.push(t));
+  return out;
+}
+
 export async function loadSession(sessionId, courseUrl = '../../course/course.json') {
   const course = await (await fetch(courseUrl)).json();
   const all = course.modules.flatMap(m => m.sessions.map((s, i) => ({ ...s, n: i + 1, module: m })));
   const i = all.findIndex(s => s.id === sessionId);
   if (i < 0) throw new Error(`Unknown session ${sessionId}`);
   const s = all[i];
-  const gloss = course.glossary.find(g => g.module === s.module.glossary_module);
-  const terms = s.terms.map(t => gloss.terms.find(g => g.term === t));
+  const all_terms = termList(course);
+  const terms = s.terms.map(t => all_terms.find(g => g.term === t)).filter(Boolean);
   return { course, session: s, next: all[i + 1], terms };
 }
 

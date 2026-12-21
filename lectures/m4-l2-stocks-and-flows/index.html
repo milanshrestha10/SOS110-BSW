@@ -322,7 +322,7 @@
   <img class="hero-img" src="img/globe-hero.jpg" alt="A glowing golden globe wrapped in a web of connected points and lines, over a dark city">
   <div class="hero-scrim"></div>
   <div class="hero-text">
-    <div class="hero-badge reveal"><b>M<em>04</em></b><span data-fill="module-title">Systems Dynamics in Sustainability</span></div>
+    <div class="hero-badge reveal"><b>M<em>04</em></b><span data-fill="module-title">Earth Systems Dynamics and Biogeochemical Cycles</span></div>
     <div class="title-k reveal d2">Lecture 12 · S&amp;M Chapter 10</div>
     <h1 class="reveal d2">Stocks and flows in <em>Earth's systems</em></h1>
     <p class="hero-sub reveal d3" style="max-width:820px">How stocks fill and drain, and how feedback loops speed change up or slow it down.</p>
@@ -1041,7 +1041,7 @@
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, termList } from '../../shared/course.js';
 
 const LECTURE = 'm4-s2';
 const $ = (s, r = document) => r.querySelector(s);
@@ -1076,7 +1076,7 @@ const KEY_TERMS = [
   ['Leverage point', 'alert', 'green', ['Leverage Point'], 'National energy-efficiency standards: one rule changes millions of appliances and cars at once, so a small change has a large effect.'],
 ];
 function showTerms({ course }) {
-  const gloss = course.glossary.flatMap(g => g.terms);
+  const gloss = termList(course);
   const def = name => (gloss.find(x => x.term === name) || {}).definition || '';
   const short = name => name.replace(' Loop', '').replace(' (CLD)', '');
   const cards = KEY_TERMS.map(([term, i, tone, names, example]) => {

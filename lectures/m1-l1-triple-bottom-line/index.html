@@ -154,7 +154,7 @@
   <img class="hero-img" src="img/hero-tree.jpg" alt="A single tree on open ground, ringed by icons for energy, housing, recycling, plants, water and wind">
   <div class="hero-scrim"></div>
   <div class="hero-text">
-    <div class="hero-badge reveal"><b>M<em>01</em></b><span data-fill="module-title">Sustainability for Our Planet</span></div>
+    <div class="hero-badge reveal"><b>M<em>01</em></b><span data-fill="module-title">Our Planet and Sustainability Thinking</span></div>
     <div class="title-k reveal d2">Lecture 1 · Introduction to sustainability concepts</div>
     <h1 class="reveal d2">Sustainability and <em>sustainable development</em></h1>
     <p class="hero-sub reveal d3">What sustainability means, why it matters for every career, and how we weigh Earth, economy and equity together.</p>
@@ -176,7 +176,7 @@
 <section class="slide">
   <div class="rail"><b>1</b><span>Module 1</span></div>
   <div class="content fill">
-    <div class="k reveal">Module <span data-fill="module-num">1</span> · <span data-fill="module-title">Sustainability for Our Planet</span></div>
+    <div class="k reveal">Module <span data-fill="module-num">1</span> · <span data-fill="module-title">Our Planet and Sustainability Thinking</span></div>
     <h2 class="reveal d2">Where this module is <em>going</em></h2>
     <div class="glance">
       <div class="card accent reveal d3"><span class="tag">Learning objectives · by the end of Module 1 you can</span>
@@ -628,7 +628,7 @@
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, termList } from '../../shared/course.js';
 
 const LECTURE = 'm1-s1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -664,7 +664,7 @@ const KEY_TERMS = [
   ['Non-Western Views', 'users', '', 'Ways of knowing, often Indigenous, that see people as part of nature, not separate from it.', 'Treating a river or a salmon run as a relative to care for.'],
 ];
 function showTerms({ course }) {
-  const gloss = course.glossary.flatMap(g => g.terms);
+  const gloss = termList(course);
   const cards = KEY_TERMS.map(([term, i, tone, definition, example]) => {
     const g = gloss.find(x => x.term === term);
     const name = term === 'Sustainable Development Goals (SDGs)' ? 'The SDGs' : term.replace(/ \(.*\)$/, '');
