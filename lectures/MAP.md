@@ -99,13 +99,13 @@ The glossary topics each session teaches (`terms` in `course/course.json`). Modu
 
 - `m4-s1` Geosphere, soil, and land use: Systems Thinking; Threshold; Tipping Point
 - `m4-s2` Stocks-and-flows (systems dynamics): Stocks and Flows; Feedback Loops; Leverage Point; Causal Loop Diagram; Systems Mapping
-- `m4-s3` Carbon cycle and climate change: Carbon Cycle; Nitrogen Cycle; Phosphorus Cycle
+- `m4-s3` Carbon cycle and climate change: Carbon Emissions; Greenhouse Gases; Greenhouse Effect; Climate Drivers and Impacts; Carbon Cycle; Nitrogen Cycle; Phosphorus Cycle
 - `m4-s4` Review Exercise 2: Mapping a biogeochemical cycle: Biogeochemical Cycle; Reservoir; Flux; Source; Sink; Residence Time
 
 **M5 · Complex Sustainability Challenges - 1** (How do food, energy, water, and climate interconnect, and what trade-offs shape the solutions?)
 
 - `m5-s1` Sustainable food systems: Food Systems; Food Security and Sovereignty; Agricultural Intensification; Regenerative Agriculture
-- `m5-s2` The FEWs nexus and energy systems: Food-Energy-Water Nexus; Fossil Fuel; Carbon Emissions; Greenhouse Gases; Greenhouse Effect; Climate Drivers and Impacts
+- `m5-s2` The FEWs nexus and energy systems: Food-Energy-Water Nexus; Fossil Fuel
 - `m5-s3` Green energy and energy equity: Decarbonization; Renewable Energy; Energy Transition; Energy Efficiency
 - `m5-s4` Complexity and cascading risks: Coupled Systems; Mitigation; Adaptation; Adaptive Capacity
 
