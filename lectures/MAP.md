@@ -12,7 +12,7 @@ One row per class session in `course/course.json`. Since 2026-12-21 the module s
 |---|---|---|---|---|---|
 | M0 | m0-s1 | Welcome and course introduction | | | Not built |
 | M1 | m1-s1 | Lecture 1 · Sustainability and sustainable development | `m1-l1-triple-bottom-line` | `Lecture01_IntroductionToSustainability.pdf` | **Converted** |
-| M1 | m1-s2 | Environmental science in sustainability | `m1-l2-environmental-science` | | Older design |
+| M1 | m1-s2 | Socio-ecological-technological systems in sustainability | `m1-l2-environmental-science` (folder name kept) | `Lecture02_SocioEcologicalTechnologicalSystemsInSustainability.pdf` | **Converted** |
 | M1 | m1-s3 | Social sustainability | `m1-l3-social-sustainability` | | Older design |
 | M1 | m1-s4 | Review · Socio-ecological-technological systems | `m1-review-sets` | | Older design |
 | M2 | m2-s1 | Thermodynamics, energy, and matter | | | Not built |
@@ -77,9 +77,9 @@ The glossary topics each session teaches (`terms` in `course/course.json`). Modu
 **M1 · Our Planet and Sustainability Thinking** (What does it mean to sustain something, and how does the social-ecological-technological systems (SETs) framework guide us?)
 
 - `m1-s1` The Triple Bottom Line of Sustainability: Definitions and Dimensions of Sustainability; Triple Bottom Line; SDGs (Sustainable Development Goals); Wicked Problems
-- `m1-s2` Environmental science in sustainability: Earth as a System; Intrinsic Value; Utilitarian Value; Resilience
-- `m1-s3` Social sustainability: Economic Decisions; Externality; Trade-off; Tragedy of the Commons; Collective Action; Environmental Justice (introduced)
-- `m1-s4` Socio-ecological-technological systems: SETs (Socio-Ecological-Technological Systems); Feedback Loop (introduced)
+- `m1-s2` Socio-ecological-technological systems in sustainability: Earth as a System; SETs (Socio-Ecological-Technological Systems); Feedback Loop (introduced); Resilience
+- `m1-s3` Social sustainability: Economic Decisions; Externality; Trade-off; Tragedy of the Commons; Collective Action; Environmental Justice (introduced); Intrinsic Value; Utilitarian Value
+- `m1-s4` Review · Systems thinking and SETs: no new terms (practice drawing SETs)
 
 **M2 · Human Impacts on Ecosystems and Ecosystem Services** (How do human activities change ecosystems, and what do we lose when ecosystem services decline?)
 

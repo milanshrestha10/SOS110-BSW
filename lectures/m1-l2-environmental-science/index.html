@@ -4,93 +4,239 @@
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>M1 L2 Environmental science in sustainability · SOS110</title>
+<title>Lecture 2 Socio-ecological-technological systems · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30b">
 <style>
 /* === LECTURE-ONLY STYLES === */
-.sort-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--paper-2);font-size:27px;line-height:1.3}
-.sort-row button{font:700 21px var(--body);border:2px solid var(--Blue);background:transparent;color:var(--Blue);border-radius:999px;padding:8px 18px;cursor:pointer}
+.signin{display:flex;gap:16px;align-items:center;margin:20px 0}
+.fig.plain{border:0;background:transparent}
+.fig.plain img{display:block;width:100%;height:auto}
+.credit{font-size:16px;color:var(--mute);margin-top:6px}
+.take{margin-top:34px;background:var(--Blue);color:var(--paper);border-radius:18px;padding:24px 34px;font-size:29px;line-height:1.4}
+.take b{display:block;font:700 18px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--golden);margin-bottom:6px}
+/* key terms: six flip cards, three across */
+.vocab.six{flex:1;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:22px}
+.vocab.six .vcard{height:auto}
+.vocab.six .vcard .f,.vocab.six .vcard .b{padding:20px 24px}
+.vocab.six .vcard h4{font-size:38px;margin-bottom:10px}
+.vocab.six .vcard h4 .ico{width:38px;height:38px}
+.vocab.six .vcard p{font-size:27px;line-height:1.38}
+.vocab.six .vcard .b p{font-size:26px}
+/* module at a glance */
+.glance{flex:1;display:grid;grid-template-columns:1.4fr 1fr;gap:40px}
+.glance .card{padding:34px 40px}
+.glance .num{font-size:31px;line-height:1.4;margin-top:16px}
+.glance .num li{margin:26px 0}
+.glance ul.clean{font-size:31px;line-height:1.35;margin-top:16px}
+.glance ul.clean li{margin:22px 0}
+/* review quiz and quick questions */
+.quiz{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px}
+.q{border-bottom:1px solid var(--paper-2);padding-bottom:14px}
+.q p{font-size:24px;line-height:1.35;margin-bottom:10px}
+.q p b{color:var(--Blue);margin-right:6px}
+.q .ch{display:flex;flex-wrap:wrap;gap:10px}
+.q button{font:400 20px var(--body);border:2px solid var(--paper-2);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 18px;cursor:pointer}
+.q button:hover{border-color:var(--Sky)}
+.q button.on{border-color:var(--Blue);background:rgba(66,168,191,.16)}
+.q.done button.right{border-color:#2e7d5b;background:#2e7d5b;color:#fff}
+.q.done button.on.wrong{border-color:#b3452c;background:rgba(179,69,44,.12)}
+.q .why{display:none;font-size:18px;color:var(--mute);margin-top:8px}
+.q.done .why{display:block}
+.fill .quiz{flex:1;grid-auto-rows:1fr;gap:0 48px}
+.fill .q{display:flex;flex-direction:column;justify-content:center;padding:8px 0 18px}
+.fill .q p{font-size:27px;margin-bottom:14px}
+.fill .q button{font-size:23px;padding:9px 22px}
+.mq{display:grid;grid-template-columns:1fr 1fr;gap:28px 48px}
+.mq .q p{font-size:30px}
+.mq .q button{font-size:24px;padding:10px 24px}
+.mq .q .why{font-size:22px}
+/* four skills strip */
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:30px}
+.skills div{border-left:6px solid var(--golden);padding:6px 0 6px 18px;font:700 20px var(--body);letter-spacing:.12em;text-transform:uppercase}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px}
+.stats div{border-left:6px solid var(--golden);padding:4px 0 4px 20px}
+.stats b{display:block;font:400 54px/1.05 var(--display);color:var(--Blue)}
+.stats span{font-size:22px;line-height:1.35;color:var(--mute);display:block;margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.chips span{font-size:24px;background:var(--card);border:2px solid var(--paper-2);border-radius:999px;padding:8px 20px}
+/* Brundtland quote */
+.quote{font:400 54px/1.25 var(--display);max-width:1500px;border-left:10px solid var(--golden);padding-left:40px;margin:0 0 18px}
+.quote-src{font-size:24px;color:var(--mute);padding-left:50px;margin-bottom:44px}
+/* three pillars, Earth, Economy, Equity */
+.pill3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.pill3 .card{padding:22px 28px}
+.pill3 .card p{font-size:24px}
+/* sorting games */
+.sort-row{display:grid;grid-template-columns:1fr auto auto auto;align-items:center;gap:12px;padding:13px 0;border-bottom:1px solid var(--paper-2);font-size:27px;line-height:1.3}
+.sort-row.two{grid-template-columns:1fr auto auto}
+.sort-row button{font:700 21px var(--body);border:2px solid var(--Blue);background:transparent;color:var(--Blue);border-radius:999px;padding:7px 18px;cursor:pointer}
 .sort-row button.on{background:var(--Blue);color:var(--paper)}
 .sort-row.good button.on{background:#2e7d5b;border-color:#2e7d5b}
 .sort-row.bad button.on{background:#b3452c;border-color:#b3452c}
-/* science wheel on slide 6 */
-.flow{display:flex;align-items:center;gap:18px;margin-top:34px;font-size:24px}
-.flow span{background:var(--card);border:2px solid var(--paper-2);border-radius:999px;padding:10px 24px}
-.flow i{font-style:normal;color:var(--Blue);font:400 34px var(--display)}
-/* ball-and-valley diagrams */
-.valleys{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:10px}
-.valley{background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:22px 28px 20px}
-.valley svg{display:block;width:100%;height:auto}
-.valley .land{fill:none;stroke:var(--deep);stroke-width:6;stroke-linecap:round}
-.valley .ball{fill:var(--golden);stroke:var(--ink);stroke-width:3}
-.valley .lbl{font:700 20px 'PT Serif',Georgia,serif;fill:var(--mute)}
-.valley .push{stroke:var(--Blue);stroke-width:4;fill:none;marker-end:url(#arr)}
-.valley h3{font-size:34px;margin-bottom:4px}
-.valley p{font-size:24px;line-height:1.4}
-/* shallow lake simulation */
-.lake{height:170px;border-radius:50% / 40%;display:flex;flex-direction:column;align-items:center;justify-content:center;font:400 34px var(--display);color:#fff;transition:background 1s var(--ease);margin:8px 0 14px}
-.lake small{display:block;font:400 20px var(--body);opacity:.9}
-.gauge .v.sm{font-size:92px}
-.hyst{display:block;width:100%;height:auto;margin-top:10px}
-.hyst .ax{stroke:var(--mute);stroke-width:1.5}
-.hyst text{font:400 15px 'PT Serif',Georgia,serif;fill:var(--mute)}
-.hyst polyline{fill:none;stroke:var(--Blue);stroke-width:3;stroke-linejoin:round}
-.hyst circle{fill:var(--golden);stroke:var(--ink);stroke-width:2}
-.sim .btn{font-size:24px;padding:14px 28px}
-.sim ol.num li{padding-left:58px;margin:6px 0 14px}
-.sim ol.num li::before{width:40px;height:40px;top:-2px;font-size:22px;line-height:40px}
-/* CO2 chart */
-.co2 svg{display:block;width:100%;height:auto}
-.co2 .grid-l{stroke:var(--paper-2);stroke-width:1.5}
-.co2 .line{fill:none;stroke:var(--Blue);stroke-width:5;stroke-linejoin:round}
-.co2 .dot{fill:var(--Blue);stroke:var(--card);stroke-width:3}
-.co2 .dot.sel{fill:var(--golden);stroke:var(--ink)}
-.co2 text{font:400 20px 'PT Serif',Georgia,serif;fill:var(--mute)}
-.co2 text.val{font-weight:700;fill:var(--ink)}
-select.field{width:auto;font-size:28px;padding:10px 16px}
-.signin{display:flex;gap:16px;align-items:center;margin:20px 0}
-.steps{display:flex;gap:18px;margin-top:30px}
-.steps div{flex:1;background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:18px 22px;font-size:24px;line-height:1.35}
+.sort-row .why{grid-column:1/-1;font-size:21px;color:var(--mute);display:none}
+.show-why .sort-row .why{display:block}
+.fill .sorter{flex:1;grid-auto-rows:1fr}
+.fill .sorter .sort-row{font-size:30px}
+/* think-pair-share */
+.steps{font-size:26px;line-height:1.4;color:var(--ink);margin:0 0 28px}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
+.ans label{display:block;font:700 21px/1.3 var(--body);margin-bottom:6px}
+.ans label i{font-style:normal;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--Blue);color:var(--paper);font:400 20px var(--display);margin-right:8px}
+.ans textarea,.ans input,.ans select{width:100%;font:400 21px/1.35 var(--body);color:var(--ink);background:var(--card);border:2px solid var(--paper-2);border-radius:12px;padding:10px 14px;resize:none}
+.ans textarea:focus,.ans input:focus,.ans select:focus{outline:3px solid var(--Sky);outline-offset:1px}
+.ans.six{flex:1;grid-template-rows:repeat(3,1fr);gap:24px 44px}
+.ans.six label{font-size:25px;margin-bottom:10px}
+.ans.six textarea{height:calc(100% - 46px);min-height:90px;font-size:22px}
+.ans.six select{font-size:22px}
+/* town budget simulation */
+.budget{display:flex;justify-content:space-between;align-items:center;font-size:26px;padding:12px 20px;border-radius:12px;background:var(--card);border:2px solid var(--paper-2);margin-bottom:6px}
+.budget b{font:400 34px var(--display)}
+.budget.over{border-color:#b3452c;color:#b3452c}
+.pbar{display:grid;grid-template-columns:150px 1fr 64px;gap:14px;align-items:center;font-size:24px;text-align:left;margin-top:16px}
+.pbar .t{height:30px;background:var(--paper-2);border-radius:4px;overflow:hidden}
+.pbar .t i{display:block;height:100%;border-radius:0 4px 4px 0;transition:width .5s var(--ease)}
+.pbar b{font:400 32px var(--display);text-align:right}
+.pbar.weak span{color:#b3452c;font-weight:700}
+/* SDG tiles */
+.sdgs{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.fill .sdgs{flex:1;grid-auto-rows:1fr}
+.sdg{background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:12px 16px;font-size:21px;line-height:1.25;transition:background .5s,color .5s,border-color .5s}
+.sdg b{display:block;font:400 34px/1 var(--display);color:var(--Blue);margin-bottom:4px;transition:color .5s}
+.sdg.legend{background:transparent;border:0;font-size:19px;color:var(--mute);display:flex;flex-direction:column;gap:6px;justify-content:center}
+.sdg.legend i{display:inline-block;width:18px;height:18px;border-radius:4px;vertical-align:-2px;margin-right:8px}
+.cake .sdg.bio{background:var(--Green);border-color:var(--Green)}
+.cake .sdg.soc{background:var(--golden);border-color:var(--golden)}
+.cake .sdg.eco{background:var(--Blue);border-color:var(--Blue);color:var(--paper)}
+.cake .sdg.part{background:var(--deep);border-color:var(--deep);color:var(--paper)}
+.cake .sdg.eco b,.cake .sdg.part b,.cake .sdg.bio b,.cake .sdg.soc b{color:inherit}
+.sdg.legend{visibility:hidden}
+.cake .sdg.legend{visibility:visible}
+.career{display:grid;gap:22px}
+.career div{display:grid;grid-template-columns:72px 200px 1fr;gap:18px;align-items:center;font-size:25px;line-height:1.35}
+.career h3{margin:0;font-size:36px}
+
+/* Lecture 2 only */
 .steps b{display:block;font:400 30px var(--display);color:var(--Blue)}
+.steps div{flex:1;background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:18px 22px;font-size:24px;line-height:1.35}
+.venn{display:block;width:100%;height:auto}
+.venn text{font:400 34px 'DM Serif Display',Georgia,serif;fill:#2b2b2b}
+.venn .s{font:400 22px 'PT Serif',Georgia,serif;fill:#2b2b2b}
+.web{display:block;width:100%;height:auto}
+.web circle{stroke:#2b2b2b;stroke-width:3}
+.web text{font:700 21px 'PT Serif',Georgia,serif;fill:#2b2b2b;text-anchor:middle}
+.web .arr{stroke:#2b2b2b;stroke-width:5;fill:none;marker-end:url(#wa)}
+.web .heat{stroke:#b3452c;stroke-width:4;fill:none;stroke-dasharray:9 7;marker-end:url(#wh)}
+.web .lbl{font:400 20px 'PT Serif',Georgia,serif;font-weight:400;fill:#555}
+.tree3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.tree3 .card{padding:26px 30px}
+.tree3 h3{font-size:40px;margin-bottom:10px}
+.tree3 .sub{display:flex;gap:10px;margin:12px 0 4px}
+.tree3 .sub span{flex:1;text-align:center;font:700 19px var(--body);background:var(--paper);border:2px solid var(--paper-2);border-radius:10px;padding:8px 6px}
+.tree3 ul.clean{font-size:25px;line-height:1.35;margin-top:10px}
+.ppl{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+.chart{background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:18px 22px}
+.chart svg{display:block;width:100%;height:auto}
+.chart .ln{fill:none;stroke-width:5;stroke-linejoin:round}
+.chart .ax{stroke:var(--mute);stroke-width:1.5}
+.chart text{font:400 17px 'PT Serif',Georgia,serif;fill:var(--mute)}
+.legend2{display:flex;gap:26px;font-size:23px;margin:8px 0 2px}
+.legend2 i{display:inline-block;width:26px;height:8px;border-radius:4px;margin-right:8px;vertical-align:middle}
+.sim-btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px}
+.sim-btns .btn{font-size:23px;padding:12px 24px}
+.sim-read{font-size:26px;line-height:1.4;margin-top:16px;min-height:74px}
+.sim-read b{color:var(--Blue)}
+.photo{width:100%;display:block;border-radius:16px;border:2px solid var(--paper-2)}
+.sort-row.three{grid-template-columns:1fr auto auto auto}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-10-30">
 </head>
 <body>
-<div class="deck-viewport"><main class="deck-stage webapp" id="deckStage">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-earth" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1"/><path d="M12 18h1"/><path d="M7 18h1"/></symbol>
+  <symbol id="i-mountain" viewBox="0 0 24 24"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></symbol>
+  <symbol id="i-sprout" viewBox="0 0 24 24"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></symbol>
+  <symbol id="i-pick" viewBox="0 0 24 24"><path d="M14.5 9.5 4 20"/><path d="M4 7c5-4 11-4 16 1"/><path d="M9.5 4.5c3 .5 7 2.5 10 6.5"/></symbol>
+  <symbol id="i-city" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></symbol>
+  <symbol id="i-wheat" viewBox="0 0 24 24"><path d="M2 22 16 8"/><path d="M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z"/><path d="M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z"/></symbol>
+  <symbol id="i-waves" viewBox="0 0 24 24"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><path d="m17 14 3 3.3a1 1 0 0 1-.7 1.7H4.7a1 1 0 0 1-.7-1.7L7 14h-.3a1 1 0 0 1-.7-1.7L9 9h-.2A1 1 0 0 1 8 7.3L12 3l4 4.3a1 1 0 0 1-.8 1.7H15l3 3.3a1 1 0 0 1-.7 1.7z"/><path d="M12 22v-3"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
+  <symbol id="i-rain" viewBox="0 0 24 24"><path d="M4 14.9A7 7 0 1 1 15.7 8h1.8a4.5 4.5 0 0 1 2.5 8.2"/><path d="M16 14v6"/><path d="M8 14v6"/><path d="M12 16v6"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.7 18-8-14a2 2 0 0 0-3.4 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.7-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+  <symbol id="i-fish" viewBox="0 0 24 24"><path d="M6.5 12c.94-3.46 4.94-6 8.5-6 3.56 0 6.06 3.54 7 6-.94 2.47-3.44 6-7 6s-7.56-2.53-8.5-6Z"/><path d="M18 12v.5"/><path d="M16 17.93a9.77 9.77 0 0 1 0-11.86"/><path d="M7 10.67C7 8 5.58 5.97 2.73 5.5c-1 1.5-1 5 .23 6.5-1.24 1.5-1.24 5-.23 6.5C5.58 18.03 7 16 7 13.33"/></symbol>
+</svg>
+<div class="deck-viewport"><main class="deck-stage webapp anim-pics roomy" id="deckStage">
 
 <!-- 1. TITLE -->
-<section class="slide">
-  <div class="band"></div>
-  <div class="band-num reveal">M<em>01</em></div>
-  <div class="band-text reveal d2"><span data-fill="module-title">Our Planet and Sustainability Thinking</span><small>Lecture 2<br><span data-fill="reading">S&amp;M Ch. 1</span></small></div>
-  <div class="swatches reveal d3"><i style="background:var(--Green)"></i><i style="background:var(--golden)"></i><i style="background:var(--Sky)"></i><i style="background:var(--deep)"></i></div>
-  <div class="title-k reveal">Lecture 2 · Why nature matters, and how it changes</div>
-  <h1 class="title-h reveal d2" style="font-size:96px">Environmental <em>science</em> in sustainability</h1>
-  <div class="title-terms reveal d3" data-fill="chips"></div>
-  <div class="goldline"></div>
-</section>
-
-<!-- 2. OBJECTIVES -->
-<section class="slide">
-  <div class="rail"><b>1.2</b><span>Objectives</span></div>
-  <div class="content">
-    <div class="k reveal">By the end of class you can</div>
-    <h2 class="reveal d2">Learning <em>objectives</em></h2>
-    <ol class="num reveal d3" style="font-size:36px;max-width:1450px">
-        <li>Tell intrinsic value apart from utilitarian value, and spot each in everyday arguments.</li>
-        <li>Describe resilience and explain what happens when a system passes a tipping point.</li>
-        <li>Read a long-term data record and describe how fast it is changing.</li>
-        <li>Use both kinds of value to argue an environmental ethics question.</li>
-      </ol>
+<section class="slide hero">
+  <img class="hero-img" src="img/hero-globe.jpg" alt="A globe with a city, solar panels, wind turbines and trees growing on its curve">
+  <div class="hero-scrim"></div>
+  <div class="hero-text">
+    <div class="hero-badge reveal"><b>M<em>01</em></b><span data-fill="module-title">Our Planet and Sustainability Thinking</span></div>
+    <div class="title-k reveal d2">Lecture 2 · Environmental sustainability</div>
+    <h1 class="reveal d2" style="font-size:84px">Socio-ecological-technological <em>systems</em> in sustainability</h1>
+    <p class="hero-sub reveal d3">Why every big challenge has society, nature and technology tangled together, and how systems thinking helps us untangle it.</p>
+    <div class="goldline"></div>
   </div>
 </section>
-
-<!-- 3. ATTENDANCE -->
+<!-- 2. KEY TERMS -->
+<section class="slide">
+  <div class="rail"><b>2</b><span>Key terms</span></div>
+  <div class="content fill">
+    <div class="k reveal ih"><span class="ico sm "><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
+    <h2 class="reveal d2">Four key <em>systems terms</em></h2>
+    <div class="vocab reveal d3" data-vocab style="flex:1;grid-auto-rows:1fr"></div>
+  </div>
+</section>
+<!-- 3. WARM-UP POLL -->
+<section class="slide">
+  <div class="rail"><b>2</b><span>Warm-up poll</span></div>
+  <div class="content center">
+    <div class="k reveal">Warm-up · no wrong answers</div>
+    <h2 class="reveal d2" style="font-size:66px;max-width:1500px">A $5 T-shirt is on sale. Who or what <em>pays the rest</em> of its real cost?</h2>
+    <div class="poll reveal d3" data-poll="warmup">
+      <button class="opt" type="button"><b>A</b>Nature: water, land and air used or polluted to make it</button>
+      <button class="opt" type="button"><b>B</b>People: workers and neighbors of the factory</button>
+      <button class="opt" type="button"><b>C</b>Technology: machines and energy that keep the price low</button>
+      <button class="opt" type="button"><b>D</b>All three are connected</button>
+    </div>
+    <div class="status" data-poll-status="warmup"></div>
+  </div>
+</section>
+<!-- 4. BIG IDEAS -->
+<section class="slide">
+  <div class="rail"><b>2</b><span>Big ideas</span></div>
+  <div class="content center">
+    <div class="k reveal">Big ideas · the three threads of today's lecture</div>
+    <h2 class="reveal d2">Today's big <em>ideas</em></h2>
+    <p class="lead reveal d2" style="margin-bottom:30px">Every sustainability challenge has society, ecology and technology inside it, and they keep changing one another.</p>
+    <div class="grid g3 reveal d3">
+      <div class="card accent"><span class="ico sky lg"><svg aria-hidden="true"><use href="#i-search"/></svg></span><br><span class="tag">1 · Systems thinking</span><h3>The whole is more than its parts</h3><p>Look at the connections and feedback between parts, not just the parts alone.</p></div>
+      <div class="card gold"><span class="ico gold lg"><svg aria-hidden="true"><use href="#i-layers"/></svg></span><br><span class="tag">2 · SETs</span><h3>Society, ecology, technology</h3><p>Three linked systems. Change one and the other two respond.</p></div>
+      <div class="card green"><span class="ico green lg"><svg aria-hidden="true"><use href="#i-city"/></svg></span><br><span class="tag">3 · Applying it</span><h3>Cities and fast fashion</h3><p>Use the SETs lens on two real cases and look for better solutions.</p></div>
+    </div>
+    <div class="take reveal d4"><b>Takeaway</b>You cannot fix a SETs problem from one corner. Solutions work when all three systems are in the room.</div>
+  </div>
+</section>
+<!-- 5. ATTENDANCE -->
 <section class="slide" id="attendance">
-  <div class="rail"><b>1.2</b><span>Attendance</span></div>
-  <div class="content">
+  <div class="rail"><b>2</b><span>Attendance</span></div>
+  <div class="content center">
     <div class="k reveal">Check in</div>
     <h2 class="reveal d2">Enter today's <em>code</em></h2>
     <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
@@ -108,245 +254,282 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
     </div>
   </div>
 </section>
-
-<!-- 4. WARM-UP POLL -->
+<!-- 6. REVIEW QUIZ -->
+<section class="slide" id="quiz">
+  <div class="rail"><b>2</b><span>Review quiz</span></div>
+  <div class="content fill">
+    <div class="k reveal ih"><span class="ico sm "><svg aria-hidden="true"><use href="#i-check"/></svg></span>Quick quiz · what you remember from Lecture 1</div>
+    <h2 class="reveal d2" style="font-size:72px">What do you <em>already know</em>?</h2>
+    <div class="quiz reveal d3" data-quiz></div>
+    <div class="reveal d4" style="margin-top:30px;display:flex;gap:20px;align-items:center"><button class="btn" type="button" id="quiz-check">Check my answers</button><span class="status" id="quiz-status" style="margin:0"></span></div>
+  </div>
+</section>
+<!-- 7. SYSTEMS THINKING -->
 <section class="slide">
-  <div class="rail"><b>1.2</b><span>Warm-up poll</span></div>
-  <div class="content">
-    <div class="k reveal">Warm-up · no wrong answers</div>
-    <h2 class="reveal d2" style="font-size:66px;max-width:1450px">A city has a <em>wetland</em> on its edge. What is the best reason to protect it?</h2>
-    <div class="poll reveal d3" data-poll="warmup">
-      <button class="opt" type="button"><b>A</b>It cleans water and soaks up floods, which saves the city money</button>
-      <button class="opt" type="button"><b>B</b>The wetland and its wildlife matter for their own sake</button>
-      <button class="opt" type="button"><b>C</b>Both reasons matter about equally</button>
-      <button class="opt" type="button"><b>D</b>It should not be protected if the land is needed for homes</button>
+  <div class="rail"><b>2</b><span>Systems thinking</span></div>
+  <div class="content center">
+    <div class="grid" style="grid-template-columns:1fr 440px;gap:60px;align-items:center">
+      <div class="reveal d2">
+        <div class="k ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-search"/></svg></span>Big idea 1 · systems thinking</div>
+        <h2>Looking at the <em>whole</em> system</h2>
+        <p style="font-size:30px;line-height:1.45"><b>Systems thinking</b> is a way to understand a <b>complex system</b> by studying the connections between its parts, not only the parts alone.</p>
+        <p style="font-size:30px;line-height:1.45;margin-top:18px">The parts interact and create <b>emergent properties</b>: the behavior of the whole is different from the behavior of any one part. <i>The whole is more than the sum of its parts.</i></p>
+        <div class="grid g2" style="margin-top:28px;gap:24px">
+          <div class="card green" style="padding:22px 28px"><span class="tag">Ecological</span><p style="font-size:24px">Nutrients from soil and water. Bees pollinate the blossoms. The right climate.</p></div>
+          <div class="card gold" style="padding:22px 28px"><span class="tag">Social and technological</span><p style="font-size:24px">Plant breeding, irrigation and pest control, harvest and marketing, scheduling and labor.</p></div>
+        </div>
+      </div>
+      <figure class="fig plain reveal d3"><img class="photo" src="img/cereal.jpg" alt="Raspberries falling into a bowl of cereal as milk is poured"><p class="credit">Adapted from Center for Ecoliteracy (2018). A bowl of cereal and berries depends on all three systems.</p></figure>
     </div>
-    <div class="status" data-poll-status="warmup"></div>
   </div>
 </section>
-
-<!-- 5. VOCABULARY -->
+<!-- 8. SETS VENN -->
 <section class="slide">
-  <div class="rail"><b>1.2</b><span>Key vocabulary</span></div>
-  <div class="content">
-    <div class="k reveal">Glossary · Module 1 · tap a card for its example</div>
-    <h2 class="reveal d2" style="margin-bottom:26px">Key <em>vocabulary</em></h2>
-    <div class="vocab reveal d3" data-fill="vocab"></div>
-  </div>
-</section>
-
-<!-- 6. WHAT IS ENVIRONMENTAL SCIENCE -->
-<section class="slide">
-  <div class="rail"><b>1.2</b><span>Environmental science</span></div>
-  <div class="content">
-    <div class="k reveal">S&amp;M Chapter 1</div>
-    <h2 class="reveal d2">What is environmental <em>science</em>?</h2>
-    <p class="lead reveal d3">The study of how the natural world works, and how people and the environment affect each other.</p>
-    <div class="grid g3 reveal d3" style="margin-top:34px">
-      <div class="card accent"><span class="tag">Natural sciences</span><p>Biology, chemistry, geology and climate science explain how ecosystems, water and air work.</p></div>
-      <div class="card gold"><span class="tag">Social sciences</span><p>Economics, policy and ethics explain why people make the choices they do.</p></div>
-      <div class="card green"><span class="tag">Sustainability</span><p>Uses that evidence to meet today's needs without harming future generations.</p></div>
+  <div class="rail"><b>2</b><span>SETs</span></div>
+  <div class="content center">
+    <div class="grid" style="grid-template-columns:1fr 860px;gap:60px;align-items:center">
+      <div class="reveal d2">
+        <div class="k ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>Big idea 2 · SETs</div>
+        <h2>Socio-ecological-technological <em>systems</em></h2>
+        <p style="font-size:30px;line-height:1.45">A <b>SETs</b> framework sees <b>society</b>, <b>nature</b> and <b>built technology</b> as deeply linked and constantly shaping one another.</p>
+        <p style="font-size:30px;line-height:1.45;margin-top:18px">Every contemporary challenge has all three, joined by <b>feedback loops</b>: each system is always influencing the others.</p>
+        <div class="take" style="margin-top:30px;font-size:26px"><b>Example</b>A city's water supply: rivers and rain (ecological), pipes and treatment plants (technological), household habits and water laws (social).</div>
+      </div>
+      <figure class="fig plain reveal d3">
+        <svg class="venn" viewBox="0 0 860 780" role="img" aria-label="Three overlapping circles: social, ecological and technological systems, overlapping in the middle as the sustainability challenge">
+          <circle cx="300" cy="290" r="235" fill="#C4851C" fill-opacity=".38" stroke="#2b2b2b" stroke-width="4"/>
+          <circle cx="560" cy="290" r="235" fill="#2e7d5b" fill-opacity=".38" stroke="#2b2b2b" stroke-width="4"/>
+          <circle cx="430" cy="505" r="235" fill="#42a8bf" fill-opacity=".38" stroke="#2b2b2b" stroke-width="4"/>
+          <text x="205" y="215" text-anchor="middle">Social</text><text class="s" x="205" y="250" text-anchor="middle">people, culture, rules</text>
+          <text x="655" y="215" text-anchor="middle">Ecological</text><text class="s" x="655" y="250" text-anchor="middle">land, water, life</text>
+          <text x="430" y="635" text-anchor="middle">Technological</text><text class="s" x="430" y="670" text-anchor="middle">energy, tools, design</text>
+          <circle cx="430" cy="360" r="82" fill="#fff" stroke="#2b2b2b" stroke-width="4"/>
+          <text class="s" x="430" y="352" text-anchor="middle" style="font-weight:700">Today's</text><text class="s" x="430" y="382" text-anchor="middle" style="font-weight:700">challenge</text>
+        </svg>
+      </figure>
     </div>
-    <div class="flow reveal d4"><span>Observe</span><i>→</i><span>Ask a question</span><i>→</i><span>Hypothesize</span><i>→</i><span>Test with data</span><i>→</i><span>Share and revise</span></div>
   </div>
 </section>
-
-<!-- 7. TWO WAYS TO VALUE NATURE -->
+<!-- 9. SETS IN SUSTAINABILITY -->
 <section class="slide">
-  <div class="rail"><b>1.2</b><span>Valuing nature</span></div>
-  <div class="content">
-    <div class="k reveal">Environmental ethics</div>
-    <h2 class="reveal d2">Two ways to <em>value</em> nature</h2>
-    <div class="grid g2 reveal d3" style="gap:40px">
-      <div class="card green"><span class="tag">Intrinsic value</span><h3>Worth protecting for its own sake</h3><p>Living things and ecosystems have value simply because they exist.</p><p class="mute" style="margin-top:14px">"A saguaro deserves to live whether or not anyone ever sees it."</p></div>
-      <div class="card gold"><span class="tag">Utilitarian value</span><h3>Worth protecting because it helps us</h3><p>Nature is valued for what it gives people: food, water, timber, money.</p><p class="mute" style="margin-top:14px">"Desert tourism brings visitors and jobs to Arizona."</p></div>
+  <div class="rail"><b>2</b><span>Earth, human, technology</span></div>
+  <div class="content center">
+    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-earth"/></svg></span>Earth as a system · three sets of systems</div>
+    <h2 class="reveal d2">SETs in <em>sustainability</em></h2>
+    <p class="lead reveal d2" style="margin-bottom:26px">Earth works as one connected system. Human and technological systems sit inside it and change it.</p>
+    <div class="tree3 reveal d3">
+      <div class="card green"><h3>Earth systems</h3><div class="sub"><span>Geophysical</span><span>Biological</span></div><ul class="clean"><li>Rock, soil, air, water</li><li>Plants, animals, microbes</li></ul></div>
+      <div class="card gold"><h3>Human systems</h3><div class="sub"><span>Population</span><span>Decisions</span><span>Ethics</span></div><ul class="clean"><li>How many of us, and where</li><li>How choices get made</li><li>The values behind them</li></ul></div>
+      <div class="card accent"><h3>Technological systems</h3><div class="sub"><span>Engineering</span><span>Matter, energy</span><span>Innovation</span></div><ul class="clean"><li>Machines, buildings, networks</li><li>What we make and power</li><li>New ways of doing things</li></ul></div>
     </div>
-    <p class="lead reveal d4" style="margin-top:36px">Most real decisions mix both. Look back at the warm-up poll: which answer used which kind of value?</p>
+    <p class="lead reveal d4" style="margin-top:28px">This course follows the same map: Modules 1 to 7 move from Earth systems, through human systems, to technology and solutions.</p>
   </div>
 </section>
-
-<!-- 8. SORTING GAME -->
+<!-- 10. SORTING GAME -->
 <section class="slide" id="sorter">
-  <div class="rail"><b>1.2</b><span>Sorting game</span></div>
-  <div class="content">
-    <div class="k reveal">Game · intrinsic or utilitarian?</div>
-    <h2 class="reveal d2" style="margin-bottom:20px">Sort the <em>reasons</em></h2>
-    <p class="small mute reveal d2" style="margin-bottom:16px"><b>Intrinsic</b>: it matters for its own sake. <b>Utilitarian</b>: it matters because it is useful to people.</p>
-    <div class="grid reveal d3" style="grid-template-columns:1fr 1fr;gap:0 60px" data-sort>
-      <div class="sort-row" data-answer="u"><span>Bees pollinate crops worth billions of dollars.</span><button type="button" data-pick="i">Intrinsic</button><button type="button" data-pick="u">Utilitarian</button></div>
-      <div class="sort-row" data-answer="i"><span>A rare desert pupfish has a right to exist, even with no use to us.</span><button type="button" data-pick="i">Intrinsic</button><button type="button" data-pick="u">Utilitarian</button></div>
-      <div class="sort-row" data-answer="i"><span>A mountain lake nobody visits is still worth protecting.</span><button type="button" data-pick="i">Intrinsic</button><button type="button" data-pick="u">Utilitarian</button></div>
-      <div class="sort-row" data-answer="u"><span>Keep the forest because its timber can be sold.</span><button type="button" data-pick="i">Intrinsic</button><button type="button" data-pick="u">Utilitarian</button></div>
-      <div class="sort-row" data-answer="u"><span>Wetlands save cities money by cleaning water.</span><button type="button" data-pick="i">Intrinsic</button><button type="button" data-pick="u">Utilitarian</button></div>
-      <div class="sort-row" data-answer="i"><span>We should not drive any species extinct.</span><button type="button" data-pick="i">Intrinsic</button><button type="button" data-pick="u">Utilitarian</button></div>
-      <div class="sort-row" data-answer="i"><span>Old-growth trees deserve respect for their age alone.</span><button type="button" data-pick="i">Intrinsic</button><button type="button" data-pick="u">Utilitarian</button></div>
-      <div class="sort-row" data-answer="u"><span>The Grand Canyon brings tourism dollars to Arizona.</span><button type="button" data-pick="i">Intrinsic</button><button type="button" data-pick="u">Utilitarian</button></div>
+  <div class="rail"><b>2</b><span>Sorting game</span></div>
+  <div class="content fill">
+    <div class="k reveal">Game · which system is it?</div>
+    <h2 class="reveal d2">Sort into <em>ecological, social, technological</em></h2>
+    <div class="grid reveal d3 sorter" style="grid-template-columns:1fr 1fr;gap:0 60px" data-sort>
+      <div class="sort-row three" data-answer="e"><span>Bees pollinate apple blossoms</span><button type="button" data-pick="e">Ecological</button><button type="button" data-pick="s">Social</button><button type="button" data-pick="t">Technological</button></div>
+      <div class="sort-row three" data-answer="s"><span>A farm hires seasonal workers</span><button type="button" data-pick="e">Ecological</button><button type="button" data-pick="s">Social</button><button type="button" data-pick="t">Technological</button></div>
+      <div class="sort-row three" data-answer="t"><span>Drip irrigation saves water</span><button type="button" data-pick="e">Ecological</button><button type="button" data-pick="s">Social</button><button type="button" data-pick="t">Technological</button></div>
+      <div class="sort-row three" data-answer="e"><span>Rain fills a reservoir</span><button type="button" data-pick="e">Ecological</button><button type="button" data-pick="s">Social</button><button type="button" data-pick="t">Technological</button></div>
+      <div class="sort-row three" data-answer="s"><span>A city passes a water-use law</span><button type="button" data-pick="e">Ecological</button><button type="button" data-pick="s">Social</button><button type="button" data-pick="t">Technological</button></div>
+      <div class="sort-row three" data-answer="t"><span>A solar farm powers a pump</span><button type="button" data-pick="e">Ecological</button><button type="button" data-pick="s">Social</button><button type="button" data-pick="t">Technological</button></div>
+      <div class="sort-row three" data-answer="e"><span>Soil bacteria recycle nutrients</span><button type="button" data-pick="e">Ecological</button><button type="button" data-pick="s">Social</button><button type="button" data-pick="t">Technological</button></div>
+      <div class="sort-row three" data-answer="s"><span>Shoppers choose cheaper clothes</span><button type="button" data-pick="e">Ecological</button><button type="button" data-pick="s">Social</button><button type="button" data-pick="t">Technological</button></div>
     </div>
     <div class="reveal d4" style="margin-top:26px;display:flex;gap:20px;align-items:center"><button class="btn" type="button" data-sort-check>Check my answers</button><span class="status" data-sort-score style="margin:0"></span></div>
   </div>
 </section>
-
-<!-- 9. RESILIENCE AND TIPPING POINTS -->
+<!-- 11. BIOMES AND ECOSYSTEMS -->
 <section class="slide">
-  <div class="rail"><b>1.2</b><span>Resilience</span></div>
-  <div class="content">
-    <div class="k reveal">How systems respond to pressure</div>
-    <h2 class="reveal d2" style="margin-bottom:24px">Resilience and <em>tipping points</em></h2>
-    <div class="valleys reveal d3">
-      <div class="valley">
-        <h3>High resilience</h3>
-        <svg viewBox="0 0 700 250" role="img" aria-label="A ball resting in a deep valley rolls back after a push">
-          <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" style="fill:var(--Blue)"/></marker></defs>
-          <path class="land" d="M20 40 C120 40 150 210 250 210 C350 210 380 40 450 40 C520 40 560 150 680 150"/>
-          <circle class="ball" cx="250" cy="186" r="22"/>
-          <path class="push" d="M205 150 Q250 110 300 140"/>
-          <text class="lbl" x="170" y="245">clear lake</text>
-          <text class="lbl" x="390" y="28">tipping point</text>
-          <text class="lbl" x="560" y="190">murky lake</text>
+  <div class="rail"><b>2</b><span>Ecosystems and biomes</span></div>
+  <div class="content center">
+    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-tree"/></svg></span>Looking inside the ecological system</div>
+    <h2 class="reveal d2">Biomes and <em>ecosystems</em></h2>
+    <p class="lead reveal d2" style="margin-bottom:28px">Both words are about places, but at different scales.</p>
+    <div class="grid g2 reveal d3" style="gap:40px">
+      <div class="card gold"><span class="tag">Biome · the big picture</span><h3>A life zone</h3><p>A large geographic area with a distinct climate, plants and animals. Desert, rainforest and tundra are biomes.</p></div>
+      <div class="card green"><span class="tag">Ecosystem · the local view</span><h3>A community and its surroundings</h3><p>Living (<b>biotic</b>) and non-living (<b>abiotic</b>) parts interacting in one place, like a swamp, prairie, forest or ocean.</p></div>
+    </div>
+    <p class="lead reveal d4" style="margin-top:30px">One biome can hold many ecosystems. <b>Quick question:</b> is the Sonoran Desert a biome or an ecosystem? <span class="mute">(Both: it is a desert biome, and a saguaro wash inside it is an ecosystem.)</span></p>
+  </div>
+</section>
+<!-- 12. WEB OF LIFE -->
+<section class="slide">
+  <div class="rail"><b>2</b><span>Web of life</span></div>
+  <div class="content center">
+    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Inside an ecosystem · energy flows, matter cycles</div>
+    <h2 class="reveal d2" style="margin-bottom:24px">The <em>web of life</em></h2>
+    <div class="grid" style="grid-template-columns:1.25fr 1fr;gap:50px;align-items:center">
+      <figure class="fig plain reveal d3">
+        <svg class="web" viewBox="0 0 980 620" role="img" aria-label="Energy flows from the sun to producers, then primary consumers, then secondary consumers, and every level sends nutrients to decomposers, which return nutrients to producers; heat leaves at every step">
+          <defs>
+            <marker id="wa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b2b2b"/></marker>
+            <marker id="wh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3452c"/></marker>
+          </defs>
+          <path class="arr" d="M145 165 L145 228"/>
+          <path class="arr" d="M225 300 L370 300"/>
+          <path class="arr" d="M567 300 L692 300"/>
+          <path class="arr" d="M470 396 L470 432"/>
+          <circle cx="145" cy="95" r="70" fill="#eccf72"/><text x="145" y="102">Sun</text>
+          <circle cx="145" cy="310" r="78" fill="#2e7d5b" fill-opacity=".55"/><text x="145" y="300">Producers</text><text class="lbl" x="145" y="326">green plants</text>
+          <circle cx="470" cy="300" r="95" fill="#75a29f" fill-opacity=".7"/><text x="470" y="290">Primary</text><text x="470" y="316">consumers</text>
+          <circle cx="790" cy="300" r="95" fill="#42a8bf" fill-opacity=".6"/><text x="790" y="290">Secondary</text><text x="790" y="316">consumers</text>
+          <circle cx="470" cy="520" r="90" fill="#C4851C" fill-opacity=".5"/><text x="470" y="514" style="font-size:19px">Decomposers</text><text class="lbl" x="470" y="540">microbes, fungi</text>
+          <path class="arr" d="M738 372 L540 482"/>
+          <path class="arr" d="M392 498 L205 374"/>
+          <path class="heat" d="M235 270 L330 150"/><text class="lbl" x="345" y="140">heat</text>
+          <path class="heat" d="M520 205 L585 120"/><text class="lbl" x="600" y="112">heat</text>
+          <path class="heat" d="M830 205 L880 120"/><text class="lbl" x="895" y="112">heat</text>
+          <text class="lbl" x="170" y="470" style="text-anchor:start">nutrients return</text>
         </svg>
-        <p>A deep valley: a shock (a storm, a dry year) pushes the ball, but it rolls back. The system recovers.</p>
-      </div>
-      <div class="valley">
-        <h3>Low resilience</h3>
-        <svg viewBox="0 0 700 250" role="img" aria-label="A ball in a shallow valley tips over the ridge into a different valley">
-          <path class="land" d="M20 90 C120 90 170 150 250 150 C330 150 360 110 400 110 C470 110 540 215 680 215"/>
-          <circle class="ball" cx="250" cy="126" r="22" style="opacity:.35"/>
-          <circle class="ball" cx="600" cy="186" r="22"/>
-          <path class="push" d="M280 110 Q420 40 560 150"/>
-          <text class="lbl" x="170" y="185">clear lake</text>
-          <text class="lbl" x="345" y="200">tipping point</text>
-          <text class="lbl" x="560" y="245">murky lake</text>
-        </svg>
-        <p>Years of pollution make the valley shallow. Now a small push tips the system into a new state that is hard to leave.</p>
+      </figure>
+      <div class="reveal d3">
+        <div class="card green" style="padding:24px 30px;margin-bottom:22px"><span class="tag">Positive (reinforcing) feedback</span><p style="font-size:25px">More warmth means more plant growth, which can push change further. Unchecked, the ecosystem can collapse.</p></div>
+        <div class="card gold" style="padding:24px 30px"><span class="tag">Negative (balancing) feedback</span><p style="font-size:25px">Wolves and deer: more deer feeds more wolves, and more wolves bring deer back down. It keeps the ecosystem steady.</p></div>
       </div>
     </div>
   </div>
 </section>
-
-<!-- 10. SIMULATION -->
-<section class="slide" id="lake-sim">
-  <div class="rail"><b>1.2</b><span>Simulation</span></div>
-  <div class="content">
-    <div class="k reveal">Simulation · the Shallow Lake</div>
-    <h2 class="reveal d2" style="margin-bottom:26px">When does your lake <em>tip</em>?</h2>
-    <div class="sim reveal d3">
+<!-- 13. FEEDBACK SIMULATION -->
+<section class="slide" id="wolves">
+  <div class="rail"><b>2</b><span>Feedback simulation</span></div>
+  <div class="content fill">
+    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-fish"/></svg></span>Simulation · a feedback loop you can break</div>
+    <h2 class="reveal d2" style="margin-bottom:22px">Wolves, deer and <em>balance</em></h2>
+    <div class="sim reveal d3" style="grid-template-columns:1fr 700px;flex:1">
       <div>
-        <div class="slider"><label for="s-plants">Water plants along the shore <output data-out="plants"></output></label><input type="range" id="s-plants" min="0" max="100" value="50"></div>
-        <div class="slider"><label for="s-load">Nutrient runoff from farms and lawns <output data-out="load"></output></label><input type="range" id="s-load" min="0" max="100" value="10" step="1"></div>
-        <ol class="num small" style="margin:0 0 6px">
-          <li>Set your water plants. Then raise the runoff slowly, one step at a time.</li>
-          <li>Note the level where your lake turns murky.</li>
-          <li>Now cut runoff back down. When does it clear again?</li>
-        </ol>
-        <p class="small mute">A teaching model, not a real lake. Every lake has a slightly different tipping point.</p>
-        <div style="display:flex;gap:16px;align-items:center;margin-top:14px;flex-wrap:wrap"><button class="btn" type="button" id="sim-save">Submit my lake</button><button class="btn ghost" type="button" id="sim-reset">Start a new lake</button><span class="status" id="sim-status" style="margin:0"></span></div>
+        <p style="font-size:28px;line-height:1.45">Press <b>Next season</b> a few times and watch the two lines. Then <b>remove the wolves</b> and keep going. (Teaching numbers, not real data.)</p>
+        <div class="sim-btns"><button class="btn" type="button" id="w-step">Next season</button><button class="btn ghost" type="button" id="w-run">Run 10 seasons</button><button class="btn ghost" type="button" id="w-kill">Remove the wolves</button><button class="btn ghost" type="button" id="w-reset">Reset</button></div>
+        <div class="sim-read" id="w-read">Season 0: 60 deer and 8 wolves.</div>
       </div>
-      <div class="gauge" style="padding:26px 30px">
-        <div class="u">Water clarity</div>
-        <div class="lake" id="lake">Clear<small>plants, fish, swimming</small></div>
-        <div class="u"><span id="clarity">0</span> out of 100 · <span id="flip-note">not tipped yet</span></div>
-        <svg class="hyst" viewBox="0 0 560 230" role="img" aria-label="Your lake's path: clarity against nutrient runoff">
-          <line class="ax" x1="50" y1="190" x2="545" y2="190"/><line class="ax" x1="50" y1="10" x2="50" y2="190"/>
-          <text x="210" y="222">nutrient runoff →</text>
-          <text x="0" y="16">clear</text><text x="0" y="190">murky</text>
-          <polyline id="path" points=""/>
-          <circle id="here" r="8" cx="50" cy="190"/>
-        </svg>
-      </div>
+      <div class="chart"><div class="legend2"><span><i style="background:#C4851C"></i>Deer</span><span><i style="background:#0d7397"></i>Wolves (x5)</span></div><svg id="w-svg" viewBox="0 0 620 470" role="img" aria-label="Line chart of deer and wolf numbers over seasons"></svg></div>
     </div>
   </div>
 </section>
-
-<!-- 11. DATA ANALYSIS -->
-<section class="slide" id="co2-data">
-  <div class="rail"><b>1.2</b><span>Data analysis</span></div>
-  <div class="content">
-    <div class="k reveal">Data · Mauna Loa, Hawaiʻi</div>
-    <h2 class="reveal d2" style="margin-bottom:24px">How fast is carbon dioxide <em>rising</em>?</h2>
-    <div class="grid" style="grid-template-columns:1fr 560px;gap:60px;align-items:start">
-      <div class="co2 chart-box reveal d3">
-        <svg viewBox="0 0 900 520" id="co2-chart" role="img" aria-label="Line chart of approximate annual mean carbon dioxide at Mauna Loa from 1960 to 2020"></svg>
-        <p class="small mute" style="margin-top:8px">Approximate yearly averages in parts per million (ppm), rounded. The axis starts at 300 ppm.</p>
-      </div>
-      <div class="card blue reveal d4">
-        <span class="tag">Your turn</span>
-        <p>Pick two years. How much did CO₂ rise each year, on average?</p>
-        <div style="display:flex;gap:12px;align-items:center;margin:18px 0;flex-wrap:wrap"><select class="field" id="yr-a"></select><span>to</span><select class="field" id="yr-b"></select></div>
-        <p id="co2-out" style="font:400 34px/1.25 var(--display)"></p>
-        <div class="gold-rule" style="margin:20px 0"></div>
-        <p>Compare the 1960s with the 2010s. Is the rise steady, or speeding up?</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 12. ETHICS DISCUSSION -->
+<!-- 14. ECOSYSTEM ECOLOGY -->
 <section class="slide">
-  <div class="rail"><b>1.2</b><span>Ethics discussion</span></div>
-  <div class="content">
+  <div class="rail"><b>2</b><span>Ecosystem ecology</span></div>
+  <div class="content center">
+    <div class="grid" style="grid-template-columns:300px 1fr;gap:64px;align-items:center">
+      <figure class="fig plain reveal d3"><img class="photo" src="img/forest.jpg" alt="A tropical forest with butterflies"><p class="credit">Forest ecosystem</p></figure>
+      <div class="reveal d2">
+        <div class="k ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-tree"/></svg></span>Structure and function</div>
+        <h2>Ecosystem <em>ecology</em></h2>
+        <p style="font-size:30px;line-height:1.45">The study of how living things (plants, animals, microbes) interact with their physical environment (air, water, soil) in one area, and how <b>energy</b> and <b>nutrients</b> flow through it.</p>
+        <div class="grid g2" style="margin-top:26px;gap:24px">
+          <div class="card gold" style="padding:22px 28px"><span class="tag">Structure</span><p style="font-size:25px">The biophysical make-up: living and non-living parts, geography, which species live there.</p></div>
+          <div class="card green" style="padding:22px 28px"><span class="tag">Function</span><p style="font-size:25px">The dynamic processes that keep it running: energy flow and material cycling.</p></div>
+        </div>
+        <p style="font-size:27px;line-height:1.45;margin-top:22px">A forest also gives people <b>ecosystem services</b>: air, water, food, timber and medicine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 15. URBAN ECOSYSTEMS -->
+<section class="slide">
+  <div class="rail"><b>2</b><span>Urban systems and resilience</span></div>
+  <div class="content center">
+    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-city"/></svg></span>Big idea 3 · applying SETs to cities</div>
+    <h2 class="reveal d2">A city is a <em>complex adaptive system</em></h2>
+    <p class="lead reveal d2" style="margin-bottom:26px">Cities are shaped by all three systems at once. China alone has over 18 mega cities of 10 million people or more.</p>
+    <div class="grid g3 reveal d3">
+      <div class="card gold"><span class="tag">Social</span><h3>People</h3><p>Population, culture and equity: who lives where, and who gets services.</p></div>
+      <div class="card green"><span class="tag">Ecological</span><h3>Nature</h3><p>Resource availability and the environment: water, air, heat, green space.</p></div>
+      <div class="card accent"><span class="tag">Technological</span><h3>Built systems</h3><p>Energy, infrastructure and innovation: grids, transit, buildings.</p></div>
+    </div>
+    <div class="take reveal d4"><b>Resilience</b>A resilient city can absorb a shock like a storm or heat wave, adapt, and keep its core services running. Coastal wetlands plus backup solar power is a SETs answer.</div>
+  </div>
+</section>
+<!-- 16. FAST FASHION -->
+<section class="slide">
+  <div class="rail"><b>2</b><span>Fast fashion</span></div>
+  <div class="content center">
+    <div class="grid" style="grid-template-columns:1fr 520px;gap:64px;align-items:center">
+      <div class="reveal d2">
+        <div class="k ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>How do our daily decisions affect global health?</div>
+        <h2 style="font-size:64px">Cleaning up <em>fast fashion</em></h2>
+        <p style="font-size:29px;line-height:1.45">Cheap clothes loop back on themselves: low prices make us buy and discard more, which drives even more production. That is a <b>reinforcing feedback loop</b>.</p>
+        <p style="font-size:29px;line-height:1.45;margin-top:16px">In 2009, Linda Greer led the <b>Clean by Design</b> initiative to cut pollution from textile mills. It took systems thinking: society, ecology and technology together.</p>
+        <div class="stats"><div><b>800 million</b><span>gallons of water saved</span></div><div><b>61,000</b><span>tons of coal saved</span></div><div><b>$15 million</b><span>saved each year</span></div></div>
+        <p style="font-size:27px;margin-top:20px"><b>Green consumers can be a force.</b></p>
+      </div>
+      <figure class="fig plain reveal d3"><img class="photo" src="img/fashion-phone.jpg" alt="A hand holding a phone showing an online clothing store"><p class="credit">Photo: Melinda Lee Patelli</p></figure>
+    </div>
+  </div>
+</section>
+<!-- 17. JIAN RIVER CASE -->
+<section class="slide">
+  <div class="rail"><b>2</b><span>Jian River case</span></div>
+  <div class="content center">
+    <div class="grid" style="grid-template-columns:760px 1fr;gap:64px;align-items:center">
+      <figure class="fig plain reveal d3"><img class="photo" src="img/jian-river.jpg" alt="A river in China running deep red beside a grassy bank, with apartment towers behind"><p class="credit">Jian River, Luoyang, Henan. Source: AFP/Getty Images</p></figure>
+      <div class="reveal d2">
+        <div class="k ih"><span class="ico sm "><svg aria-hidden="true"><use href="#i-alert"/></svg></span>Case · a river runs red</div>
+        <h2>One problem, <em>three systems</em></h2>
+        <div class="career" style="gap:18px;margin-top:12px">
+          <div style="grid-template-columns:200px 1fr"><h3 style="font-size:34px">Social</h3><span>Who works at the mills, who lives downstream, and what do buyers demand?</span></div>
+          <div style="grid-template-columns:200px 1fr"><h3 style="font-size:34px">Ecological</h3><span>What happens to the river, its life and the people who use it?</span></div>
+          <div style="grid-template-columns:200px 1fr"><h3 style="font-size:34px">Technological</h3><span>Which dyes and treatment methods created or could stop the pollution?</span></div>
+        </div>
+        <div class="take" style="font-size:26px;margin-top:26px"><b>Solutions</b>Regulations, finding alternatives, and innovations, working together.</div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- 18. THINK-PAIR-SHARE -->
+<section class="slide">
+  <div class="rail"><b>2</b><span>Think, pair, share</span></div>
+  <div class="content center">
     <div class="k reveal">Think · pair · share</div>
-    <h2 class="reveal d2" style="margin-bottom:24px">Should the town pay to <em>save the lake</em>?</h2>
-    <p class="lead reveal d3">A small farm town's lake has tipped and turned murky. Restoring it means paying farmers to cut fertilizer and replanting the shore for many years.</p>
+    <h2 class="reveal d2" style="margin-bottom:24px">Map a <em>SETs problem</em></h2>
+    <p class="lead reveal d3">Pick one: a phone, a hamburger, or a pair of sneakers. Name one social, one ecological and one technological part of its story.</p>
     <div class="grid g3 reveal d3" style="margin-top:30px">
-      <div class="card gold"><span class="tag">Utilitarian view</span><p>Clean water brings back fishing, tourism and safe drinking water. Do the benefits cover the cost?</p></div>
-      <div class="card green"><span class="tag">Intrinsic view</span><p>The fish, birds and plants of the lake matter for their own sake, whatever it costs.</p></div>
-      <div class="card accent"><span class="tag">Resilience view</span><p>Prevention is cheaper than recovery. Should we protect nearby lakes before they tip?</p></div>
+      <div class="card gold"><span class="tag">Social</span><p>Who makes it, who buys it, and what rules or habits shape it?</p></div>
+      <div class="card green"><span class="tag">Ecological</span><p>What natural resources go in, and what waste or pollution comes out?</p></div>
+      <div class="card accent"><span class="tag">Technological</span><p>What machines, energy and design choices make it possible?</p></div>
     </div>
-    <div class="steps reveal d4">
-      <div><b>1 minute</b>Think alone: which view is closest to yours?</div>
-      <div><b>3 minutes</b>Pair: who should pay, the farmers, the town or taxpayers?</div>
-      <div><b>3 minutes</b>Share: one argument your partner made that you had not considered.</div>
+    <div class="steps reveal d4" style="display:flex;gap:20px;margin-top:30px">
+      <div><b>1 minute</b>Think alone: choose your product and list one part for each system.</div>
+      <div><b>3 minutes</b>Pair: find one feedback loop that connects two of the systems.</div>
+      <div><b>3 minutes</b>Share: one change that would make the product more sustainable.</div>
     </div>
   </div>
 </section>
-
-<!-- 13. EXIT TICKET -->
+<!-- 19. EXIT TICKET -->
 <section class="slide">
-  <div class="rail"><b>1.2</b><span>Exit ticket</span></div>
-  <div class="content">
+  <div class="rail"><b>2</b><span>Exit ticket</span></div>
+  <div class="content center">
     <div class="k reveal">Exit ticket · counts for participation</div>
-    <h2 class="reveal d2" style="font-size:66px;max-width:1500px">Farms cut fertilizer back to earlier levels, but the lake <em>stays murky</em>. Which idea best explains this?</h2>
+    <h2 class="reveal d2" style="font-size:64px;max-width:1500px">A city plants trees and installs solar shade. Heat falls, so more people walk outside. Which idea does this show <em>best</em>?</h2>
     <div class="poll reveal d3" data-poll="exit" data-correct="1">
-      <button class="opt" type="button"><b>A</b>The lake is highly resilient, so it bounces back quickly</button>
-      <button class="opt" type="button"><b>B</b>The lake passed a tipping point, so recovery needs much lower nutrients</button>
-      <button class="opt" type="button"><b>C</b>The lake only has utilitarian value</button>
-      <button class="opt" type="button"><b>D</b>Fertilizer has no effect on lakes</button>
+      <button class="opt" type="button"><b>A</b>Only a technological fix</button>
+      <button class="opt" type="button"><b>B</b>Ecological, technological and social systems influencing one another</button>
+      <button class="opt" type="button"><b>C</b>A system with no feedback</button>
+      <button class="opt" type="button"><b>D</b>A problem for ecologists alone</button>
     </div>
     <div style="display:flex;gap:20px;align-items:center;margin-top:20px"><button class="btn ghost" type="button" data-reveal="exit">Show answer</button><span class="status" data-poll-status="exit" style="margin:0"></span></div>
   </div>
 </section>
-
-<!-- 14. ASSIGNMENTS -->
-<section class="slide">
-  <div class="rail"><b>1.2</b><span>Assignments</span></div>
-  <div class="content">
-    <div class="k reveal">Module 1 · what's due</div>
-    <h2 class="reveal d2">Assignments and <em>next class</em></h2>
-    <div class="grid g2 reveal d3" style="gap:40px">
-      <div class="card blue"><span class="tag">Module 1 assessments</span><ul class="clean" data-fill="assessments" style="font-size:27px"></ul></div>
-      <div class="card gold"><span class="tag">Before next class</span>
-        <p><b>Due today:</b> Short Survey 1.</p>
-        <div class="gold-rule" style="margin:22px 0"></div>
-        <p><b>Next:</b> <span data-fill="next"></span></p>
-        <div class="gold-rule" style="margin:22px 0"></div>
-        <p>Review today's four glossary terms and read S&amp;M Chapter 2.</p>
-      </div>
-    </div>
+<!-- 20. TAKEAWAY -->
+<section class="slide hero">
+  <img class="hero-img" src="img/hero-globe.jpg" alt="" aria-hidden="true">
+  <div class="hero-scrim"></div>
+  <div class="hero-text" style="width:1080px">
+    <div class="hero-badge reveal"><b>L<em>2</em></b><span>Socio-ecological-technological systems</span></div>
+    <div class="title-k reveal d2">The takeaway</div>
+    <p class="hero-lead reveal d2">Sustainability problems live where <em>society, nature and technology</em> meet.</p>
+    <ol class="num reveal d3" style="font-size:28px">
+      <li>Systems thinking helps us see sustainability issues as linked to social, ecological and technological systems (SETs).</li>
+      <li>The SETs approach analyzes interconnectedness, holism, complexity, feedback, non-linearity and emergent properties.</li>
+      <li>Whether it is urbanization or fast fashion, a sustainability approach can guide better solutions.</li>
+    </ol>
+    <p class="hero-sub reveal d4" style="margin-top:28px;font-size:24px">Questions? Ask in class or come to office hours.</p>
   </div>
-</section>
-
-<!-- 15. TAKEAWAYS -->
-<section class="slide">
-  <div class="band"></div>
-  <div class="band-num reveal">1<em>.2</em></div>
-  <div class="band-text reveal d2">Environmental science in sustainability<small>Questions? Ask in class or come to office hours.</small></div>
-  <div class="title-k reveal">Three things to remember</div>
-  <ol class="num reveal d2" style="position:absolute;left:740px;top:270px;width:1060px;font-size:34px">
-    <li>Environmental science gives sustainability its evidence: how nature works and how people change it.</li>
-    <li>We value nature for its own sake (intrinsic value) and for what it gives us (utilitarian value). Most choices mix both.</li>
-    <li>Resilient systems bounce back, but past a tipping point change is sudden and hard to undo. Prevention beats repair.</li>
-  </ol>
-  <div class="goldline" style="top:900px"></div>
 </section>
 
 </main></div>
@@ -354,19 +537,117 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, termList } from '../../shared/course.js';
 
 const LECTURE = 'm1-s2';
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const say = (el, msg, kind = '') => { if (el) { el.textContent = msg; el.className = `status ${kind}`; } };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-/* === COURSE DATA === glossary, objectives and assignments from course.json */
-loadSession(LECTURE).then(d => fill(document, d)).catch(() => {
-  $$('[data-fill="vocab"]').forEach(el => { el.innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>'; });
+/* === FLIP CARDS === */
+const flipCard = ({ term, definition, example }, icon = '') => `
+  <div class="vcard" tabindex="0" role="button" aria-label="${esc(term)}: show example">
+    <div class="in">
+      <div class="f"><h4${icon ? ' class="ih"' : ''}>${icon}${esc(term)}</h4><p>${esc(definition)}</p><span class="hint">Tap for example</span></div>
+      <div class="b"><h4>Example</h4><p>${esc(example)}</p></div>
+    </div>
+  </div>`;
+function wireFlips(root) {
+  $$('.vcard', root).forEach(c => {
+    const flip = () => c.classList.toggle('flip');
+    c.addEventListener('click', flip);
+    c.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); flip(); } });
+  });
+}
+
+/* === COURSE DATA === Today's four glossary terms (null = use the course glossary text).
+   [term, icon, tone, definition, example] */
+const KEY_TERMS = [
+  ['Earth as a System', 'earth', 'green', null, null],
+  ['SETs (Socio-Ecological-Technological Systems)', 'layers', 'gold', null, null],
+  ['Feedback Loop (introduced)', 'cycle', 'sky', null, null],
+  ['Resilience', 'shield', '', null, null],
+];
+function showTerms({ course }) {
+  const gloss = termList(course);
+  const cards = KEY_TERMS.map(([term, i, tone, definition, example]) => {
+    const g = gloss.find(x => x.term === term);
+    const name = term.replace(/ \(.*\)$/, '');
+    const t = definition ? { term, definition, example } : { term: name, definition: g.definition, example: g.example };
+    return flipCard(t, `<span class="ico sm ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`);
+  });
+  $('[data-vocab]').innerHTML = cards.join('');
+  wireFlips($('[data-vocab]'));
+}
+loadSession(LECTURE).then(d => { fill(document, d); showTerms(d); }).catch(() => {
+  $('[data-vocab]').innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>';
 });
 
-/* === LIVE === attendance, polls, simulation results */
+/* === SORTING GAMES === each [data-sort] pairs with the check button on its slide */
+$$('[data-sort]').forEach(group => {
+  const slide = group.closest('.slide');
+  $$('.sort-row', group).forEach(row => $$('button', row).forEach(b => b.addEventListener('click', () => {
+    $$('button', row).forEach(x => x.classList.toggle('on', x === b));
+    row.classList.remove('good', 'bad');
+  })));
+  $('[data-sort-check]', slide).addEventListener('click', () => {
+    const rows = $$('.sort-row', group);
+    let right = 0;
+    rows.forEach(r => {
+      const on = $('button.on', r);
+      const ok = on && on.dataset.pick === r.dataset.answer;
+      r.classList.toggle('good', !!ok); r.classList.toggle('bad', !!on && !ok);
+      if (ok) right++;
+    });
+    group.classList.add('show-why');
+    $('[data-sort-score]', slide).textContent = `${right} of ${rows.length} match`;
+  });
+});
+
+/* === REVIEW QUIZ === what you remember from Lecture 1 */
+const QUIZ = [
+  ['Sustainable development meets today\'s needs without…', ['Using any natural resources', 'Hurting future generations\' ability to meet theirs', 'Slowing the economy'], 1, 'This is the Brundtland definition from Lecture 1.'],
+  ['The triple bottom line measures success by…', ['Profit only', 'Earth, economy and equity', 'Jobs, taxes and trade'], 1, 'It counts the planet and people, not only money.'],
+  ['A problem with no clear solution, where every fix creates new trade-offs, is a…', ['Tame problem', 'Wicked problem', 'Math problem'], 1, 'Climate change and water sharing are wicked problems.'],
+  ['How many UN Sustainable Development Goals are there?', ['8', '17', '25'], 1, 'There are 17 goals.'],
+];
+const quizPick = QUIZ.map(() => null);
+$('[data-quiz]').innerHTML = QUIZ.map(([q, ch], i) => `<div class="q" data-q="${i}"><p><b>${i + 1}</b>${esc(q)}</p><div class="ch">${ch.map((c, j) => `<button type="button" data-c="${j}">${esc(c)}</button>`).join('')}</div><div class="why">${esc(QUIZ[i][3])}</div></div>`).join('');
+$$('[data-q]').forEach(q => q.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b || q.classList.contains('done')) return;
+  quizPick[q.dataset.q] = +b.dataset.c;
+  $$('button', q).forEach(x => x.classList.toggle('on', x === b));
+}));
+
+/* === WOLVES AND DEER === a simple teaching model, not real data */
+(() => {
+  const start = { d: 60, w: 8 };
+  let d = start.d, w = start.w, hist = [[d, w]], gone = false;
+  const svg = $('#w-svg'), read = $('#w-read');
+  function step() {
+    const nd = d + 0.3 * d * (1 - d / 120) - 0.008 * d * w;
+    const nw = w + 0.0025 * d * w - 0.2 * w;
+    d = Math.max(1, nd); w = gone ? 0 : Math.max(0.2, nw);
+    hist.push([d, w]);
+  }
+  function draw() {
+    const n = Math.max(hist.length, 20), X = i => 50 + (i / (n - 1)) * 550, Y = v => 430 - (v / 130) * 400;
+    const line = (k, mul, col) => `<polyline class="ln" stroke="${col}" points="${hist.map((h, i) => `${X(i).toFixed(1)},${Y(h[k] * mul).toFixed(1)}`).join(' ')}"/>`;
+    svg.innerHTML = `<line class="ax" x1="50" y1="430" x2="610" y2="430"/><line class="ax" x1="50" y1="20" x2="50" y2="430"/><text x="330" y="462" text-anchor="middle">Seasons</text>` + line(0, 1, '#C4851C') + line(1, 5, '#0d7397') + [[0, '#C4851C', 1], [1, '#0d7397', 5]].map(([k, c, m]) => `<circle cx="${X(hist.length - 1).toFixed(1)}" cy="${Y(hist[hist.length - 1][k] * m).toFixed(1)}" r="8" fill="${c}"/>`).join('');
+    const s = hist.length - 1;
+    read.innerHTML = gone
+      ? `Season ${s}: <b>${Math.round(d)} deer</b>, no wolves. With nothing to balance it, the deer count keeps climbing toward what the food can support, and the grazing damages the plants.`
+      : `Season ${s}: <b>${Math.round(d)} deer</b> and <b>${Math.round(w)} wolves</b>. More deer feed more wolves; more wolves bring the deer back down. This is a balancing loop.`;
+  }
+  $('#w-step').addEventListener('click', () => { step(); draw(); });
+  $('#w-run').addEventListener('click', () => { for (let i = 0; i < 10; i++) step(); draw(); });
+  $('#w-kill').addEventListener('click', () => { gone = true; w = 0; hist.push([d, 0]); draw(); });
+  $('#w-reset').addEventListener('click', () => { d = start.d; w = start.w; gone = false; hist = [[d, w]]; draw(); read.textContent = 'Season 0: 60 deer and 8 wolves.'; draw(); });
+  draw();
+})();
+
+/* === LIVE === attendance, polls and quiz */
 const live = await connect(LECTURE);
 const note = $('[data-mode-note]');
 if (live.mode === 'demo') note.textContent = 'Demo mode: check-ins and answers stay in this browser until Firebase is connected.';
@@ -384,20 +665,23 @@ async function ensureUser(statusEl) {
 
 $('#checkin').addEventListener('click', async () => {
   const st = $('#checkin-status');
+  say(st, 'Checking in…');
   try {
     await live.signIn($('[data-name]').value, $('[data-email]').value);
     await live.checkIn($('#code').value);
     say(st, `Checked in. Thanks, ${live.user().name}!`, 'ok');
+    showUser();
   } catch (e) { say(st, e.message, 'err'); }
 });
 
-/* Polls: one answer per student, changeable */
+/* Polls: one answer per browser, changeable. The warm-up needs no check-in. */
 $$('[data-poll]').forEach(poll => {
   const id = poll.dataset.poll;
   const st = $(`[data-poll-status="${id}"]`);
   $$('.opt', poll).forEach((btn, i) => btn.addEventListener('click', async () => {
-    if (!await ensureUser(st)) return;
+    if (id !== 'warmup' && !await ensureUser(st)) return;
     $$('.opt', poll).forEach(b => b.classList.toggle('picked', b === btn));
+    say(st, 'Sending…');
     try { await live.vote(id, i); say(st, 'Answer recorded. You can change it until the poll closes.', 'ok'); }
     catch (e) { say(st, e.message, 'err'); }
   }));
@@ -408,98 +692,21 @@ $$('[data-reveal]').forEach(b => b.addEventListener('click', () => {
   $$('.opt', poll).forEach((o, i) => { o.classList.toggle('right', i === right); o.classList.toggle('wrong', o.classList.contains('picked') && i !== right); });
 }));
 
-/* === SORTING GAME === intrinsic or utilitarian */
-$$('[data-sort] .sort-row').forEach(row => $$('button', row).forEach(b => b.addEventListener('click', () => {
-  $$('button', row).forEach(x => x.classList.toggle('on', x === b));
-  row.classList.remove('good', 'bad');
-})));
-$('[data-sort-check]').addEventListener('click', () => {
-  const rows = $$('[data-sort] .sort-row');
-  let right = 0;
-  rows.forEach(r => {
-    const on = $('button.on', r);
-    const ok = on && on.dataset.pick === r.dataset.answer;
-    r.classList.toggle('good', !!ok); r.classList.toggle('bad', !!on && !ok);
-    if (ok) right++;
+$('#quiz-check').addEventListener('click', async () => {
+  const st = $('#quiz-status');
+  if (quizPick.includes(null)) { say(st, `Answer all ${QUIZ.length} questions first.`, 'err'); return; }
+  let score = 0;
+  $$('[data-q]').forEach(q => {
+    const i = +q.dataset.q, right = QUIZ[i][2];
+    q.classList.add('done');
+    $$('button', q).forEach(b => { b.classList.toggle('right', +b.dataset.c === right); b.classList.toggle('wrong', +b.dataset.c !== right); });
+    if (quizPick[i] === right) score++;
   });
-  $('[data-sort-score]').textContent = `${right} of ${rows.length} correct`;
+  say(st, `${score} of ${QUIZ.length} correct.`, score >= 4 ? 'ok' : '');
+  if (!live.user()) { st.textContent += ' Check in to have your score counted.'; return; }
+  try { await live.saveSim('review-quiz', { score, answers: quizPick }); st.textContent += ' Score submitted.'; }
+  catch (e) { say(st, e.message, 'err'); }
 });
-
-/* === SHALLOW LAKE SIMULATION === a teaching model with hysteresis, not a real lake.
-   The lake tips from clear to murky when runoff passes tipUp, and only clears
-   again when runoff drops below tipDown, which is much lower. */
-const sim = { plants: $('#s-plants'), load: $('#s-load') };
-let lake;
-function newLake() {
-  lake = { murky: false, jitter: Math.round(Math.random() * 8 - 4), flippedAt: null, recoveredAt: null, path: [] };
-}
-const tipUp = () => Math.round(45 + 0.3 * sim.plants.value + lake.jitter);   // 41 to 79
-const tipDown = () => Math.round(tipUp() * 0.45);                             // about 18 to 36
-function clarity(load) {
-  return Math.round(lake.murky ? Math.max(5, 28 - 0.2 * load) : Math.max(40, 95 - 0.35 * load));
-}
-function stepLake() {
-  const load = +sim.load.value;
-  if (!lake.murky && load >= tipUp()) { lake.murky = true; lake.flippedAt = load; lake.recoveredAt = null; }
-  else if (lake.murky && load <= tipDown()) { lake.murky = false; lake.recoveredAt = load; }
-  const c = clarity(load);
-  lake.path.push([load, c]);
-  if (lake.path.length > 400) lake.path.shift();
-  drawLake(load, c);
-}
-function drawLake(load, c) {
-  $('[data-out="plants"]').textContent = ['Few', 'Some', 'Many'][Math.min(2, Math.floor(sim.plants.value / 34))];
-  $('[data-out="load"]').textContent = load;
-  const el = $('#lake');
-  el.innerHTML = lake.murky ? 'Murky<small>algae bloom, few fish</small>' : 'Clear<small>plants, fish, swimming</small>';
-  const t = Math.max(0, Math.min(1, (c - 5) / 90)), A = [0x6f, 0x7f, 0x3e], B = [0x42, 0xa8, 0xbf];
-  el.style.background = `rgb(${A.map((a, i) => Math.round(a + (B[i] - a) * t)).join(',')})`;
-  $('#clarity').textContent = c;
-  $('#flip-note').textContent = lake.flippedAt === null ? 'not tipped yet'
-    : lake.recoveredAt !== null ? `tipped at ${lake.flippedAt}, cleared at ${lake.recoveredAt}`
-    : `tipped at ${lake.flippedAt}`;
-  const X = v => 50 + v * 4.95, Y = v => 190 - v * 1.8;
-  $('#path').setAttribute('points', lake.path.map(([l, v]) => `${X(l).toFixed(1)},${Y(v).toFixed(1)}`).join(' '));
-  $('#here').setAttribute('cx', X(load)); $('#here').setAttribute('cy', Y(c));
-}
-sim.load.addEventListener('input', stepLake);
-sim.plants.addEventListener('input', stepLake);
-$('#sim-reset').addEventListener('click', () => { newLake(); sim.load.value = 10; stepLake(); say($('#sim-status'), ''); });
-newLake(); stepLake();
-$('#sim-save').addEventListener('click', async () => {
-  const st = $('#sim-status');
-  if (!await ensureUser(st)) return;
-  if (lake.flippedAt === null) { say(st, 'Your lake has not tipped yet. Keep raising the runoff.', 'err'); return; }
-  const data = { plants: +sim.plants.value, flippedAt: lake.flippedAt, recoveredAt: lake.recoveredAt, murky: lake.murky };
-  try {
-    await live.saveSim('shallow-lake', data);
-    say(st, `Submitted: tipped at ${data.flippedAt}${data.recoveredAt !== null ? `, cleared at ${data.recoveredAt}` : ''}.`, 'ok');
-  } catch (e) { say(st, e.message, 'err'); }
-});
-
-/* === CO2 DATA === NOAA GML Mauna Loa annual means, rounded to whole ppm (approximate) */
-const CO2 = [[1960, 317], [1970, 326], [1980, 339], [1990, 354], [2000, 370], [2010, 390], [2020, 414]];
-const cx = y => 90 + (y - 1960) / 60 * 770, cy = v => 470 - (v - 300) / 130 * 440;
-function drawCO2(sel = []) {
-  const ticks = [300, 340, 380, 420];
-  $('#co2-chart').innerHTML =
-    ticks.map(t => `<line class="grid-l" x1="90" x2="870" y1="${cy(t)}" y2="${cy(t)}"/><text x="78" y="${cy(t) + 7}" text-anchor="end">${t}</text>`).join('') +
-    CO2.map(([y]) => `<text x="${cx(y)}" y="505" text-anchor="middle">${y}</text>`).join('') +
-    `<polyline class="line" points="${CO2.map(([y, v]) => `${cx(y)},${cy(v)}`).join(' ')}"/>` +
-    CO2.map(([y, v]) => `<circle class="dot${sel.includes(y) ? ' sel' : ''}" cx="${cx(y)}" cy="${cy(v)}" r="10"><title>${y}: about ${v} ppm</title></circle><text class="val" x="${cx(y)}" y="${cy(v) - 22}" text-anchor="middle">${v}</text>`).join('');
-}
-const yrOpts = CO2.map(([y, v], i) => `<option value="${i}">${y} (${v})</option>`).join('');
-$('#yr-a').innerHTML = yrOpts; $('#yr-b').innerHTML = yrOpts;
-$('#yr-a').value = 0; $('#yr-b').value = 1;
-function compareCO2() {
-  let [a, b] = [CO2[$('#yr-a').value], CO2[$('#yr-b').value]];
-  if (a[0] > b[0]) [a, b] = [b, a];
-  drawCO2([a[0], b[0]]);
-  if (a[0] === b[0]) { $('#co2-out').textContent = 'Pick two different years.'; return; }
-  const rise = b[1] - a[1], per = rise / (b[0] - a[0]);
-  $('#co2-out').textContent = `From ${a[0]} to ${b[0]}: up about ${rise} ppm, or ${per.toFixed(1)} ppm per year.`;
-}
-$('#yr-a').addEventListener('change', compareCO2); $('#yr-b').addEventListener('change', compareCO2); compareCO2();
 </script>
 </body>
 </html>
