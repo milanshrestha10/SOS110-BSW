@@ -229,7 +229,7 @@ a.vid:active{transform:scale(.97)}
     <h2 style="font-size:96px;line-height:1;width:1000px;white-space:normal;top:56px">Waste and the <em>circular economy</em></h2>
     
     <div class="body"><p class="sub mr" style="--i:1;font-size:36px;max-width:900px">Nature has no landfills. How do we get closer to that?</p>
-      <div class="chips6 mr" style="--i:2"><span class="m6">M<em>06</em></span><span data-fill="module-title">Complex Socio-economic Issues and Sustainable Innovations</span></div>
+      <div class="chips6 mr" style="--i:2"><span class="m6">M<em>06</em></span><span data-fill="module-title">Complex Sustainability Challenges - 2</span></div>
       <p class="small-cap mr" style="--i:3;margin-top:56px">How this lecture works</p><div class="legend"><div class="lg mr" style="--i:3"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span><span><b>Magnifier</b>Tap for more information</span></div><div class="lg mr" style="--i:4"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-data"/></svg></span><span><b>Bars</b>Tap for facts and numbers</span></div><div class="lg mr" style="--i:5"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg></span><span><b>Page and pencil</b>Tap to write and submit an answer</span></div></div></div>
     <div class="photo"><img class="ph" src="img/infinity-cover.jpg" style="object-position:center" alt=""></div>
     
@@ -644,7 +644,7 @@ a.vid:active{transform:scale(.97)}
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, termList } from '../../shared/course.js';
 import { flipCard, wireFlips, wireReveals, esc, $, $$, say } from '../m5-l2-fews-nexus-energy/lecture.js?v=2026-10-21';
 
 const LECTURE = 'm6-s1';
@@ -656,7 +656,7 @@ loadSession(LECTURE).then(d => {
   $$('[data-fill=assessments] li').forEach(li => li.classList.toggle('hot', /Mid-term/i.test(li.textContent)));
   const v = $('[data-vocab]');
   if (!v) return;
-  const gloss = d.course.glossary.flatMap(g => g.terms);
+  const gloss = termList(d.course);
   v.innerHTML = ['Linear Economy', 'Circular Economy', 'Zero Waste', 'Sustainable Consumption'].map(name => {
     const t = gloss.find(x => x.term === name) || { term: name, definition: '', example: '' };
     return flipCard({ term: t.term, definition: `<p>${esc(t.definition)}</p>`, example: t.example, significance: t.significance });

@@ -154,7 +154,7 @@
   <img class="hero-img" src="img/hero-tree.jpg" alt="A single tree on open ground, ringed by icons for energy, housing, recycling, plants, water and wind">
   <div class="hero-scrim"></div>
   <div class="hero-text">
-    <div class="hero-badge reveal"><b>M<em>01</em></b><span data-fill="module-title">Sustainability for Our Planet</span></div>
+    <div class="hero-badge reveal"><b>M<em>01</em></b><span data-fill="module-title">Our Planet and Sustainability Thinking</span></div>
     <div class="title-k reveal d2">Lecture 1 · Introduction to sustainability concepts</div>
     <h1 class="reveal d2">Sustainability and <em>sustainable development</em></h1>
     <p class="hero-sub reveal d3">What sustainability means, why it matters for every career, and how we weigh Earth, economy and equity together.</p>
@@ -162,21 +162,11 @@
   </div>
 </section>
 
-<!-- 2. KEY TERMS -->
-<section class="slide">
-  <div class="rail"><b>1</b><span>Key terms</span></div>
-  <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
-    <h2 class="reveal d2">Six key <em>sustainability terms</em></h2>
-    <div class="vocab six reveal d3" data-vocab></div>
-  </div>
-</section>
-
-<!-- 3. MODULE 1 AT A GLANCE -->
+<!-- 2. MODULE 1 AT A GLANCE -->
 <section class="slide">
   <div class="rail"><b>1</b><span>Module 1</span></div>
   <div class="content fill">
-    <div class="k reveal">Module <span data-fill="module-num">1</span> · <span data-fill="module-title">Sustainability for Our Planet</span></div>
+    <div class="k reveal">Module <span data-fill="module-num">1</span> · <span data-fill="module-title">Our Planet and Sustainability Thinking</span></div>
     <h2 class="reveal d2">Where this module is <em>going</em></h2>
     <div class="glance">
       <div class="card accent reveal d3"><span class="tag">Learning objectives · by the end of Module 1 you can</span>
@@ -194,6 +184,16 @@
         <p class="small mute" style="margin-top:16px">Due dates and submission links are on the course site.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- 3. KEY TERMS -->
+<section class="slide">
+  <div class="rail"><b>1</b><span>Key terms</span></div>
+  <div class="content fill">
+    <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
+    <h2 class="reveal d2">Four key <em>sustainability terms</em></h2>
+    <div class="vocab reveal d3" data-vocab style="flex:1;grid-auto-rows:1fr"></div>
   </div>
 </section>
 
@@ -628,7 +628,7 @@
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, termList } from '../../shared/course.js';
 
 const LECTURE = 'm1-s1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -652,22 +652,19 @@ function wireFlips(root) {
   });
 }
 
-/* === COURSE DATA === Today's key terms: the recap slide's key concepts plus the session's
-   glossary terms. Glossary terms (null here) use the course glossary definitions.
+/* === COURSE DATA === Today's four glossary terms (null = use the course glossary text).
    [term, icon, tone, definition, example] */
 const KEY_TERMS = [
-  ['Sustainability', 'sprout', 'green', null, null],
-  ['Triple Bottom Line (TBL)', 'scale', 'gold', null, null],
-  ['Sustainable Development Goals (SDGs)', 'earth', 'sky', null, null],
-  ['Equity', 'scale', 'sky', 'Fairness: making sure the benefits and burdens of a choice are shared fairly among people.', 'Placing cooling centers in neighborhoods with the fewest trees.'],
-  ['Regeneration', 'cycle', 'green', 'Restoring land, water or communities so they can renew themselves.', 'Replanting native grasses so a damaged field rebuilds its soil.'],
-  ['Non-Western Views', 'users', '', 'Ways of knowing, often Indigenous, that see people as part of nature, not separate from it.', 'Treating a river or a salmon run as a relative to care for.'],
+  ['Definitions and Dimensions of Sustainability', 'sprout', 'green', null, null],
+  ['Triple Bottom Line', 'scale', 'gold', null, null],
+  ['SDGs (Sustainable Development Goals)', 'earth', 'sky', null, null],
+  ['Wicked Problems', 'alert', '', null, null],
 ];
 function showTerms({ course }) {
-  const gloss = course.glossary.flatMap(g => g.terms);
+  const gloss = termList(course);
   const cards = KEY_TERMS.map(([term, i, tone, definition, example]) => {
     const g = gloss.find(x => x.term === term);
-    const name = term === 'Sustainable Development Goals (SDGs)' ? 'The SDGs' : term.replace(/ \(.*\)$/, '');
+    const name = term === 'SDGs (Sustainable Development Goals)' ? 'The SDGs' : term === 'Definitions and Dimensions of Sustainability' ? 'Sustainability' : term.replace(/ \(.*\)$/, '');
     const t = definition ? { term, definition, example } : { term: name, definition: g.definition, example: g.example };
     return flipCard(t, `<span class="ico sm ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`);
   });

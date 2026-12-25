@@ -51,7 +51,7 @@
   <img class="hero-img" style="object-position:center" src="img/toast-hero.jpg" alt="A slice of dark bread topped with cucumber, avocado, tomato and sesame seeds on a white plate">
   <div class="hero-scrim"></div>
   <div class="hero-text">
-    <div class="hero-badge reveal"><b>M<em>05</em></b><span data-fill="module-title">Interconnected SETs and Sustainability Issues</span></div>
+    <div class="hero-badge reveal"><b>M<em>05</em></b><span data-fill="module-title">Complex Sustainability Challenges - 1</span></div>
     <div class="title-k reveal d2">Lecture 14 · S&amp;M Chapter 12</div>
     <h1 class="reveal d2" style="font-size:108px">Sustainable food and <em>agricultural systems</em></h1>
     <p class="hero-sub reveal d3" style="max-width:860px">How food gets to our table, how farming became industrial, and what a more sustainable plate could look like.</p>
@@ -63,7 +63,7 @@
 <section class="slide">
   <div class="rail"><b>14</b><span>Module 5</span></div>
   <div class="content fill">
-    <div class="k reveal">Module <span data-fill="module-num">5</span> · <span data-fill="module-title">Interconnected SETs and Sustainability Issues</span></div>
+    <div class="k reveal">Module <span data-fill="module-num">5</span> · <span data-fill="module-title">Complex Sustainability Challenges - 1</span></div>
     <h2 class="reveal d2">Where this module is <em>going</em></h2>
     <div class="glance">
       <div class="card accent reveal d3"><span class="tag">Learning objectives · by the end of Module 5 you can</span>
@@ -563,7 +563,7 @@
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, termList } from '../../shared/course.js';
 import { flipCard, wireFlips, wireReveals, timer, burgerForm, esc, $, $$, say } from './lecture.js?v=2026-10-16';
 
 const LECTURE = 'm5-s1';
@@ -574,7 +574,7 @@ const KEY_TERMS = [['Agricultural Intensification', 'tractor', 'green'], ['Food 
 const FOOD_SYSTEM = { term: 'Food System', definition: 'The complex web of processes that connects agricultural production to food consumption: growing, harvesting, packing, processing, transporting, marketing, eating and disposing of food.', example: 'A bottle of ketchup starts as tomatoes on a farm and passes through factories, trucks, stores and kitchens before it reaches your fries.', significance: 'Seeing the whole system shows where costs and choices are hidden.' };
 const cardIcon = (i, tone) => `<span class="ico sm ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`;
 function showTerms({ course }) {
-  const gloss = course.glossary.flatMap(g => g.terms);
+  const gloss = termList(course);
   const cards = [[FOOD_SYSTEM, 'cycle', 'sky'], ...KEY_TERMS.map(([name, i, tone]) => [gloss.find(x => x.term === name) || { term: name, definition: '', example: '' }, i, tone])];
   $('[data-vocab]').innerHTML = cards.map(([t, i, tone]) => flipCard({ term: t.term, definition: `<p>${esc(t.definition)}</p>`, example: t.example, significance: t.significance }, cardIcon(i, tone))).join('');
   wireFlips($('[data-vocab]'));

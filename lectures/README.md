@@ -10,7 +10,7 @@ Shared pieces live in `../shared/`:
 |---|---|
 | `deck.css` | The Course Brand design (sample 16) on a fixed 1920×1080 stage, plus the reference-guide exercise style (`.ref`) |
 | `deck.js` | Scaling, Back/Next side buttons, bottom pager, keyboard, swipe and progress bar, and the pop-up panels of `.ref` slides |
-| `course.js` | Fills objectives, glossary cards and assignments from `../course/course.json` |
+| `course.js` | Fills objectives, glossary cards and assignments from `../course/course.json`. `termList(course)` returns every glossary term, including the older names listed as `aliases` |
 | `live.js` | Attendance, polls and simulation results, through Firebase or demo mode |
 | `firebase-config.js` | Paste the Firebase web config here to go live |
 
@@ -82,3 +82,11 @@ Use it for an exercise where students tap icons to read short context panels bef
 - **Photo credit**: bottom-left of the photo in `.credit-ph`, written as `Name / Unsplash` for Unsplash photos.
 - **Made-up numbers** are labeled in the footer source note.
 - **Status and submit**: answers use `.rchips` choice chips, `.qn` numbered questions, a `.rbtn` Submit and a `.status` line, saved through `live.js` like the other exercises.
+
+## Course structure and the glossary
+
+`course/course.json` follows the SOS110 Course Vocabulary Glossary (updated Dec 20, 2026): seven modules, each with a title, a big question and its glossary topics (`glossary`), and the sessions that teach them (`modules[].sessions[].terms`). The old Module 8 sessions were merged into Module 7 without changing session ids. Older term names that a deck still uses are kept as `aliases` of the glossary topic or as `supporting_terms`. See `MAP.md` for the glossary topics of each session.
+
+## Glossary rule for every deck (Dec 20, 2026 glossary)
+
+A deck's key terms are the glossary topics listed for its session in `course.json` (`modules[].sessions[].terms`), shown as flip cards that use the glossary definition and example. Don't hard-code old term names or write your own definitions; if a deck needs an extra word, add it to `supporting_terms` instead. The first lecture of a module shows the module slide before the key terms slide. Lecture 1 and Lecture 2 are the models.

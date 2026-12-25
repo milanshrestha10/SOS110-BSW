@@ -139,7 +139,7 @@ p,li{text-wrap:pretty}
   <img class="hero-img" style="object-position:center" src="img/central-park-hero.jpg" alt="Aerial view of Central Park, a large green rectangle of trees and lakes surrounded by tall city buildings">
   <div class="hero-scrim"></div>
   <div class="hero-text">
-    <div class="hero-badge reveal"><b>M<em>06</em></b><span data-fill="module-title">Complex Socio-economic Issues and Sustainable Innovations</span></div>
+    <div class="hero-badge reveal"><b>M<em>06</em></b><span data-fill="module-title">Complex Sustainability Challenges - 2</span></div>
     <div class="title-k reveal d2">Lecture 18</div>
     <h1 class="reveal d2" style="font-size:104px">Urban ecosystems and <em>resilience</em></h1>
     <p class="hero-sub reveal d3" style="max-width:860px">A city is an ecosystem too. How do we design one that can take a hit and keep going?</p>
@@ -696,7 +696,7 @@ p,li{text-wrap:pretty}
 <script src="../../shared/deck.js?v=2026-10-30c"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, termList } from '../../shared/course.js';
 import { flipCard, wireFlips, wireReveals, esc, $, $$, say } from '../m5-l2-fews-nexus-energy/lecture.js?v=2026-10-21';
 
 const LECTURE = 'm6-s2';
@@ -705,7 +705,7 @@ const icon = (i, tone = '', sm = 'sm') => `<span class="ico ${sm} ${tone}"><svg 
 /* === KEY TERMS === the two Module 6 terms listed for this session, plus two from earlier modules */
 const KEY_TERMS = [['Urban Ecology', 'tree', 'green'], ['Sustainable Cities', 'building', 'sky'], ['Resilience', 'waves', 'gold'], ['Ecosystem Services', 'leaf', 'green']];
 function showTerms({ course }) {
-  const gloss = course.glossary.flatMap(g => g.terms);
+  const gloss = termList(course);
   $('[data-vocab]').innerHTML = KEY_TERMS.map(([name, i, tone]) => { const t = gloss.find(x => x.term === name) || { term: name, definition: '', example: '' }; return flipCard({ term: t.term, definition: `<p>${esc(t.definition)}</p>`, example: t.example, significance: t.significance }, icon(i, tone)); }).join('');
   wireFlips($('[data-vocab]'));
 }
