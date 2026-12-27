@@ -7,7 +7,7 @@
 <title>Lecture 10 Atmosphere, weather, and pollution · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30b">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === LECTURE-ONLY STYLES === */
 .sort-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--paper-2);font-size:28px}
@@ -253,10 +253,10 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
 <!-- 8. VOCABULARY -->
 <section class="slide">
   <div class="rail"><b>10</b><span>Key vocabulary</span></div>
-  <div class="content">
+  <div class="content fill">
     <div class="k reveal">Glossary · Module 3 · tap a card for its example</div>
     <h2 class="reveal d2 ih" style="margin-bottom:26px"><span class="ico lg"><svg aria-hidden="true"><use href="#i-book"/></svg></span><span>Key <em>vocabulary</em></span></h2>
-    <div class="vocab five reveal d3" data-fill="vocab"></div>
+    <div class="vocab reveal d3" data-fill="vocab"></div>
   </div>
 </section>
 
@@ -781,7 +781,7 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill } from '../../shared/course.js?v=2026-12-27';
 
 const LECTURE = 'm3-s3';
 const $ = (s, r = document) => r.querySelector(s);
@@ -789,38 +789,8 @@ const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const say = (el, msg, kind = '') => { if (el) { el.textContent = msg; el.className = `status ${kind}`; } };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-/* === COURSE DATA === glossary, assignments and dates from course.json.
-   Urban heat island is not in the Module 3 glossary, so its card is added here. */
-const EXTRA_TERM = {
-  term: 'Urban Heat Island',
-  definition: 'A city area that is noticeably warmer than the land around it because pavement and buildings absorb and hold heat.',
-  example: 'Phoenix nights are about 9 °F warmer than they were before the city grew, so streets and homes never fully cool down.',
-  significance: 'Makes heat waves more deadly, especially for people without shade or working air conditioning.',
-};
-function addExtraCard() {
-  const box = $('[data-fill="vocab"]');
-  box.insertAdjacentHTML('beforeend', `
-    <div class="vcard" tabindex="0" role="button" aria-label="${esc(EXTRA_TERM.term)}: show example">
-      <div class="in">
-        <div class="f"><h4>${esc(EXTRA_TERM.term)}</h4><p>${esc(EXTRA_TERM.definition)}</p><span class="hint">Tap for example</span></div>
-        <div class="b"><h4>Example</h4><p>${esc(EXTRA_TERM.example)}</p><p style="margin-top:14px;opacity:.85"><b>Why it matters:</b> ${esc(EXTRA_TERM.significance)}</p></div>
-      </div>
-    </div>`);
-  const c = box.lastElementChild;
-  const flip = () => c.classList.toggle('flip');
-  c.addEventListener('click', flip);
-  c.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); flip(); } });
-}
-/* an icon badge on the front of each vocabulary card */
-const VOCAB_ICONS = { 'primary pollutant': ['factory', ''], 'secondary pollutant': ['flask', 'sky'], 'ozone': ['shield', 'green'], 'acid rain': ['rain', 'gold'], 'urban heat island': ['thermo', 'bad'] };
-function addVocabIcons() {
-  $$('[data-fill="vocab"] .vcard .f h4').forEach(h => {
-    const [icon, tone] = VOCAB_ICONS[h.textContent.trim().toLowerCase()] || ['book', ''];
-    h.classList.add('ih');
-    h.insertAdjacentHTML('afterbegin', `<span class="ico sm ${tone}"><svg aria-hidden="true"><use href="#i-${icon}"/></svg></span>`);
-  });
-}
-loadSession(LECTURE).then(d => { fill(document, d); addExtraCard(); addVocabIcons(); }).catch(() => {
+/* === COURSE DATA === glossary, assignments and dates from course.json. */
+loadSession(LECTURE).then(d => { fill(document, d); }).catch(() => {
   $$('[data-fill="vocab"]').forEach(el => { el.innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>'; });
 });
 

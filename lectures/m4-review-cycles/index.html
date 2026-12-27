@@ -7,7 +7,7 @@
 <title>M4 Review Exercise 2 · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30b">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === REVIEW EXERCISE 2 STYLES === */
 .signin{display:flex;gap:16px;align-items:center;margin:20px 0}
@@ -319,6 +319,16 @@
   </div>
 </section>
 
+<!-- KEY TERMS -->
+<section class="slide" id="terms">
+  <div class="rail"><b>4.4</b><span>Key terms</span></div>
+  <div class="content fill">
+    <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
+    <h2 class="reveal d2">Key <em>terms</em> for today</h2>
+    <div class="vocab reveal d3" data-vocab></div>
+  </div>
+</section>
+
 <!-- 2. ATTENDANCE -->
 <section class="slide" id="attendance">
   <div class="rail"><b>4.4</b><span>Attendance</span></div>
@@ -523,7 +533,7 @@
 
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, renderTerms } from '../../shared/course.js?v=2026-12-27';
 import { connect } from '../../shared/live.js';
 import { initBuilder, render, EXAMPLE, esc } from './builder.js?v=2026-10-15';
 
@@ -532,7 +542,7 @@ const SESSION = 'm4-s4';
 const $ = s => document.querySelector(s);
 
 /* === TITLE === module name and session label from course.json */
-loadSession(SESSION).then(d => fill($('.slide.hero'), d)).catch(() => {});
+loadSession(SESSION).then(d => { fill($('.slide.hero'), d); renderTerms(document.querySelector('[data-vocab]'), d.keyTerms); }).catch(() => {});
 
 /* === ATTENDANCE === the same check-in as the lecture decks */
 const say = (el, msg, kind = '') => { el.textContent = msg; el.className = `status ${kind}`; };

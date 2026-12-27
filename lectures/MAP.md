@@ -68,7 +68,7 @@ The steps used for Lecture 1. They keep the work to scripts plus two or three im
 
 ## Glossary by session
 
-The glossary topics each session teaches (`terms` in `course/course.json`). Module titles and big questions come from the glossary.
+The key terms each deck shows (`terms`, plus `extra_terms` in brackets, in `course/course.json`). A topic can appear in more than one session when the deck uses it again.
 
 **M0 · Welcome and Course Introduction**
 
@@ -79,48 +79,48 @@ The glossary topics each session teaches (`terms` in `course/course.json`). Modu
 - `m1-s1` The Triple Bottom Line of Sustainability: Definitions and Dimensions of Sustainability; Triple Bottom Line; SDGs (Sustainable Development Goals); Wicked Problems
 - `m1-s2` Socio-ecological-technological systems in sustainability: Earth as a System; SETs (Socio-Ecological-Technological Systems); Feedback Loop (introduced); Resilience
 - `m1-s3` Social sustainability: Economic Decisions; Externality; Trade-off; Tragedy of the Commons; Collective Action; Environmental Justice (introduced); Intrinsic Value; Utilitarian Value
-- `m1-s4` Review · Systems thinking and SETs: no new terms (practice drawing SETs)
+- `m1-s4` Review · Systems thinking and SETs: SETs (Socio-Ecological-Technological Systems); Feedback Loop (introduced)
 
 **M2 · Human Impacts on Ecosystems and Ecosystem Services** (How do human activities change ecosystems, and what do we lose when ecosystem services decline?)
 
 - `m2-s1` Thermodynamics, energy, and matter: Ecosystems and Biomes; Thermodynamics Laws; Energy Flow and Productivity; Net Primary Production; Food Web; Trophic Cascade
 - `m2-s2` Biodiversity and other ecosystem services: Biodiversity and Its Drivers; Ecosystem Services; Restoring and Protecting Ecosystems
 - `m2-s3` Biomimicry and nature-inspired designs: Biomimicry
-- `m2-s4` Planetary boundaries and disruptions: Planetary Boundaries; Anthropogenic Impact; Conservation
+- `m2-s4` Planetary boundaries and disruptions: Ecosystem Services; Planetary Boundaries; Anthropogenic Impact; Conservation
 
 **M3 · Healthy Life-Supporting Systems** (What keeps air, water, soil, and land healthy enough to support life, and how close are we to their limits?)
 
-- `m3-s1` Population and consumption: Air, Water, and Soil as Life-Support Systems; Population Theories; Carrying Capacity; Demographic Transition; Ecological Footprint
+- `m3-s1` Population and consumption: Population Theories; Carrying Capacity; Demographic Transition; Ecological Footprint [Overshoot; I = PAT]
 - `m3-s2` Water cycle and human impacts: Water Budget; Eutrophication; Watershed; Groundwater
-- `m3-s3` Atmosphere, weather, and climate: Pollution Types; Ozone Types; Acid Rain
-- `m3-s4` Conservation of life-supporting systems: Soil Erosion
+- `m3-s3` Atmosphere, weather, and climate: Pollution Types; Ozone Types; Acid Rain [Urban Heat Island]
+- `m3-s4` Conservation of life-supporting systems: Air, Water, and Soil as Life-Support Systems; Soil Erosion
 
 **M4 · Earth Systems Dynamics and Biogeochemical Cycles** (How do energy and materials move through natural and human systems?)
 
-- `m4-s1` Geosphere, soil, and land use: Systems Thinking; Threshold; Tipping Point
-- `m4-s2` Stocks-and-flows (systems dynamics): Stocks and Flows; Feedback Loops; Leverage Point; Causal Loop Diagram; Systems Mapping
-- `m4-s3` Carbon cycle and climate change: Carbon Emissions; Greenhouse Gases; Greenhouse Effect; Climate Drivers and Impacts; Carbon Cycle; Nitrogen Cycle; Phosphorus Cycle
+- `m4-s1` Geosphere, soil, and land use: Threshold; Tipping Point; Soil Erosion; Watershed; Eutrophication [Lithosphere; Land Use Change; Regeneration]
+- `m4-s2` Stocks-and-flows (systems dynamics): Systems Thinking; Stocks and Flows; Feedback Loops; Leverage Point; Causal Loop Diagram; Systems Mapping; Nitrogen Cycle; Phosphorus Cycle
+- `m4-s3` Carbon cycle and climate change: Carbon Cycle; Carbon Emissions; Greenhouse Gases; Greenhouse Effect; Climate Drivers and Impacts; Mitigation; Adaptation; Adaptive Capacity
 - `m4-s4` Review Exercise 2: Mapping a biogeochemical cycle: Biogeochemical Cycle; Reservoir; Flux; Source; Sink; Residence Time
 
 **M5 · Complex Sustainability Challenges - 1** (How do food, energy, water, and climate interconnect, and what trade-offs shape the solutions?)
 
 - `m5-s1` Sustainable food systems: Food Systems; Food Security and Sovereignty; Agricultural Intensification; Regenerative Agriculture
-- `m5-s2` The FEWs nexus and energy systems: Food-Energy-Water Nexus; Fossil Fuel
-- `m5-s3` Green energy and energy equity: Decarbonization; Renewable Energy; Energy Transition; Energy Efficiency
-- `m5-s4` Complexity and cascading risks: Coupled Systems; Mitigation; Adaptation; Adaptive Capacity
+- `m5-s2` The FEWs nexus and energy systems: Food-Energy-Water Nexus; Coupled Systems; Fossil Fuel; Carbon Emissions; Energy Transition [Energy Return on Investment (EROI)]
+- `m5-s3` Green energy and energy equity: Renewable Energy; Energy Transition; Energy Efficiency; Decarbonization; Environmental Equity; Environmental Justice (expanded)
+- `m5-s4` Complexity and cascading risks: Coupled Systems; Cascading Risk; Wicked Problems; Externality; Causal Loop Diagram; Mitigation; Adaptation; Adaptive Capacity
 
 **M6 · Complex Sustainability Challenges - 2** (How do risk, health, and equity play out in communities, cities, and the economy, and how do we build resilience?)
 
 - `m6-s1` Waste management and circular economy: Linear Economy; Circular Economy; Zero Waste; Sustainable Consumption
-- `m6-s2` Urban ecology and cities: Urban Ecology; Sustainable Cities
-- `m6-s3` Environmental health and vulnerability: Environmental Health; Toxicology; Epidemiology; Hazard; Vulnerability; Risk; Cascading Risk
+- `m6-s2` Urban ecology and cities: Urban Ecology; Sustainable Cities; Resilience; Ecosystem Services
+- `m6-s3` Environmental health and vulnerability: Environmental Health; Epidemiology; Toxicology; Hazard; Vulnerability; Risk; Cascading Risk; Environmental Justice (expanded); Environmental Equity; Distributive and Substantive Justice; Community Resilience
 - `m6-s4` Equity and community resilience: Environmental Equity; Distributive and Substantive Justice; Environmental Justice (expanded); Community Resilience
 
 **M7 · Institutional Change and Leadership for Sustainability** (How do societies decide and act, and what values and leadership make solutions work?)
 
-- `m7-s1` Indigenous sustainability: Indigenous Knowledge; Traditional Ecological Knowledge
-- `m7-s2` Human behavior and decision-making: Behavioral Economics; Ecosystem Valuation; Incentive
-- `m7-s4` Review Exercise 3: Systems analysis for sustainability: no glossary topics
-- `m8-s1` Policy and governance in sustainability: Institution; Governance; Property Rights; Regulation; Public Policy; Stakeholder; Adaptive Governance
+- `m7-s1` Indigenous sustainability: Indigenous Knowledge; Traditional Ecological Knowledge; Biodiversity and Its Drivers [Biocultural Diversity; Genetic Diversity]
+- `m7-s2` Human behavior and decision-making: Collective Action; Tragedy of the Commons; Behavioral Economics; Incentive; Ecosystem Valuation
+- `m7-s4` Review Exercise 3: Systems analysis for sustainability: Systems Thinking; SETs (Socio-Ecological-Technological Systems); Feedback Loops; Leverage Point; Trade-off; Resilience
+- `m8-s1` Policy and governance in sustainability: Institution; Governance; Property Rights; Regulation; Public Policy; Stakeholder; Adaptive Governance; Sustainable Transition
 - `m8-s2` Sustainable futures and course recap: Sustainable Transition; Sustainability Leadership
 

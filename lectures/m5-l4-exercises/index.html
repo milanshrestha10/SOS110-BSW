@@ -7,7 +7,7 @@
 <title>Class Exercise · Complex and cascading risks · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-11-03a">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <link rel="stylesheet" href="../m5-l1-food-agriculture-systems/lecture.css?v=2026-10-16">
 <style>
 .pyr .lv .bar .lvico{background:rgba(255,255,255,.22);color:#fff;margin-right:14px}
@@ -239,6 +239,17 @@
   <div class="pop" id="pop-np6" role="dialog" aria-modal="true" aria-label="Flood risk no one can plan for"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-data"/></svg></span>Step 6 · Downstream communities</div><h3>Flood risk no one can plan for</h3><p>Villages, roads, bridges and power plants sit on flat land by the river, right in the path. The water can arrive with little warning, far from where it started.</p><div class="abc"><div class="box warn"><div class="l">Killed</div><div class="v">Over 1,432</div><div class="d">People who died in the Bhotekoshi–Trishuli flood disasters.</div></div><div class="box warn"><div class="l">Missing</div><div class="v">Over 5,200</div><div class="d">Still missing or presumed dead.</div></div><div class="box"><div class="l">Source</div><div class="v">Instructor</div><div class="d">Figures supplied by the instructor, not checked against official reports.</div></div></div><p><b>Quick question:</b> at which step could people break the chain, and how?</p></div>
 </section>
 
+<!-- KEY TERMS -->
+<section class="slide ref" id="terms">
+  <div class="top">SOS110 · M5 Lecture 4 · Key terms</div>
+  <div class="card">
+    <h2>Key <em>terms</em> for today</h2>
+    <p class="lead mr" style="--i:1;width:auto">Tap a card to flip it and see an example.</p>
+    <div class="vocab" data-vocab></div>
+  </div>
+  <div class="bar"><span>Today<b>Key terms</b></span><span class="src">Definitions come from the course glossary.</span></div>
+</section>
+
 <!-- CHECK IN -->
 <section class="slide ref" id="attendance">
   <div class="top">SOS110 · M5 Lecture 4 · Check in</div>
@@ -350,7 +361,7 @@
 <script type="module">
 import { connect } from '../../shared/live.js';
 import { initPace } from '../../shared/pace.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, renderTerms } from '../../shared/course.js?v=2026-12-27';
 import { $, $$, say, esc } from '../m5-l1-food-agriculture-systems/lecture.js?v=2026-10-16';
 
 const LECTURE = 'm5-s4';
@@ -407,7 +418,7 @@ $('#cs-reset').addEventListener('click', csShuffle);
 csShuffle();
 
 /* === COURSE DATA === fills the module title on the title slide */
-loadSession(LECTURE).then(d => fill($('.slide.hero'), d)).catch(() => {});
+loadSession(LECTURE).then(d => { fill($('.slide.hero'), d); renderTerms(document.querySelector('[data-vocab]'), d.keyTerms); }).catch(() => {});
 
 /* === LIVE === attendance and activities. Saves under m5-s4, so results show on its instructor page. */
 const live = await connect(LECTURE);

@@ -7,7 +7,7 @@
 <title>Lecture 11 Geosphere, soil, and land use · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30b">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === LECTURE-ONLY STYLES === */
 .signin{display:flex;gap:16px;align-items:center;margin:20px 0}
@@ -334,7 +334,7 @@
   <div class="content fill">
     <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
     <h2 class="reveal d2">Key <em>terms</em> for today</h2>
-    <div class="vocab four reveal d3" data-vocab></div>
+    <div class="vocab reveal d3" data-vocab></div>
   </div>
 </section>
 
@@ -868,7 +868,7 @@
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill, termList } from '../../shared/course.js';
+import { loadSession, fill, renderTerms } from '../../shared/course.js?v=2026-12-27';
 
 const LECTURE = 'm4-s1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -892,27 +892,8 @@ function wireFlips(root) {
   });
 }
 
-/* === COURSE DATA === the session (m4-s1) supplies the module, objectives, assignments and
-   this lecture's Module 4 glossary terms. Lithosphere is added; it is not in the glossary. */
-/* Today's key terms. Terms in the course glossary use its
-   definitions; the rest are written for this lecture. [term, icon, tone, definition, example] */
-const KEY_TERMS = [
-  ['Lithosphere', 'mountain', 'sky', "Earth's rigid outer shell: the crust and the top of the mantle, broken into plates.", 'The North American Plate carries all of Arizona.'],
-  ['Land Use Change', 'city', '', null, null],
-  ['Soil Erosion', 'rain', 'bad', null, null],
-  ['Regeneration', 'sprout', 'green', 'Restoring land or soil so it can heal and support life again.', 'Cover crops and no-till farming rebuild healthy soil.'],
-];
-function showTerms({ course }) {
-  const gloss = termList(course);
-  const cards = KEY_TERMS.map(([term, i, tone, definition, example]) => {
-    const g = gloss.find(x => x.term === term);
-    const t = definition ? { term, definition, example } : { term, definition: g.definition, example: g.example };
-    return flipCard(t, `<span class="ico sm ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`);
-  });
-  $('[data-vocab]').innerHTML = cards.join('');
-  wireFlips($('[data-vocab]'));
-}
-loadSession(LECTURE).then(d => { fill(document, d); showTerms(d); }).catch(() => {
+/* === KEY TERMS === this session's glossary terms (and extra words) from course.json */
+loadSession(LECTURE).then(d => { fill(document, d); renderTerms($('[data-vocab]'), d.keyTerms); }).catch(() => {
   $('[data-vocab]').innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>';
 });
 

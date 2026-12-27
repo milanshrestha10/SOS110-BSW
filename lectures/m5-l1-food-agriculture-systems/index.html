@@ -7,7 +7,7 @@
 <title>Lecture 14 Sustainable food and agricultural systems · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30b">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <link rel="stylesheet" href="lecture.css?v=2026-10-21b">
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-10-30">
 </head>
@@ -90,7 +90,7 @@
   <div class="content fill">
     <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
     <h2 class="reveal d2">Key <em>terms</em> for today</h2>
-    <div class="vocab four reveal d3" data-vocab></div>
+    <div class="vocab reveal d3" data-vocab></div>
   </div>
 </section>
 
@@ -563,23 +563,15 @@
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill, termList } from '../../shared/course.js';
+import { loadSession, fill, renderTerms } from '../../shared/course.js?v=2026-12-27';
 import { flipCard, wireFlips, wireReveals, timer, burgerForm, esc, $, $$, say } from './lecture.js?v=2026-10-16';
 
 const LECTURE = 'm5-s1';
 
-/* === KEY TERMS === "Food system" is the central idea of the lecture (it is not in the glossary);
-   the other three are the Module 5 glossary terms listed for this session. */
-const KEY_TERMS = [['Agricultural Intensification', 'tractor', 'green'], ['Food Security', 'shield', 'gold'], ['Food Sovereignty', 'users', 'sky']];
-const FOOD_SYSTEM = { term: 'Food System', definition: 'The complex web of processes that connects agricultural production to food consumption: growing, harvesting, packing, processing, transporting, marketing, eating and disposing of food.', example: 'A bottle of ketchup starts as tomatoes on a farm and passes through factories, trucks, stores and kitchens before it reaches your fries.', significance: 'Seeing the whole system shows where costs and choices are hidden.' };
 const cardIcon = (i, tone) => `<span class="ico sm ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`;
-function showTerms({ course }) {
-  const gloss = termList(course);
-  const cards = [[FOOD_SYSTEM, 'cycle', 'sky'], ...KEY_TERMS.map(([name, i, tone]) => [gloss.find(x => x.term === name) || { term: name, definition: '', example: '' }, i, tone])];
-  $('[data-vocab]').innerHTML = cards.map(([t, i, tone]) => flipCard({ term: t.term, definition: `<p>${esc(t.definition)}</p>`, example: t.example, significance: t.significance }, cardIcon(i, tone))).join('');
-  wireFlips($('[data-vocab]'));
-}
-loadSession(LECTURE).then(d => { fill($('.slide.hero'), d); fill($('#deckStage .slide:nth-child(2)'), d); showTerms(d); }).catch(() => {
+
+/* === KEY TERMS === this session's glossary terms (and extra words) from course.json */
+loadSession(LECTURE).then(d => { fill($('.slide.hero'), d); fill($('#deckStage .slide:nth-child(2)'), d); renderTerms($('[data-vocab]'), d.keyTerms); }).catch(() => {
   $('[data-vocab]').innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>';
 });
 

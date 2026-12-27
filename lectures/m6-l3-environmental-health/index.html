@@ -7,7 +7,7 @@
 <title>Lecture 19 Environmental health and justice · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30c">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <link rel="stylesheet" href="../m5-l2-fews-nexus-energy/lecture.css?v=2026-10-21c">
 <style>
 /* reference-guide slides (8 and 9): icon rows on the left, photo on the right */
@@ -245,8 +245,18 @@ p,li{text-wrap:pretty}
   <div class="rail"><b>19</b><span>Key terms</span></div>
   <div class="content fill">
     <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
-    <h2 class="reveal d2">Key <em>terms</em> for today</h2>
-    <div class="vocab eight reveal d3" data-vocab></div>
+    <h2 class="reveal d2">Terms about <em>health</em> and risk</h2>
+    <div class="vocab reveal d3" data-vocab></div>
+  </div>
+</section>
+
+<!-- KEY TERMS: JUSTICE -->
+<section class="slide">
+  <div class="rail"><b>19</b><span>Key terms · justice</span></div>
+  <div class="content fill">
+    <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
+    <h2 class="reveal d2">Terms about <em>justice</em> and community</h2>
+    <div class="vocab reveal d3" data-vocab></div>
   </div>
 </section>
 
@@ -720,7 +730,7 @@ p,li{text-wrap:pretty}
       <div class="a"><h3>Substantive equity</h3><p class="q">Fairness in distribution</p><p>Who gets what? Needs, merits and choices are the key things to weigh.</p><div class="sc green"><b>Example</b>Welfare support, like help paying for health care or cooling.</div></div>
       <div class="b"><h3>Procedural equity</h3><p class="q">Fairness in the system</p><p>Who gets a say in the decision? People need a representative voice in decision-making.</p><div class="sc"><b>Examples</b>Residents on the board that picks a site. Affirmative action.</div></div>
     </div>
-    <p class="src reveal d4">From the instructor's lecture slide. Link back to slide 20: voting rights are the root of procedural equity.</p>
+    <p class="src reveal d4">From the instructor's lecture slide. Link back to slide 21: voting rights are the root of procedural equity.</p>
   </div>
 </section>
 
@@ -785,20 +795,14 @@ p,li{text-wrap:pretty}
 <script src="../../shared/deck.js?v=2026-10-30c"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill, termList } from '../../shared/course.js';
+import { loadSession, fill, renderTerms } from '../../shared/course.js?v=2026-12-27';
 import { flipCard, wireFlips, wireReveals, esc, $, $$, say } from '../m5-l2-fews-nexus-energy/lecture.js?v=2026-10-21';
 
 const LECTURE = 'm6-s3';
 const icon = (i, tone = '', sm = 'sm') => `<span class="ico ${sm} ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`;
 
-/* === KEY TERMS === the six glossary terms for this session, plus environmental justice and equity */
-const KEY_TERMS = [['Environmental Health', 'heart', 'green'], ['Epidemiology', 'users', 'sky'], ['Toxicology', 'alert', 'gold'], ['Hazard', 'flame', 'gold'], ['Vulnerability', 'home', 'sky'], ['Risk', 'gauge', 'green'], ['Environmental Justice', 'scale', 'gold'], ['Community Resilience', 'waves', 'sky']];
-function showTerms({ course }) {
-  const gloss = termList(course);
-  $('[data-vocab]').innerHTML = KEY_TERMS.map(([name, i, tone]) => { const t = gloss.find(x => x.term === name) || { term: name, definition: '', example: '' }; return flipCard({ term: t.term, definition: `<p>${esc(t.definition)}</p>`, example: t.example, significance: t.significance }, icon(i, tone)); }).join('');
-  wireFlips($('[data-vocab]'));
-}
-loadSession(LECTURE).then(d => { fill($('.slide.hero'), d); showTerms(d); }).catch(() => {
+/* === KEY TERMS === this session's glossary terms (and extra words) from course.json */
+loadSession(LECTURE).then(d => { fill($('.slide.hero'), d); const [a, b] = $$('[data-vocab]'); renderTerms(a, d.keyTerms.slice(0, 7)); renderTerms(b, d.keyTerms.slice(7)); }).catch(() => {
   $('[data-vocab]').innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>';
 });
 

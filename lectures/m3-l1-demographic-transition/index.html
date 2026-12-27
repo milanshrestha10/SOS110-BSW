@@ -7,7 +7,7 @@
 <title>M3 Demographic Transition Game · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30b">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === LECTURE-ONLY STYLES === */
 :root{--birth:#0a78ad;--death:#c0462a;--pop:#5f8f8b;--ok:#2e7d5b;--bad:#b3452c}
@@ -257,10 +257,10 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 <!-- 6. KEY VOCABULARY -->
 <section class="slide">
   <div class="rail"><b>3.1</b><span>Vocabulary</span></div>
-  <div class="content" style="top:80px">
+  <div class="content fill" style="top:80px">
     <div class="k reveal">Key vocabulary · tap a card for an example</div>
     <h2 class="tight reveal d2">Glossary <em>terms</em></h2>
-    <div class="vocab v3 reveal d3" id="vocab" data-fill="vocab"></div>
+    <div class="vocab reveal d3" id="vocab" data-fill="vocab"></div>
   </div>
 </section>
 
@@ -494,7 +494,7 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill } from '../../shared/course.js?v=2026-12-27';
 
 const LECTURE = 'm3-s1';
 const $ = (s, r = document) => r.querySelector(s);
@@ -504,24 +504,8 @@ const say = (el, msg, kind = '') => { el.textContent = msg; el.className = `stat
 const fmt = (x, d = 1) => Number(x).toFixed(d);
 const people = m => m >= 1000 ? `${fmt(m / 1000, 2)} billion` : m >= 10 ? `${Math.round(m)} million` : `${fmt(m, 1)} million`;
 
-/* Two extra cards for concepts used today that are not in the glossary */
-const EXTRA = [
-  { term: 'Overshoot', definition: 'When a population grows past the carrying capacity of its environment, usually because limits are felt late.', example: 'Humanity uses about 1.7 Earths of resources a year, so we are drawing down forests, fish and soil faster than they renew.', significance: 'Overshoot can damage the resource base itself and lower the future carrying capacity.' },
-  { term: 'I = PAT', definition: 'Impact = Population × Affluence (consumption per person) × Technology (impact per unit of consumption).', example: 'The same number of people can have twice the impact if each person consumes twice as much.', significance: 'Shows that consumption and technology matter as much as the number of people.' },
-];
-function addExtraCards() {
-  const box = document.getElementById('vocab');
-  EXTRA.forEach(t => {
-    const c = document.createElement('div');
-    c.className = 'vcard'; c.tabIndex = 0; c.setAttribute('role', 'button'); c.setAttribute('aria-label', `${t.term}: show example`);
-    c.innerHTML = `<div class="in"><div class="f"><h4>${esc(t.term)}</h4><p>${esc(t.definition)}</p><span class="hint">Tap for example</span></div><div class="b"><h4>Example</h4><p>${esc(t.example)}</p><p style="margin-top:14px;opacity:.85"><b>Why it matters:</b> ${esc(t.significance)}</p></div></div>`;
-    c.addEventListener('click', () => c.classList.toggle('flip'));
-    c.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); c.classList.toggle('flip'); } });
-    box.appendChild(c);
-  });
-}
 loadSession(LECTURE).then(d => {
-  fill(document, d); addExtraCards();
+  fill(document, d);
   // pages never name the university: drop it from assignment names that come from course.json
   const plain = t => String(t).replace(/\bASU\s+/g, '');
   $$('[data-fill="assessments"] li, [data-fill="due"]').forEach(el => { el.textContent = plain(el.textContent); });
