@@ -7,7 +7,7 @@
 <title>Class Exercise · Complex and cascading risks · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-11-03a">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <link rel="stylesheet" href="../m5-l1-food-agriculture-systems/lecture.css?v=2026-10-16">
 <style>
 .pyr .lv .bar .lvico{background:rgba(255,255,255,.22);color:#fff;margin-right:14px}
@@ -203,6 +203,17 @@
   <div class="pop" id="pop-w-talk" role="dialog" aria-modal="true" aria-label="Explain it in two minutes"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-timer"/></svg></span>Capstone · Presenting</div><h3>Explain it in two minutes</h3><p>One teammate presents the poster in under <b>2 minutes</b>. Your video gives about <b>4 minutes</b> to show your slides and diagram, so a clear short explanation is a skill worth practicing now.</p><p>Keep your screenshot. It is a model for your own diagram.</p></div>
 </section>
 
+<!-- KEY TERMS -->
+<section class="slide ref" id="terms">
+  <div class="top">SOS110 · M7 · Key terms</div>
+  <div class="card">
+    <h2>Key <em>terms</em> for today</h2>
+    <p class="lead mr" style="--i:1;width:auto">Tap a card to flip it and see an example.</p>
+    <div class="vocab" data-vocab></div>
+  </div>
+  <div class="bar"><span>Systems<b>Key terms</b></span><span class="src">Definitions come from the course glossary.</span></div>
+</section>
+
 <!-- 3 CHECK IN -->
 <section class="slide ref" id="attendance">
   <div class="top">SOS110 · M7 · Check in</div>
@@ -372,13 +383,13 @@
 <script type="module">
 import { connect } from '../../shared/live.js';
 import { initPace } from '../../shared/pace.js';
-import { loadSession, fill } from '../../shared/course.js';
+import { loadSession, fill, renderTerms } from '../../shared/course.js?v=2026-12-27';
 import { $, $$, say, esc } from '../m5-l1-food-agriculture-systems/lecture.js?v=2026-10-16';
 
 const LECTURE = 'm7-s4';
 
 /* === COURSE DATA === fills the module title on the title slide */
-loadSession(LECTURE).then(d => fill($('.slide.hero'), d)).catch(() => {});
+loadSession(LECTURE).then(d => { fill($('.slide.hero'), d); renderTerms(document.querySelector('[data-vocab]'), d.keyTerms); }).catch(() => {});
 
 /* === LIVE === attendance and activities. Saves under m5-s4, so results show on its instructor page. */
 const live = await connect(LECTURE);

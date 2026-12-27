@@ -7,7 +7,7 @@
 <title>Lecture 18 Urban ecosystems and resilience · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30c">
+<link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <link rel="stylesheet" href="../m5-l2-fews-nexus-energy/lecture.css?v=2026-10-21c">
 <style>
 /* reference-guide slides (8 and 9): icon rows on the left, photo on the right */
@@ -177,7 +177,7 @@ p,li{text-wrap:pretty}
   <div class="content fill">
     <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
     <h2 class="reveal d2">Key <em>terms</em> for today</h2>
-    <div class="vocab four reveal d3" data-vocab></div>
+    <div class="vocab reveal d3" data-vocab></div>
   </div>
 </section>
 
@@ -696,20 +696,14 @@ p,li{text-wrap:pretty}
 <script src="../../shared/deck.js?v=2026-10-30c"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill, termList } from '../../shared/course.js';
+import { loadSession, fill, renderTerms } from '../../shared/course.js?v=2026-12-27';
 import { flipCard, wireFlips, wireReveals, esc, $, $$, say } from '../m5-l2-fews-nexus-energy/lecture.js?v=2026-10-21';
 
 const LECTURE = 'm6-s2';
 const icon = (i, tone = '', sm = 'sm') => `<span class="ico ${sm} ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`;
 
-/* === KEY TERMS === the two Module 6 terms listed for this session, plus two from earlier modules */
-const KEY_TERMS = [['Urban Ecology', 'tree', 'green'], ['Sustainable Cities', 'building', 'sky'], ['Resilience', 'waves', 'gold'], ['Ecosystem Services', 'leaf', 'green']];
-function showTerms({ course }) {
-  const gloss = termList(course);
-  $('[data-vocab]').innerHTML = KEY_TERMS.map(([name, i, tone]) => { const t = gloss.find(x => x.term === name) || { term: name, definition: '', example: '' }; return flipCard({ term: t.term, definition: `<p>${esc(t.definition)}</p>`, example: t.example, significance: t.significance }, icon(i, tone)); }).join('');
-  wireFlips($('[data-vocab]'));
-}
-loadSession(LECTURE).then(d => { fill($('.slide.hero'), d); showTerms(d); }).catch(() => {
+/* === KEY TERMS === this session's glossary terms (and extra words) from course.json */
+loadSession(LECTURE).then(d => { fill($('.slide.hero'), d); renderTerms($('[data-vocab]'), d.keyTerms); }).catch(() => {
   $('[data-vocab]').innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>';
 });
 

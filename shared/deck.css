@@ -522,3 +522,33 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .webapp .slide:not(.ref) .poll.multi .opt{font-size:30px}
 .webapp .slide:not(.ref) .poll.multi .opt b{font-size:26px;line-height:46px}
 @media (max-width:900px){.pollwrap{grid-template-columns:1fr}}
+
+/* === KEY TERMS === glossary flip cards drawn by renderTerms() in course.js. data-n is the number
+   of cards: up to 4 sit two per row, 5 and 6 three, 7 and 8 four. Short last rows are centered. */
+.vocab.terms{flex:1;min-height:0;margin-bottom:14px;grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr;gap:24px 28px}
+.vocab.terms[data-n="2"]{flex:none;grid-auto-rows:420px}
+.vocab.terms .vcard{height:auto;grid-column:auto}
+.vocab.terms .vcard .f,.vocab.terms .vcard .b{padding:26px 34px}
+.vocab.terms .vcard h4{font-size:40px;margin-bottom:12px}
+.vocab.terms .vcard p{font-size:29px;line-height:1.38}
+.vocab.terms .vcard .b p{font-size:26px}
+.vocab.terms .vcard .why{margin-top:12px;opacity:.85}
+.vocab.terms .vcard .hint{font-size:16px;padding-top:0}
+.vocab.terms:is([data-n="5"],[data-n="6"]){grid-template-columns:repeat(6,1fr);gap:20px}
+.vocab.terms:is([data-n="5"],[data-n="6"],[data-n="7"],[data-n="8"]) .vcard{grid-column:span 2}
+.vocab.terms[data-n="5"] .vcard:nth-child(4){grid-column:2/span 2}
+.vocab.terms:is([data-n="5"],[data-n="6"]) .vcard :is(.f,.b){padding:16px 26px}
+.vocab.terms:is([data-n="5"],[data-n="6"]) .vcard h4{font-size:33px;margin-bottom:8px}
+.vocab.terms:is([data-n="5"],[data-n="6"]) .vcard p{font-size:25px;line-height:1.35}
+.vocab.terms:is([data-n="5"],[data-n="6"]) .vcard .b p{font-size:21px}
+.vocab.terms:is([data-n="7"],[data-n="8"]){grid-template-columns:repeat(8,1fr);gap:20px}
+.vocab.terms[data-n="7"] .vcard:nth-child(5){grid-column:2/span 2}
+.vocab.terms:is([data-n="7"],[data-n="8"]) .vcard :is(.f,.b){padding:16px 22px}
+.vocab.terms:is([data-n="7"],[data-n="8"]) .vcard h4{font-size:31px;margin-bottom:8px}
+.vocab.terms:is([data-n="7"],[data-n="8"]) .vcard p{font-size:22px;line-height:1.33}
+.vocab.terms:is([data-n="7"],[data-n="8"]) .vcard .b p{font-size:21px}
+.vocab.terms:is([data-n="7"],[data-n="8"]) .vcard .f.longtext p{font-size:22px;line-height:1.26}
+.vocab.terms:is([data-n="7"],[data-n="8"]) .vcard .b.longtext p{font-size:18px;line-height:1.2}
+.vocab.terms .vcard .b.longtext .why{margin-top:8px}
+.roomy .slide:has(.vocab.terms) h2{margin-bottom:30px}
+.ref .vocab.terms{position:absolute;left:70px;right:70px;top:230px;bottom:40px}
