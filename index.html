@@ -10,22 +10,22 @@
 <!-- === FONTS === webapp design: DM Serif Display headings, Archivo Narrow body -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 
 <style>
 /* ===========================================
    COURSE HOME (webapp design, same look as the lecture decks)
    Beige page, white cards, DM Serif Display headings, Archivo Narrow body,
-   gold #C4851C accent, red #e53b3b for everything you tap, calm ease-out motion.
+   gold #C88B4B accent, red #355354 for everything you tap, calm ease-out motion.
    A plain list of the lectures posted so far, grouped by module.
    Add a card in the <template> below when a new lecture folder is published.
    =========================================== */
 :root {
-  --page:#eeeae0; --card:#fff; --soft:#f7f5ef; --line:#d9d4c7;
-  --ink:#222; --head:#2b2b2b; --mute:#555;
-  --accent:#C4851C; --red:#e53b3b; --red-d:#c42f2f; --green:#2e7d5b;
-  --display:'DM Serif Display', Georgia, serif;
-  --body:'Archivo Narrow','Helvetica Neue','Arial Narrow',Arial,sans-serif;
+  --page:#F5F7F6; --card:#fff; --soft:#F5F7F6; --line:#d9d4c7;
+  --ink:#222; --head:#1E2829; --mute:#555;
+  --accent:#C88B4B; --red:#355354; --red-d:#c42f2f; --green:#2e7d5b;
+  --display:'Inter Tight','Segoe UI',sans-serif;
+  --body:'Inter','Segoe UI',sans-serif;
   --ease:cubic-bezier(.23,1,.32,1);
 }
 * { margin:0; padding:0; box-sizing:border-box; }
@@ -36,12 +36,12 @@ a { color:var(--red); }
 /* === HEADER === quiet kicker line, big serif title, gold rule */
 header { padding:44px 16px 8px; }
 header .k { font:600 15px var(--body); letter-spacing:.14em; text-transform:uppercase; color:var(--mute); }
-header h1 { font:400 clamp(44px, 7.5vw, 84px)/1 var(--display); color:var(--head); margin:14px 0 18px; }
+header h1 { font:800 clamp(44px, 7.5vw, 84px)/1 var(--display); color:var(--head); margin:14px 0 18px; }
 header h1 em { color:var(--accent); font-style:normal; }
 .rule { width:120px; height:5px; background:var(--accent); }
 
 main { padding:32px 16px 72px; }
-h2 { font:400 clamp(28px, 4vw, 40px)/1.1 var(--display); color:var(--head); margin:8px 0 18px; }
+h2 { font:800 clamp(28px, 4vw, 40px)/1.1 var(--display); color:var(--head); margin:8px 0 18px; }
 
 [hidden] { display:none !important; }
 .module { margin-top:28px; background:var(--card); padding:28px 30px 30px; }
@@ -56,7 +56,7 @@ h2 { font:400 clamp(28px, 4vw, 40px)/1.1 var(--display); color:var(--head); marg
 .card:active { transform:scale(.97); }
 .card.review { border-top-color:var(--head); }
 .card .meta { font:600 14px var(--body); letter-spacing:.12em; text-transform:uppercase; color:var(--mute); }
-.card h3 { font:400 26px/1.15 var(--display); color:var(--head); margin:8px 0 10px; }
+.card h3 { font:800 26px/1.15 var(--display); color:var(--head); margin:8px 0 10px; }
 .module .bq { font:400 19px/1.4 var(--body); color:var(--mute); margin:-6px 0 20px; }
 .module .bq b { color:var(--head); }
 .card .go { display:inline-flex; align-items:center; gap:8px; font:700 17px var(--body); color:var(--red); }

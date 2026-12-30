@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Final Video Presentation · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-10-30b">
 <style>
 /* === FINAL VIDEO PAGE ONLY === layout tweaks; the reference-guide components are in deck.css */
@@ -21,14 +21,14 @@
 .ref .photo img.ph.fit{object-fit:contain;background:#fff}
 .ref .tline{display:flex;gap:0;margin-top:20px}
 .ref .seg{border:0;cursor:pointer;text-align:left;font:400 30px/1.2 var(--rbody);padding:60px 26px;min-height:300px;color:#222;transition:transform .16s var(--ease)}
-.ref .seg b{display:block;white-space:nowrap;font:400 42px var(--display);margin-bottom:6px}
+.ref .seg b{display:block;white-space:nowrap;font:800 42px var(--display);margin-bottom:6px}
 .ref .seg:active{transform:scale(.97)}
-.ref .seg.s1{flex:2;background:#f6e6c8;border-top:8px solid var(--accent)}.ref .seg.s2{flex:4;background:#e4e8dc;border-top:8px solid #75a29f}.ref .seg.s3{flex:1.6;background:#dfeaf0;border-top:8px solid #42a8bf}
+.ref .seg.s1{flex:2;background:#f6e6c8;border-top:8px solid var(--accent)}.ref .seg.s2{flex:4;background:#e4e8dc;border-top:8px solid #5F8B8C}.ref .seg.s3{flex:1.6;background:#dfeaf0;border-top:8px solid #84A7A8}
 .ref .tmax{display:flex;justify-content:space-between;font:700 22px var(--rbody);letter-spacing:.12em;text-transform:uppercase;color:#555;margin:14px 0 30px}
 .ref .sysd{width:1000px;height:520px;display:block;font-family:var(--rbody)}
 .ref .rub{display:grid;grid-template-columns:400px 1fr 90px 44px;align-items:center;gap:18px;border:0;border-top:2px solid #ddd;background:none;padding:9px 0;text-align:left;cursor:pointer;font:inherit;color:inherit}
-.ref .rub .rl{font:400 32px/1.1 var(--display)}.ref .rp{font:400 42px var(--display);color:var(--accent);text-align:right}
-.ref .rbar{height:26px;background:#eeeae0;display:block}.ref .rbar i{display:block;height:100%;background:var(--accent);transform-origin:left;transition:transform .5s var(--out)}
+.ref .rub .rl{font:800 32px/1.1 var(--display)}.ref .rp{font:800 42px var(--display);color:var(--accent);text-align:right}
+.ref .rbar{height:26px;background:#F5F7F6;display:block}.ref .rbar i{display:block;height:100%;background:var(--accent);transform-origin:left;transition:transform .5s var(--out)}
 .ref .rub .ic{margin:0}
 .ref .tick .tkb{background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:0;display:block;width:100%;transition:transform .16s var(--out)}
 .ref .tick .tkb:active{transform:scale(.97)}
@@ -119,15 +119,15 @@
     <div class="body" style="top:270px">
       <svg class="sysd mr" style="--i:1" viewBox="0 0 1000 520" role="img" aria-label="Example systems diagram: heat, air conditioning use and waste heat form a reinforcing loop; tree canopy balances heat">
         <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#222"/></marker></defs>
-        <rect width="1000" height="520" fill="#f7f5ef"/>
+        <rect width="1000" height="520" fill="#F5F7F6"/>
         <g fill="none" stroke="#222" stroke-width="4" marker-end="url(#ah)">
           <path d="M421 231 L289 166"/><path d="M200 212 Q180 270 200 318"/><path d="M283 372 Q370 375 421 308"/>
           <path d="M565 205 Q680 150 770 215"/><path d="M770 322 Q680 395 565 332"/>
         </g>
-        <circle cx="500" cy="270" r="88" fill="#eccf72" stroke="#222" stroke-width="3"/><text x="500" y="264" text-anchor="middle" font-size="26" font-weight="700">Outdoor</text><text x="500" y="294" text-anchor="middle" font-size="26" font-weight="700">heat</text>
-        <circle cx="215" cy="130" r="82" fill="#42a8bf" stroke="#222" stroke-width="3"/><text x="215" y="124" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Air</text><text x="215" y="152" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">conditioning</text>
-        <circle cx="215" cy="400" r="82" fill="#0d7397" stroke="#222" stroke-width="3"/><text x="215" y="394" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Waste heat</text><text x="215" y="422" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">and power use</text>
-        <circle cx="830" cy="270" r="88" fill="#75a29f" stroke="#222" stroke-width="3"/><text x="830" y="264" text-anchor="middle" font-size="26" font-weight="700">Tree</text><text x="830" y="294" text-anchor="middle" font-size="26" font-weight="700">canopy</text>
+        <circle cx="500" cy="270" r="88" fill="#F6EADC" stroke="#222" stroke-width="3"/><text x="500" y="264" text-anchor="middle" font-size="26" font-weight="700">Outdoor</text><text x="500" y="294" text-anchor="middle" font-size="26" font-weight="700">heat</text>
+        <circle cx="215" cy="130" r="82" fill="#84A7A8" stroke="#222" stroke-width="3"/><text x="215" y="124" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Air</text><text x="215" y="152" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">conditioning</text>
+        <circle cx="215" cy="400" r="82" fill="#355354" stroke="#222" stroke-width="3"/><text x="215" y="394" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Waste heat</text><text x="215" y="422" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">and power use</text>
+        <circle cx="830" cy="270" r="88" fill="#5F8B8C" stroke="#222" stroke-width="3"/><text x="830" y="264" text-anchor="middle" font-size="26" font-weight="700">Tree</text><text x="830" y="294" text-anchor="middle" font-size="26" font-weight="700">canopy</text>
         <g font-size="34" font-weight="700" text-anchor="middle"><text x="75" y="270" fill="#a33">R</text><text x="665" y="125" fill="#222">B</text></g>
         <text x="665" y="445" text-anchor="middle" font-size="20" fill="#444">more shade, less heat</text>
       </svg>

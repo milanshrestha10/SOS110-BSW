@@ -6,19 +6,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>M1 Review Drawing SETs diagrams · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === LECTURE-ONLY STYLES === */
 /* part kinds: ecological, social, technological */
-:root{--eco:#5f8f8b;--eco-bg:#e4efee;--soc:#b8922a;--soc-bg:#fbf0cf;--tech:#2f93aa;--tech-bg:#d8eef4;--plus:#0a4f68;--minus:#b3452c}
+:root{--eco:#5f8f8b;--eco-bg:#e4efee;--soc:#C88B4B;--soc-bg:#fbf0cf;--tech:#2f93aa;--tech-bg:#d8eef4;--plus:#355354;--minus:#b3452c}
 .kind-card{border-radius:18px;padding:24px 28px;border:2px solid var(--paper-2);background:var(--card)}
 .kind-card h3{font-size:34px;margin-bottom:6px}
 .kind-card p{font-size:23px;line-height:1.4}
 .kind-card.eco{border-left:12px solid var(--eco)}.kind-card.soc{border-left:12px solid var(--soc)}.kind-card.tech{border-left:12px solid var(--tech)}
 ol.steps{list-style:none;counter-reset:n}
 ol.steps li{counter-increment:n;position:relative;padding-left:70px;margin:0 0 22px;font-size:26px;line-height:1.4}
-ol.steps li::before{content:counter(n);position:absolute;left:0;top:-2px;width:48px;height:48px;border-radius:50%;background:var(--Blue);color:var(--paper);font:400 28px/48px var(--display);text-align:center}
+ol.steps li::before{content:counter(n);position:absolute;left:0;top:-2px;width:48px;height:48px;border-radius:50%;background:var(--Blue);color:var(--paper);font:800 28px/48px var(--display);text-align:center}
 ol.steps b{font-weight:700}
 .sign{display:inline-block;min-width:36px;height:36px;border-radius:50%;color:#fff;font:700 26px/36px var(--body);text-align:center;vertical-align:middle}
 .sign.p{background:var(--plus)}.sign.m{background:var(--minus)}
@@ -79,7 +79,7 @@ ol.steps b{font-weight:700}
 .check b{display:block}
 .check span{color:var(--mute)}
 .bact{display:flex;gap:12px;align-items:center;margin-top:14px}
-.biome-now{font:400 30px var(--display);color:var(--Blue)}
+.biome-now{font:800 30px var(--display);color:var(--Blue)}
 /* peer review */
 .pr li{font-size:25px;line-height:1.38;margin:12px 0}
 </style>
@@ -415,10 +415,10 @@ loadSession(LECTURE).then(d => fill(document, d)).catch(() => {
    analyseSets() and drawSets(): change both together. */
 const KINDS = {
   eco: { label: 'Ecological', fill: '#e4efee', stroke: '#5f8f8b' },
-  soc: { label: 'Social', fill: '#fbf0cf', stroke: '#b8922a' },
+  soc: { label: 'Social', fill: '#fbf0cf', stroke: '#C88B4B' },
   tech: { label: 'Technological', fill: '#d8eef4', stroke: '#2f93aa' },
 };
-const SIGN = { '+': '#0a4f68', '-': '#b3452c' };
+const SIGN = { '+': '#355354', '-': '#b3452c' };
 
 /* Counts, rubric checks and every simple directed cycle (feedback loop). */
 function analyseSets(model) {
@@ -515,9 +515,9 @@ function drawSets(model, opts = {}) {
   const B = { w: 172, h: 56, font: 17, ...(opts.box || {}) };
   const id = opts.id || 'd';
   const hl = opts.highlight || new Set();
-  const font = opts.font || "'PT Serif', Georgia, serif";
+  const font = opts.font || "'Inter',sans-serif";
   const { nodes, links } = model;
-  if (!nodes.length) return `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" font-family="${font}" font-size="24" fill="#4c6670" font-style="italic">Add parts on the left to start your diagram.</text>`;
+  if (!nodes.length) return `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" font-family="${font}" font-size="24" fill="#586869" font-style="italic">Add parts on the left to start your diagram.</text>`;
   const pos = {};
   const cx = W / 2, cy = H / 2, rx = W / 2 - B.w / 2 - 20, ry = H / 2 - B.h / 2 - 16;
   const ring = ringOrder(nodes, links);
@@ -549,7 +549,7 @@ function drawSets(model, opts = {}) {
     const p0 = clip(a, c), p2 = clip(b, c);
     const d = `M${p0.x.toFixed(1)},${p0.y.toFixed(1)} Q${c.x.toFixed(1)},${c.y.toFixed(1)} ${p2.x.toFixed(1)},${p2.y.toFixed(1)}`;
     const col = SIGN[l.sign] || SIGN['+'];
-    if (hl.has(i)) under += `<path d="${d}" fill="none" stroke="#eccf72" stroke-width="16" stroke-linecap="round" opacity=".95"/>`;
+    if (hl.has(i)) under += `<path d="${d}" fill="none" stroke="#F6EADC" stroke-width="16" stroke-linecap="round" opacity=".95"/>`;
     edges += `<path d="${d}" fill="none" stroke="${col}" stroke-width="${hl.has(i) ? 4 : 2.6}" marker-end="url(#${id}-${l.sign === '-' ? 'm' : 'p'})"/>`;
     const raw = String(l.label || '').trim();
     const txt = raw ? (raw.length > 24 ? raw.slice(0, 23) + '…' : raw) : 'add words';
@@ -565,16 +565,16 @@ function drawSets(model, opts = {}) {
     }
     taken.push(best.r);
     const { r } = best, bx = r.x0 + fs * 0.85, ly = best.q.y;
-    labels += `<g><rect x="${r.x0.toFixed(1)}" y="${r.y0.toFixed(1)}" width="${lw.toFixed(1)}" height="${(fs * 1.6).toFixed(1)}" rx="6" fill="#fffdf8" opacity=".92"/>`
+    labels += `<g><rect x="${r.x0.toFixed(1)}" y="${r.y0.toFixed(1)}" width="${lw.toFixed(1)}" height="${(fs * 1.6).toFixed(1)}" rx="6" fill="#FFFFFF" opacity=".92"/>`
       + `<circle cx="${bx.toFixed(1)}" cy="${ly.toFixed(1)}" r="${fs * 0.62}" fill="${col}"/><text x="${bx.toFixed(1)}" y="${(ly + fs * 0.36).toFixed(1)}" text-anchor="middle" font-family="${font}" font-weight="700" font-size="${fs + 2}" fill="#fff">${l.sign === '-' ? '−' : '+'}</text>`
-      + `<text x="${(bx + fs * 0.9).toFixed(1)}" y="${(ly + fs * 0.36).toFixed(1)}" font-family="${font}" font-size="${fs}" fill="${raw ? '#10313d' : '#b3452c'}"${raw ? '' : ' font-style="italic"'}>${esc(txt)}</text></g>`;
+      + `<text x="${(bx + fs * 0.9).toFixed(1)}" y="${(ly + fs * 0.36).toFixed(1)}" font-family="${font}" font-size="${fs}" fill="${raw ? '#1E2829' : '#b3452c'}"${raw ? '' : ' font-style="italic"'}>${esc(txt)}</text></g>`;
   });
   const boxes = nodes.map(n => {
     const p = pos[n.id], k = KINDS[n.kind] || KINDS.eco;
     const lines = wrap(n.name, Math.floor(B.w / (B.font * 0.52)));
     const y0 = p.y - (lines.length - 1) * B.font * 0.6 + B.font * 0.35;
     return `<g><rect x="${(p.x - B.w / 2).toFixed(1)}" y="${(p.y - B.h / 2).toFixed(1)}" width="${B.w}" height="${B.h}" rx="12" fill="${k.fill}" stroke="${k.stroke}" stroke-width="3"/>`
-      + lines.map((ln, j) => `<text x="${p.x.toFixed(1)}" y="${(y0 + j * B.font * 1.2).toFixed(1)}" text-anchor="middle" font-family="${font}" font-weight="700" font-size="${B.font}" fill="#10313d">${esc(ln)}</text>`).join('') + '</g>';
+      + lines.map((ln, j) => `<text x="${p.x.toFixed(1)}" y="${(y0 + j * B.font * 1.2).toFixed(1)}" text-anchor="middle" font-family="${font}" font-weight="700" font-size="${B.font}" fill="#1E2829">${esc(ln)}</text>`).join('') + '</g>';
   }).join('');
   const marker = (k, c) => `<marker id="${id}-${k}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="${c}"/></marker>`;
   return `<defs>${marker('p', SIGN['+'])}${marker('m', SIGN['-'])}</defs>${under}${edges}${boxes}${labels}`;
@@ -745,7 +745,7 @@ function renderChecks() {
     + item(r.rubric.cross, 'Crosses from nature and back', `From ecological: ${r.crossOut ? 'yes' : 'not yet'} · Back to ecological: ${r.crossBack ? 'yes' : 'not yet'}`)
     + item(r.rubric.labels, 'Every link has words', model.links.length ? (r.unlabelled ? `${r.unlabelled} link${r.unlabelled > 1 ? 's' : ''} still need${r.unlabelled > 1 ? '' : 's'} words` : `All ${model.links.length} links labelled`) : 'No links yet')
     + item(r.rubric.loop, 'A feedback loop', loop
-      ? `${esc(loop.path.join(' → '))}: <b style="display:inline;color:${loop.type === 'balancing' ? '#b3452c' : '#0a4f68'}">${loop.type}</b> (${loop.minus} − link${loop.minus === 1 ? '' : 's'})${r.loops.length > 1 ? ` · <button type="button" class="x" id="loop-next" style="font-size:17px;color:var(--Blue);text-decoration:underline">next loop (${loopPick % r.loops.length + 1} of ${r.loops.length}${r.loops.length >= 40 ? '+' : ''})</button>` : ''}`
+      ? `${esc(loop.path.join(' → '))}: <b style="display:inline;color:${loop.type === 'balancing' ? '#b3452c' : '#355354'}">${loop.type}</b> (${loop.minus} − link${loop.minus === 1 ? '' : 's'})${r.loops.length > 1 ? ` · <button type="button" class="x" id="loop-next" style="font-size:17px;color:var(--Blue);text-decoration:underline">next loop (${loopPick % r.loops.length + 1} of ${r.loops.length}${r.loops.length >= 40 ? '+' : ''})</button>` : ''}`
       : 'Follow your arrows: none lead back to where they started yet');
   $('#loop-next')?.addEventListener('click', () => { loopPick++; update(false); });
 }
@@ -778,13 +778,13 @@ function record() {
 function exportSvg() {
   const r = analyseSets(model), loop = r.loops[loopPick % (r.loops.length || 1)];
   const F = 'Georgia, serif';
-  const leg = Object.values(KINDS).map((k, i) => `<rect x="${24 + i * 190}" y="672" width="26" height="20" rx="4" fill="${k.fill}" stroke="${k.stroke}" stroke-width="2"/><text x="${58 + i * 190}" y="688" font-family="${F}" font-size="17" fill="#10313d">${k.label}</text>`).join('');
+  const leg = Object.values(KINDS).map((k, i) => `<rect x="${24 + i * 190}" y="672" width="26" height="20" rx="4" fill="${k.fill}" stroke="${k.stroke}" stroke-width="2"/><text x="${58 + i * 190}" y="688" font-family="${F}" font-size="17" fill="#1E2829">${k.label}</text>`).join('');
   let who = '';
   try { who = live.user()?.name ? ` · ${live.user().name}` : ''; } catch { /* live not ready yet */ }
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1420" viewBox="0 0 1000 710"><rect width="1000" height="710" fill="#fffdf8"/>`
-    + `<text x="24" y="36" font-family="${F}" font-size="24" fill="#0d7397">SETs diagram: ${esc(model.biome || 'my system')}</text><text x="24" y="60" font-family="${F}" font-size="15" fill="#4c6670">SOS110 Module 1 review${esc(who)}${loop ? ` · highlighted loop: ${loop.type}` : ''}</text>`
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1420" viewBox="0 0 1000 710"><rect width="1000" height="710" fill="#FFFFFF"/>`
+    + `<text x="24" y="36" font-family="${F}" font-size="24" fill="#355354">SETs diagram: ${esc(model.biome || 'my system')}</text><text x="24" y="60" font-family="${F}" font-size="15" fill="#586869">SOS110 Module 1 review${esc(who)}${loop ? ` · highlighted loop: ${loop.type}` : ''}</text>`
     + `<g transform="translate(0,90)">${drawSets(model, { w: 1000, h: 560, id: 'ex', font: F, highlight: new Set(loop ? loop.links : []) })}</g>${leg}`
-    + `<text x="620" y="688" font-family="${F}" font-size="17" fill="#10313d"><tspan fill="#0a4f68" font-weight="700">+</tspan> same way   <tspan fill="#b3452c" font-weight="700">−</tspan> opposite way</text></svg>`;
+    + `<text x="620" y="688" font-family="${F}" font-size="17" fill="#1E2829"><tspan fill="#355354" font-weight="700">+</tspan> same way   <tspan fill="#b3452c" font-weight="700">−</tspan> opposite way</text></svg>`;
 }
 function download(blob, name) {
   const a = document.createElement('a');

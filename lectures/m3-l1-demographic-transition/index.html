@@ -6,11 +6,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>M3 Demographic Transition Game · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === LECTURE-ONLY STYLES === */
-:root{--birth:#0a78ad;--death:#c0462a;--pop:#5f8f8b;--ok:#2e7d5b;--bad:#b3452c}
+:root{--birth:#355354;--death:#c0462a;--pop:#5f8f8b;--ok:#2e7d5b;--bad:#b3452c}
 .tagline{position:absolute;left:740px;top:520px;width:1080px;font:italic 400 40px/1.3 var(--body);color:var(--mute)}
 .title-terms{top:640px}
 h2.tight{font-size:66px;margin:10px 0 24px}
@@ -37,13 +37,13 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .dtm-svg{display:block;width:1580px;height:auto}
 .vars{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:16px}
 .var{background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:14px 18px;font-size:19px;line-height:1.35}
-.var b{display:block;font:400 25px/1.15 var(--display);color:var(--Blue);margin-bottom:4px}
+.var b{display:block;font:800 25px/1.15 var(--display);color:var(--Blue);margin-bottom:4px}
 /* practice */
 .prac{display:grid;grid-template-columns:700px 1fr;gap:50px;align-items:start}
 .readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:16px}
 .tile{background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:12px 16px}
 .tile small{display:block;font:700 15px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.tile b{display:block;font:400 40px/1.1 var(--display);color:var(--ink);margin-top:4px}
+.tile b{display:block;font:800 40px/1.1 var(--display);color:var(--ink);margin-top:4px}
 .tile i{font-style:normal;font-size:17px;color:var(--mute)}
 .missions{list-style:none;display:grid;gap:12px;margin-top:6px}
 .missions li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;font-size:23px;line-height:1.3;background:var(--card);border:2px solid var(--paper-2);border-radius:12px;padding:12px 16px}
@@ -61,17 +61,17 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .country dt{color:var(--mute)}.country dd{font-weight:700;text-align:right}
 .country .mission{font-size:19px;border-top:1px solid var(--paper-2);padding-top:10px;margin-top:auto}
 .country .go{font-weight:700;color:var(--Blue)}
-.s1{background:#6b5a3a}.s2{background:#c0462a}.s3{background:#b8922a}.s4{background:#2e7d5b}.s5{background:#0a4f68}
+.s1{background:#6b5a3a}.s2{background:#c0462a}.s3{background:#C88B4B}.s4{background:#2e7d5b}.s5{background:#355354}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
 .how div{background:var(--Blue);color:var(--paper);border-radius:16px;padding:18px 24px;font-size:22px;line-height:1.38}
-.how b{color:var(--golden);font:400 28px var(--display);display:block}
+.how b{color:var(--golden);font:800 28px var(--display);display:block}
 /* game board */
 .board{position:absolute;left:170px;top:50px;right:70px;bottom:40px}
 .gbar{display:flex;justify-content:space-between;align-items:center;height:78px}
 .gbar h3{font-size:46px;margin:0}
 .gbar .k{margin-bottom:2px}
 .pts{font:700 24px var(--body);background:var(--card);border:2px solid var(--paper-2);border-radius:999px;padding:8px 22px}
-.pts b{font:400 32px var(--display);color:var(--Blue)}
+.pts b{font:800 32px var(--display);color:var(--Blue)}
 .gmain{display:grid;grid-template-columns:640px 1fr;gap:30px;margin-top:12px}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .pcard{position:relative;text-align:left;font:400 17px/1.3 var(--body);color:var(--ink);background:var(--card);border:3px solid var(--paper-2);border-radius:14px;padding:12px 14px 12px 16px;cursor:pointer;min-height:118px;transition:border-color .2s,background .2s}
@@ -118,7 +118,7 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .frame{font-size:34px;line-height:1.4;max-width:1500px;color:var(--ink);margin-bottom:34px}
 .ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
 .idea{background:var(--card);border:2px solid var(--paper-2);border-top:10px solid var(--Sky);border-radius:18px;padding:28px 32px}
-.idea b{display:block;font:400 64px/1 var(--display);color:var(--golden);margin-bottom:10px}
+.idea b{display:block;font:800 64px/1 var(--display);color:var(--golden);margin-bottom:10px}
 .idea h3{font-size:36px}
 .idea p{font-size:25px;line-height:1.42}
 /* vocabulary: 6 cards in 3 columns */
@@ -131,7 +131,7 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .tabs{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
 .tab{font:700 20px var(--body);border:2px solid var(--Blue);background:transparent;color:var(--Blue);border-radius:999px;padding:8px 18px;cursor:pointer}
 .tab.on{background:var(--Blue);color:var(--paper)}
-.eq{font:400 34px var(--display);color:var(--Blue);margin:6px 0 12px}
+.eq{font:800 34px var(--display);color:var(--Blue);margin:6px 0 12px}
 .explain h3{font-size:40px}
 .explain p{font-size:25px;line-height:1.45;margin-bottom:12px}
 .explain .terms{list-style:none;display:grid;gap:10px;margin-top:10px}
@@ -141,7 +141,7 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .malthus{display:grid;grid-template-columns:360px 1fr;gap:44px;align-items:start}
 .portrait{width:360px;height:450px;border-radius:18px;overflow:hidden;background:var(--Blue);border:6px solid var(--card);box-shadow:0 12px 30px rgba(10,42,53,.25);position:relative}
 .portrait img{width:100%;height:100%;object-fit:cover;display:block}
-.portrait .ph{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;color:var(--paper);text-align:center;padding:24px;font:400 30px/1.2 var(--display)}
+.portrait .ph{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;color:var(--paper);text-align:center;padding:24px;font:800 30px/1.2 var(--display)}
 .portrait.noimg .ph{display:flex}
 .portrait.noimg img{display:none}
 .cap{font-size:19px;color:var(--mute);margin-top:10px;line-height:1.35}
@@ -153,10 +153,10 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .mapframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .facts{list-style:none;display:grid;gap:16px}
 .facts li{background:var(--card);border:2px solid var(--paper-2);border-left:10px solid var(--Green);border-radius:14px;padding:14px 20px;font-size:23px;line-height:1.38}
-.facts b{display:block;font:400 40px/1.1 var(--display);color:var(--Blue)}
+.facts b{display:block;font:800 40px/1.1 var(--display);color:var(--Blue)}
 /* I = PAT */
 .ipat{display:grid;grid-template-columns:900px 1fr;gap:50px;align-items:start}
-.formula{display:flex;align-items:center;gap:14px;font:400 60px var(--display);color:var(--ink);margin:4px 0 14px}
+.formula{display:flex;align-items:center;gap:14px;font:800 60px var(--display);color:var(--ink);margin:4px 0 14px}
 .formula span{display:inline-flex;flex-direction:column;align-items:center;line-height:1}
 .formula small{font:700 16px var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-top:6px}
 .formula .op{color:var(--golden)}
@@ -164,7 +164,7 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .ipat .slider{margin:0 0 16px}
 .ipat .slider label{font-size:22px}
 .impact{background:var(--Blue);color:var(--paper);border-radius:16px;padding:18px 24px;display:flex;align-items:baseline;gap:18px;font-size:22px}
-.impact b{font:400 60px/1 var(--display);color:var(--golden)}
+.impact b{font:800 60px/1 var(--display);color:var(--golden)}
 .fp h3{font-size:40px}
 .fp p{font-size:23px;line-height:1.42;margin-bottom:10px}
 </style>
@@ -522,9 +522,9 @@ $$('[data-goto]').forEach(b => b.addEventListener('click', () => goId(b.dataset.
 
 /* === SVG HELPERS === */
 const NS = 'http://www.w3.org/2000/svg';
-const F = "'PT Serif', Georgia, serif";
+const F = "'Inter',sans-serif";
 const path = pts => pts.map((p, i) => `${i ? 'L' : 'M'}${fmt(p[0])},${fmt(p[1])}`).join('');
-const txt = (x, y, s, o = {}) => `<text x="${x}" y="${y}" font-family="${F}" font-size="${o.size || 18}" fill="${o.fill || '#4c6670'}" text-anchor="${o.anchor || 'start'}"${o.weight ? ` font-weight="${o.weight}"` : ''}>${s}</text>`;
+const txt = (x, y, s, o = {}) => `<text x="${x}" y="${y}" font-family="${F}" font-size="${o.size || 18}" fill="${o.fill || '#586869'}" text-anchor="${o.anchor || 'start'}"${o.weight ? ` font-weight="${o.weight}"` : ''}>${s}</text>`;
 const STAGE = ['', 'Stage 1 · High birth and death rates', 'Stage 2 · Deaths fall, births stay high', 'Stage 3 · Births fall', 'Stage 4 · Both low', 'Stage 5 · Deaths exceed births'];
 const STAGE_SHORT = ['', 'Stage 1', 'Stage 2', 'Stage 3', 'Stage 4', 'Stage 5'];
 function stageOf(cbr, cdr) {
@@ -548,19 +548,19 @@ function stageOf(cbr, cdr) {
   const edges = [0, 0.2, 0.4, 0.6, 0.8, 1];
   const names = [['Stage 1', 'Sweden before 1800'], ['Stage 2', 'Niger, Chad'], ['Stage 3', 'Kenya, India'], ['Stage 4', 'United States'], ['Stage 5', 'Japan, China']];
   for (let i = 0; i < 5; i++) {
-    s += `<rect x="${X(edges[i])}" y="${y0 - 50}" width="${X(edges[i + 1]) - X(edges[i]) - 2}" height="${y1 - y0 + 50}" fill="${i % 2 ? '#fffdf8' : '#f1ece0'}"/>`;
-    s += txt(X(edges[i]) + 14, y0 - 24, names[i][0], { size: 24, fill: '#10313d', weight: 700 });
+    s += `<rect x="${X(edges[i])}" y="${y0 - 50}" width="${X(edges[i + 1]) - X(edges[i]) - 2}" height="${y1 - y0 + 50}" fill="${i % 2 ? '#FFFFFF' : '#f1ece0'}"/>`;
+    s += txt(X(edges[i]) + 14, y0 - 24, names[i][0], { size: 24, fill: '#1E2829', weight: 700 });
     s += txt(X(edges[i]) + 14, y0 + 0, names[i][1], { size: 18 });
   }
-  [0, 10, 20, 30, 40].forEach(v => { s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ece5d6" stroke-width="1"/>` + txt(x0 - 12, Y(v) + 6, v, { anchor: 'end', size: 16 }); });
+  [0, 10, 20, 30, 40].forEach(v => { s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ECF2F2" stroke-width="1"/>` + txt(x0 - 12, Y(v) + 6, v, { anchor: 'end', size: 16 }); });
   // natural increase: the gap while births exceed deaths
   s += `<path d="${path(bp)}${path(dp.slice().reverse()).replace('M', 'L')}Z" fill="rgba(10,120,173,.12)"/>`;
-  s += `<path d="${path(bp)}" fill="none" stroke="#0a78ad" stroke-width="4"/>`;
+  s += `<path d="${path(bp)}" fill="none" stroke="#355354" stroke-width="4"/>`;
   s += `<path d="${path(dp)}" fill="none" stroke="#c0462a" stroke-width="4"/>`;
-  s += txt(X(0.24), Y(41) - 4, 'Birth rate', { size: 22, fill: '#10313d', weight: 700 }) + `<circle cx="${X(0.24) - 14}" cy="${Y(41) - 11}" r="7" fill="#0a78ad"/>`;
-  s += txt(X(0.35), Y(10), 'Death rate', { size: 22, fill: '#10313d', weight: 700 }) + `<circle cx="${X(0.35) - 14}" cy="${Y(10) - 7}" r="7" fill="#c0462a"/>`;
-  s += txt(X(0.335), Y(29), 'The gap =', { size: 22, fill: '#0a4f68', weight: 700, anchor: 'middle' }) + txt(X(0.335), Y(29) + 28, 'population growth', { size: 22, fill: '#0a4f68', weight: 700, anchor: 'middle' });
-  s += txt(X(0.87), Y(15), 'Deaths exceed births', { size: 18, fill: '#10313d', anchor: 'middle' });
+  s += txt(X(0.24), Y(41) - 4, 'Birth rate', { size: 22, fill: '#1E2829', weight: 700 }) + `<circle cx="${X(0.24) - 14}" cy="${Y(41) - 11}" r="7" fill="#355354"/>`;
+  s += txt(X(0.35), Y(10), 'Death rate', { size: 22, fill: '#1E2829', weight: 700 }) + `<circle cx="${X(0.35) - 14}" cy="${Y(10) - 7}" r="7" fill="#c0462a"/>`;
+  s += txt(X(0.335), Y(29), 'The gap =', { size: 22, fill: '#355354', weight: 700, anchor: 'middle' }) + txt(X(0.335), Y(29) + 28, 'population growth', { size: 22, fill: '#355354', weight: 700, anchor: 'middle' });
+  s += txt(X(0.87), Y(15), 'Deaths exceed births', { size: 18, fill: '#1E2829', anchor: 'middle' });
   s += txt(x0 - 50, y0 - 30, 'per 1,000', { size: 16 });
   s += txt((x0 + x1) / 2, H - 30, 'Time →', { size: 20, anchor: 'middle' });
   $('#dtm-model').innerHTML = s;
@@ -592,22 +592,22 @@ function drawEco(mode) {
   const X = t => x0 + t / 60 * (x1 - x0), Y = v => y1 - Math.min(v, max) / max * (y1 - y0);
   const d = ecoRun(mode);
   let s = '';
-  [0, 50, 100, 150].forEach(v => { s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ece5d6"/>` + txt(x0 - 12, Y(v) + 6, v, { anchor: 'end', size: 17 }); });
+  [0, 50, 100, 150].forEach(v => { s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ECF2F2"/>` + txt(x0 - 12, Y(v) + 6, v, { anchor: 'end', size: 17 }); });
   [0, 20, 40, 60].forEach(t => { s += txt(X(t), y1 + 30, t, { anchor: 'middle', size: 17 }); });
-  s += txt((x0 + x1) / 2, y1 + 56, 'Time', { anchor: 'middle', size: 18 }) + txt(x0 - 60, y0 - 8, 'Population', { size: 18, fill: '#10313d', weight: 700 });
+  s += txt((x0 + x1) / 2, y1 + 56, 'Time', { anchor: 'middle', size: 18 }) + txt(x0 - 60, y0 - 8, 'Population', { size: 18, fill: '#1E2829', weight: 700 });
   if (mode !== 'exp') {
-    s += `<path d="${path(d.map(p => [X(p[0]), Y(p[2])]))}" fill="none" stroke="#b8922a" stroke-width="3" stroke-dasharray="10 8"/>`;
-    s += txt(X(1), Y(100) - 12, 'Carrying capacity K', { size: 19, fill: '#10313d', weight: 700 });
-    if (mode === 'degrade') { const last = d.at(-1); s += txt(X(47), Y(last[2]) - 14, `K after degradation: ${Math.round(last[2])}`, { size: 19, fill: '#b8922a', weight: 700 }); }
+    s += `<path d="${path(d.map(p => [X(p[0]), Y(p[2])]))}" fill="none" stroke="#C88B4B" stroke-width="3" stroke-dasharray="10 8"/>`;
+    s += txt(X(1), Y(100) - 12, 'Carrying capacity K', { size: 19, fill: '#1E2829', weight: 700 });
+    if (mode === 'degrade') { const last = d.at(-1); s += txt(X(47), Y(last[2]) - 14, `K after degradation: ${Math.round(last[2])}`, { size: 19, fill: '#C88B4B', weight: 700 }); }
   } else {
-    s += `<line x1="${x0}" x2="${x1}" y1="${Y(100)}" y2="${Y(100)}" stroke="#b8922a" stroke-width="3" stroke-dasharray="10 8" opacity=".35"/>` + txt(x1 - 4, Y(100) - 12, 'K (ignored)', { anchor: 'end', size: 18 });
+    s += `<line x1="${x0}" x2="${x1}" y1="${Y(100)}" y2="${Y(100)}" stroke="#C88B4B" stroke-width="3" stroke-dasharray="10 8" opacity=".35"/>` + txt(x1 - 4, Y(100) - 12, 'K (ignored)', { anchor: 'end', size: 18 });
   }
   const pts = d.filter(p => p[1] <= max * 1.02).map(p => [X(p[0]), Y(p[1])]);
   if (mode === 'exp') { const l = d.find(p => p[1] > max); if (l) pts.push([X(l[0]), Y(max)]); }
-  s += `<path d="${path(pts)}" fill="none" stroke="#0a78ad" stroke-width="4"/>`;
-  if (mode === 'exp') { const e = pts.at(-1); s += `<path d="M${e[0] - 12},${e[1] + 16}L${e[0]},${e[1]}L${e[0] + 14},${e[1] + 12}" fill="none" stroke="#0a78ad" stroke-width="4"/>` + txt(e[0] + 18, e[1] + 30, 'off the chart', { size: 18, fill: '#10313d', weight: 700 }); }
-  else { const q = d.find(p => p[0] >= 8); s += txt(X(q[0]) + 14, Y(q[1]) + 6, 'Population N', { size: 19, fill: '#0a78ad', weight: 700 }); }
-  if (mode === 'over' || mode === 'degrade') { const peak = d.reduce((a, b) => b[1] > a[1] ? b : a); s += `<circle cx="${X(peak[0])}" cy="${Y(peak[1])}" r="8" fill="#0a78ad" stroke="#fffdf8" stroke-width="2"/>` + txt(X(peak[0]) + 14, Y(peak[1]) - 8, 'overshoot', { size: 19, fill: '#10313d', weight: 700 }); }
+  s += `<path d="${path(pts)}" fill="none" stroke="#355354" stroke-width="4"/>`;
+  if (mode === 'exp') { const e = pts.at(-1); s += `<path d="M${e[0] - 12},${e[1] + 16}L${e[0]},${e[1]}L${e[0] + 14},${e[1] + 12}" fill="none" stroke="#355354" stroke-width="4"/>` + txt(e[0] + 18, e[1] + 30, 'off the chart', { size: 18, fill: '#1E2829', weight: 700 }); }
+  else { const q = d.find(p => p[0] >= 8); s += txt(X(q[0]) + 14, Y(q[1]) + 6, 'Population N', { size: 19, fill: '#355354', weight: 700 }); }
+  if (mode === 'over' || mode === 'degrade') { const peak = d.reduce((a, b) => b[1] > a[1] ? b : a); s += `<circle cx="${X(peak[0])}" cy="${Y(peak[1])}" r="8" fill="#355354" stroke="#FFFFFF" stroke-width="2"/>` + txt(X(peak[0]) + 14, Y(peak[1]) - 8, 'overshoot', { size: 19, fill: '#1E2829', weight: 700 }); }
   $('#eco-chart').innerHTML = s;
   const e = ECO[mode];
   $('#eco-text').innerHTML = `<h3>${e.title}</h3><div class="eq">${e.eq}</div>${e.text.map(t => `<p>${t}</p>`).join('')}<ul class="terms">${e.terms.map(([a, b]) => `<li><b>${a}</b> · ${b}</li>`).join('')}</ul>`;
@@ -619,31 +619,31 @@ drawEco('exp');
 /* === MALTHUS === his two ratios, and the trap (sketches, not data) */
 (function drawMalthus() {
   const W = 620, x0 = 60, x1 = 600, y0 = 44, y1 = 340;
-  let s = txt(20, 28, 'Malthus\'s two ratios', { size: 20, fill: '#10313d', weight: 700 });
+  let s = txt(20, 28, 'Malthus\'s two ratios', { size: 20, fill: '#1E2829', weight: 700 });
   const gens = [0, 1, 2, 3, 4, 5, 6], pop = gens.map(g => 2 ** g), food = gens.map(g => g + 1), max = 70;
   const X = g => x0 + g / 6 * (x1 - x0), Y = v => y1 - v / max * (y1 - y0);
-  [0, 20, 40, 60].forEach(v => { s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ece5d6"/>` + txt(x0 - 10, Y(v) + 6, v, { anchor: 'end', size: 15 }); });
+  [0, 20, 40, 60].forEach(v => { s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ECF2F2"/>` + txt(x0 - 10, Y(v) + 6, v, { anchor: 'end', size: 15 }); });
   gens.forEach(g => { s += txt(X(g), y1 + 24, g * 25, { anchor: 'middle', size: 15 }); });
   s += txt((x0 + x1) / 2, y1 + 48, 'Years', { anchor: 'middle', size: 16 });
   s += `<path d="${path(gens.map(g => [X(g), Y(pop[g])]))}${path(gens.slice().reverse().map(g => [X(g), Y(food[g])])).replace('M', 'L')}Z" fill="rgba(192,70,42,.12)"/>`;
   s += `<path d="${path(gens.map(g => [X(g), Y(pop[g])]))}" fill="none" stroke="#c0462a" stroke-width="3"/><path d="${path(gens.map(g => [X(g), Y(food[g])]))}" fill="none" stroke="#5f8f8b" stroke-width="3"/>`;
   gens.forEach(g => { s += `<circle cx="${X(g)}" cy="${Y(pop[g])}" r="6" fill="#c0462a"><title>Population ×${pop[g]}</title></circle><circle cx="${X(g)}" cy="${Y(food[g])}" r="6" fill="#5f8f8b"><title>Food ×${food[g]}</title></circle>`; });
-  s += txt(X(6) - 10, Y(64) + 26, 'People: 1, 2, 4, 8…', { anchor: 'end', size: 17, fill: '#10313d', weight: 700 });
-  s += txt(X(6) - 10, Y(7) - 12, 'Food: 1, 2, 3, 4…', { anchor: 'end', size: 17, fill: '#10313d', weight: 700 });
+  s += txt(X(6) - 10, Y(64) + 26, 'People: 1, 2, 4, 8…', { anchor: 'end', size: 17, fill: '#1E2829', weight: 700 });
+  s += txt(X(6) - 10, Y(7) - 12, 'Food: 1, 2, 3, 4…', { anchor: 'end', size: 17, fill: '#1E2829', weight: 700 });
   s += txt(X(5.7), Y(18), 'shortfall', { anchor: 'end', size: 17, fill: '#c0462a', weight: 700 });
   $('#malthus-ratio').innerHTML = s;
 
   // the trap: income per person flat for centuries, then the escape after about 1800
-  let t = txt(20, 28, 'Income per person', { size: 20, fill: '#10313d', weight: 700 });
+  let t = txt(20, 28, 'Income per person', { size: 20, fill: '#1E2829', weight: 700 });
   const X2 = yr => x0 + (yr - 1000) / 1020 * (x1 - x0), Y2 = v => y1 - v / 12 * (y1 - y0);
   const inc = yr => yr < 1800 ? 1 + 0.12 * Math.sin(yr / 37) + 0.08 * Math.sin(yr / 11) : 1 + 0.12 * Math.sin(1800 / 37) + 0.08 * Math.sin(1800 / 11) + 10 * ((yr - 1800) / 220) ** 2.4;
   const pts = []; for (let yr = 1000; yr <= 2020; yr += 5) pts.push([X2(yr), Y2(inc(yr))]);
   t += `<rect x="${x0}" y="${y0}" width="${X2(1800) - x0}" height="${y1 - y0}" fill="#f1ece0"/>`;
   [1000, 1400, 1800, 2000].forEach(yr => { t += txt(X2(yr), y1 + 24, yr, { anchor: 'middle', size: 15 }); });
-  t += `<line x1="${x0}" x2="${x1}" y1="${y1}" y2="${y1}" stroke="#4c6670"/>`;
-  t += `<path d="${path(pts)}" fill="none" stroke="#0a78ad" stroke-width="3"/>`;
-  t += txt((x0 + X2(1800)) / 2, Y2(3), 'The Malthusian trap', { anchor: 'middle', size: 19, fill: '#10313d', weight: 700 }) + txt((x0 + X2(1800)) / 2, Y2(3) + 24, 'more food → more people', { anchor: 'middle', size: 16 });
-  t += txt(X2(1790), Y2(10), 'Escape after 1800 →', { anchor: 'end', size: 19, fill: '#10313d', weight: 700 }) + txt(X2(1790), Y2(10) + 22, 'technology + smaller families', { anchor: 'end', size: 16 });
+  t += `<line x1="${x0}" x2="${x1}" y1="${y1}" y2="${y1}" stroke="#586869"/>`;
+  t += `<path d="${path(pts)}" fill="none" stroke="#355354" stroke-width="3"/>`;
+  t += txt((x0 + X2(1800)) / 2, Y2(3), 'The Malthusian trap', { anchor: 'middle', size: 19, fill: '#1E2829', weight: 700 }) + txt((x0 + X2(1800)) / 2, Y2(3) + 24, 'more food → more people', { anchor: 'middle', size: 16 });
+  t += txt(X2(1790), Y2(10), 'Escape after 1800 →', { anchor: 'end', size: 19, fill: '#1E2829', weight: 700 }) + txt(X2(1790), Y2(10) + 22, 'technology + smaller families', { anchor: 'end', size: 16 });
   $('#malthus-trap').innerHTML = t;
   const pic = $('#malthus-pic'), img = $('img', pic);
   img.addEventListener('error', () => pic.classList.add('noimg'));
@@ -683,12 +683,12 @@ preset('world');
   let s = '';
   rows.forEach(([n, v], i) => {
     const y = y0 + i * (bh + 12);
-    s += txt(x0 - 12, y + bh / 2 + 7, n, { anchor: 'end', size: 19, fill: '#10313d', weight: n === 'World' ? 700 : 400 });
-    s += `<rect x="${x0}" y="${y}" width="${X(v) - x0}" height="${bh}" rx="4" fill="${n === 'World' ? '#b8922a' : '#42a8bf'}"><title>${n}: about ${v} Earths</title></rect>`;
-    s += txt(Math.max(X(v), X(1) + 4) + 10, y + bh / 2 + 7, `${v}`, { size: 19, fill: '#10313d', weight: 700 });
+    s += txt(x0 - 12, y + bh / 2 + 7, n, { anchor: 'end', size: 19, fill: '#1E2829', weight: n === 'World' ? 700 : 400 });
+    s += `<rect x="${x0}" y="${y}" width="${X(v) - x0}" height="${bh}" rx="4" fill="${n === 'World' ? '#C88B4B' : '#84A7A8'}"><title>${n}: about ${v} Earths</title></rect>`;
+    s += txt(Math.max(X(v), X(1) + 4) + 10, y + bh / 2 + 7, `${v}`, { size: 19, fill: '#1E2829', weight: 700 });
   });
   const yb = y0 + rows.length * (bh + 12);
-  s += `<line x1="${X(1)}" x2="${X(1)}" y1="${y0 - 8}" y2="${yb}" stroke="#10313d" stroke-width="2" stroke-dasharray="6 5"/>` + txt(X(1) + 6, yb + 20, '1 Earth', { size: 17, fill: '#10313d', weight: 700 });
+  s += `<line x1="${X(1)}" x2="${X(1)}" y1="${y0 - 8}" y2="${yb}" stroke="#1E2829" stroke-width="2" stroke-dasharray="6 5"/>` + txt(X(1) + 6, yb + 20, '1 Earth', { size: 17, fill: '#1E2829', weight: 700 });
   $('#fp-chart').innerHTML = s;
 })();
 
@@ -709,12 +709,12 @@ function practice() {
   const top = Math.max(20, ...pop), nice = [20, 40, 60, 100, 200, 400, 600, 1000, 2000, 4000, 10000].find(v => v >= top) || top;
   const X = t => x0 + t / 100 * (x1 - x0), Y = v => y1 - v / nice * (y1 - y0);
   let s = '';
-  for (let i = 0; i <= 4; i++) { const v = nice * i / 4; s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ece5d6"/>` + txt(x0 - 10, Y(v) + 6, v >= 1000 ? `${v / 1000}B` : `${v}M`, { anchor: 'end', size: 17 }); }
+  for (let i = 0; i <= 4; i++) { const v = nice * i / 4; s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ECF2F2"/>` + txt(x0 - 10, Y(v) + 6, v >= 1000 ? `${v / 1000}B` : `${v}M`, { anchor: 'end', size: 17 }); }
   [0, 25, 50, 75, 100].forEach(t => { s += txt(X(t), y1 + 30, `${t} yrs`, { anchor: 'middle', size: 17 }); });
-  s += `<line x1="${x0}" x2="${x1}" y1="${Y(10)}" y2="${Y(10)}" stroke="#4c6670" stroke-dasharray="6 6"/>` + txt(x1, Y(10) - 8, 'start: 10 million', { anchor: 'end', size: 16 });
+  s += `<line x1="${x0}" x2="${x1}" y1="${Y(10)}" y2="${Y(10)}" stroke="#586869" stroke-dasharray="6 6"/>` + txt(x1, Y(10) - 8, 'start: 10 million', { anchor: 'end', size: 16 });
   s += `<path d="${path(pop.map((p, t) => [X(t), Y(p)]))}" fill="none" stroke="#5f8f8b" stroke-width="4"/>`;
-  [25, 50, 75, 100].forEach(t => { s += `<circle cx="${X(t)}" cy="${Y(pop[t])}" r="8" fill="#5f8f8b" stroke="#fffdf8" stroke-width="2"><title>After ${t} years: ${people(pop[t])}</title></circle>`; });
-  s += txt(x0, y0 - 6, 'Population', { size: 18, fill: '#10313d', weight: 700 });
+  [25, 50, 75, 100].forEach(t => { s += `<circle cx="${X(t)}" cy="${Y(pop[t])}" r="8" fill="#5f8f8b" stroke="#FFFFFF" stroke-width="2"><title>After ${t} years: ${people(pop[t])}</title></circle>`; });
+  s += txt(x0, y0 - 6, 'Population', { size: 18, fill: '#1E2829', weight: 700 });
   $('#p-chart').innerHTML = s;
   const pct = (b - d) / 10, st = stageOf(b, d);
   const dbl = pct > 0.05 ? `${Math.round(70 / pct)} yrs` : pct < -0.05 ? `${Math.round(70 / -pct)} yrs` : '—';
@@ -914,8 +914,8 @@ function render() {
 function drawDtm() {
   const h = game.hist, W = 1010, H = 400, x0 = 70, x1 = 980, y0 = 50, y1 = 350, max = 50;
   const X = yr => x0 + (yr - 2025) / 80 * (x1 - x0), Y = v => y1 - Math.min(v, max) / max * (y1 - y0);
-  let s = txt(x0 - 50, 30, 'Your country: births and deaths per 1,000 people a year', { size: 20, fill: '#10313d', weight: 700 });
-  [0, 10, 20, 30, 40, 50].forEach(v => { s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ece5d6"/>` + txt(x0 - 12, Y(v) + 6, v, { anchor: 'end', size: 16 }); });
+  let s = txt(x0 - 50, 30, 'Your country: births and deaths per 1,000 people a year', { size: 20, fill: '#1E2829', weight: 700 });
+  [0, 10, 20, 30, 40, 50].forEach(v => { s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ECF2F2"/>` + txt(x0 - 12, Y(v) + 6, v, { anchor: 'end', size: 16 }); });
   for (let yr = 2025; yr <= 2105; yr += 20) s += txt(X(yr), y1 + 30, yr, { anchor: 'middle', size: 16 });
   const bp = h.map(p => [X(p.year), Y(p.cbr)]), dp = h.map(p => [X(p.year), Y(p.cdr)]);
   if (h.length > 1) {
@@ -924,16 +924,16 @@ function drawDtm() {
       s += `<path d="${path([bp[i - 1], bp[i], dp[i], dp[i - 1]])}Z" fill="${grow ? 'rgba(10,120,173,.13)' : 'rgba(192,70,42,.13)'}"/>`;
     }
   }
-  s += `<path d="${path(bp)}" fill="none" stroke="#0a78ad" stroke-width="3"/><path d="${path(dp)}" fill="none" stroke="#c0462a" stroke-width="3"/>`;
+  s += `<path d="${path(bp)}" fill="none" stroke="#355354" stroke-width="3"/><path d="${path(dp)}" fill="none" stroke="#c0462a" stroke-width="3"/>`;
   h.forEach((p, i) => {
-    s += `<circle cx="${bp[i][0]}" cy="${bp[i][1]}" r="7" fill="#0a78ad" stroke="#fffdf8" stroke-width="2"><title>${p.year}: ${fmt(p.cbr)} births per 1,000</title></circle>`;
-    s += `<circle cx="${dp[i][0]}" cy="${dp[i][1]}" r="7" fill="#c0462a" stroke="#fffdf8" stroke-width="2"><title>${p.year}: ${fmt(p.cdr)} deaths per 1,000</title></circle>`;
+    s += `<circle cx="${bp[i][0]}" cy="${bp[i][1]}" r="7" fill="#355354" stroke="#FFFFFF" stroke-width="2"><title>${p.year}: ${fmt(p.cbr)} births per 1,000</title></circle>`;
+    s += `<circle cx="${dp[i][0]}" cy="${dp[i][1]}" r="7" fill="#c0462a" stroke="#FFFFFF" stroke-width="2"><title>${p.year}: ${fmt(p.cdr)} deaths per 1,000</title></circle>`;
   });
   // direct labels at the newest point: to the right while there is room, else above/below the points
   const last = h.at(-1), lb = Y(last.cbr), ld = Y(last.cdr), bTop = lb <= ld;
   const lab = (y, top, t) => last.year < 2090
-    ? txt(X(last.year) + 16, y + 6 + (Math.abs(lb - ld) < 26 ? (top ? -13 : 13) : 0), t, { size: 18, fill: '#10313d', weight: 700 })
-    : txt(X(last.year) - 12, top ? y - 16 : y + 30, t, { size: 18, fill: '#10313d', weight: 700, anchor: 'end' });
+    ? txt(X(last.year) + 16, y + 6 + (Math.abs(lb - ld) < 26 ? (top ? -13 : 13) : 0), t, { size: 18, fill: '#1E2829', weight: 700 })
+    : txt(X(last.year) - 12, top ? y - 16 : y + 30, t, { size: 18, fill: '#1E2829', weight: 700, anchor: 'end' });
   s += lab(lb, bTop, `Births ${fmt(last.cbr, 0)}`) + lab(ld, !bTop, `Deaths ${fmt(last.cdr, 0)}`);
   $('#g-dtm').innerHTML = s;
 }
@@ -943,16 +943,16 @@ function drawPyramid() {
   const t = sum(N), t0 = sum(N0);
   const sh = N.map(v => v / t), sh0 = N0.map(v => v / t0), max = Math.max(...sh, ...sh0) * 1.05;
   const wide = v => v / max * (W / 2 - 50);
-  let s = txt(18, 26, 'Age pyramid', { size: 20, fill: '#10313d', weight: 700 }) + txt(W - 14, 26, '- - - 2025', { size: 16, anchor: 'end' });
+  let s = txt(18, 26, 'Age pyramid', { size: 20, fill: '#1E2829', weight: 700 }) + txt(W - 14, 26, '- - - 2025', { size: 16, anchor: 'end' });
   for (let g = 0; g < G; g++) {
     const y = y0 + (G - 1 - g) * bh, w = wide(sh[g]), w0 = wide(sh0[g]);
     const oldAge = g >= game.retire / 5;
-    s += `<rect x="${cx - w}" y="${y}" width="${w * 2}" height="${bh - 2}" rx="2" fill="${oldAge ? '#b8922a' : '#42a8bf'}"><title>Ages ${g === G - 1 ? '100+' : `${5 * g}–${5 * g + 4}`}: ${fmt(sh[g] * 100)}% of people</title></rect>`;
+    s += `<rect x="${cx - w}" y="${y}" width="${w * 2}" height="${bh - 2}" rx="2" fill="${oldAge ? '#C88B4B' : '#84A7A8'}"><title>Ages ${g === G - 1 ? '100+' : `${5 * g}–${5 * g + 4}`}: ${fmt(sh[g] * 100)}% of people</title></rect>`;
     if (g % 4 === 0) s += txt(12, y + 12, g === 20 ? '100+' : 5 * g, { size: 14 });
   }
   // 2025 outline: the silhouette of the starting pyramid
   const edge = side => { const pts = []; for (let g = 0; g < G; g++) { const y = y0 + (G - 1 - g) * bh, x = cx + side * wide(sh0[g]); pts.push([x, y + bh - 1], [x, y - 1]); } return pts; };
-  s += `<path d="${path(edge(1))}" fill="none" stroke="#10313d" stroke-width="2" stroke-dasharray="5 4"/><path d="${path(edge(-1))}" fill="none" stroke="#10313d" stroke-width="2" stroke-dasharray="5 4"/>`;
+  s += `<path d="${path(edge(1))}" fill="none" stroke="#1E2829" stroke-width="2" stroke-dasharray="5 4"/><path d="${path(edge(-1))}" fill="none" stroke="#1E2829" stroke-width="2" stroke-dasharray="5 4"/>`;
   s += txt(cx, y0 + G * bh + 22, `gold = ${game.retire}+, blue = under ${game.retire}`, { size: 15, anchor: 'middle' });
   $('#g-pyr').innerHTML = s;
 }

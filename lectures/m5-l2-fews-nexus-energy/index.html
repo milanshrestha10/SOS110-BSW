@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lecture 15 The FEWs nexus and energy systems · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <link rel="stylesheet" href="lecture.css?v=2026-10-21c">
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-10-30">
@@ -733,8 +733,8 @@ function chart(el, pts, { ymin, ymax, ylab, color, target }) {
   const p = $('path.cv', el); const len = p.getTotalLength(); p.style.setProperty('--len', Math.ceil(len));
 }
 const N = 41;
-chart($('#ch-bal'), Array.from({ length: N }, (_, i) => 72 - 17 * Math.exp(-0.5 * i / 4)), { ymin: 50, ymax: 78, ylab: 'room temperature', color: '#0d7397', target: 72 });
-chart($('#ch-rei'), Array.from({ length: N }, (_, i) => 100 * Math.exp(0.26 * i / 4)), { ymin: 0, ymax: 1400, ylab: 'energy demand', color: '#c4851c' });
+chart($('#ch-bal'), Array.from({ length: N }, (_, i) => 72 - 17 * Math.exp(-0.5 * i / 4)), { ymin: 50, ymax: 78, ylab: 'room temperature', color: '#355354', target: 72 });
+chart($('#ch-rei'), Array.from({ length: N }, (_, i) => 100 * Math.exp(0.26 * i / 4)), { ymin: 0, ymax: 1400, ylab: 'energy demand', color: '#C88B4B' });
 const loops = $('#loops');
 $('#loop-go').addEventListener('click', () => { loops.classList.remove('go'); void loops.offsetWidth; loops.classList.add('go'); });
 new MutationObserver(() => { if ($('#loops').closest('.slide').classList.contains('visible')) setTimeout(() => loops.classList.add('go'), 900); }).observe($('#loops').closest('.slide'), { attributes: true, attributeFilter: ['class'] });
@@ -745,7 +745,7 @@ $$('[data-youtube]').forEach(v => {
 });
 
 /* === GAME: KEEP THE LIGHTS ON === */
-const COLORS = { coal: '#4a4a4a', gas: '#c4851c', nuclear: '#42a8bf', solar: '#eccf72', wind: '#75a29f', biomass: '#6fae3f', eff: '#0d7397' };
+const COLORS = { coal: '#4a4a4a', gas: '#C88B4B', nuclear: '#84A7A8', solar: '#F6EADC', wind: '#5F8B8C', biomass: '#6fae3f', eff: '#355354' };
 const plan = {};
 const rows = $('#mg-rows');
 rows.innerHTML = SOURCES.map(s => `<div class="mrow${s.id === 'biomass' ? ' trap' : ''}">${icon(s.icon, s.tone)}<div class="nm"><b>${esc(s.name)}</b><span>${esc(s.note)}</span></div><div class="st"><button type="button" data-id="${s.id}" data-d="-1" aria-label="Remove one ${esc(s.name)} block">−</button><output id="n-${s.id}">0</output><button type="button" data-id="${s.id}" data-d="1" aria-label="Add one ${esc(s.name)} block">+</button></div></div>`).join('');
