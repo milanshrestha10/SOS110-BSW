@@ -21,15 +21,15 @@
 .sort-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--paper-2);font-size:27px;line-height:1.3}
 .sort-row button{font:700 21px var(--body);border:2px solid var(--Blue);background:transparent;color:var(--Blue);border-radius:999px;padding:8px 18px;cursor:pointer}
 .sort-row button.on{background:var(--Blue);color:var(--paper)}
-.sort-row.good button.on{background:#2e7d5b;border-color:#2e7d5b}
-.sort-row.bad button.on{background:#b3452c;border-color:#b3452c}
+.sort-row.good button.on{background:#355354;border-color:#355354}
+.sort-row.bad button.on{background:#C88B4B;border-color:#C88B4B}
 /* externality flow diagram */
 .flow{display:grid;grid-template-columns:1fr 90px 1fr;align-items:center;gap:0;margin:6px 0 34px}
 .flow .p{background:var(--card);border:2px solid var(--paper-2);border-radius:16px;padding:22px 28px;text-align:center;font:800 38px var(--display)}
 .flow .p small{display:block;font:400 22px var(--body);color:var(--mute);margin-top:4px}
 .flow .arrow{text-align:center;font:800 44px var(--display);color:var(--Blue)}
 .flow .third{grid-column:1/-1;margin-top:18px;background:var(--Blue);color:var(--paper);border-color:var(--Blue)}
-.flow .third small{color:rgba(246,242,233,.85)}
+.flow .third small{color:rgba(245,247,246,.85)}
 /* commons: my gain vs shared cost */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:10px}
 .big-n{font:800 96px/1 var(--display);color:var(--Blue)}
@@ -39,7 +39,7 @@
 .toggle input{width:30px;height:30px;flex:none;margin-top:3px;accent-color:var(--Blue)}
 .stock-chart{display:grid;grid-template-columns:repeat(20,1fr);gap:6px;align-items:end;height:300px;border-bottom:2px solid var(--mute);position:relative}
 .stock-chart i{display:block;background:var(--Blue);border-radius:4px 4px 0 0;transition:height .6s var(--ease)}
-.stock-chart i.low{background:#b3452c}
+.stock-chart i.low{background:#C88B4B}
 .stock-chart .kline{position:absolute;left:0;right:0;border-top:2px dashed var(--Green)}
 .stock-chart .kline span{position:absolute;right:6px;top:4px;background:var(--card);padding:0 6px;font-size:18px;color:var(--mute)}
 .chart-x{display:flex;justify-content:space-between;font-size:18px;color:var(--mute);margin-top:6px}
@@ -455,7 +455,7 @@ function runFishery(boats, limit) {
   const outcome = collapsedAt ? 'Collapsed' : final < 600 ? 'Overfished' : 'Healthy';
   return { stock, total: Math.round(total), final, collapsedAt, outcome };
 }
-const TONE = { Healthy: '#2e7d5b', Overfished: '#b8860b', Collapsed: '#b3452c' };
+const TONE = { Healthy: '#355354', Overfished: '#b8860b', Collapsed: '#C88B4B' };
 let result;
 function drawFishery() {
   const boats = +boatsEl.value, limit = limitEl.checked;

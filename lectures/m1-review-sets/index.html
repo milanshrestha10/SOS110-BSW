@@ -11,7 +11,7 @@
 <style>
 /* === LECTURE-ONLY STYLES === */
 /* part kinds: ecological, social, technological */
-:root{--eco:#5f8f8b;--eco-bg:#e4efee;--soc:#C88B4B;--soc-bg:#fbf0cf;--tech:#2f93aa;--tech-bg:#d8eef4;--plus:#355354;--minus:#b3452c}
+:root{--eco:#5F8B8C;--eco-bg:#e4efee;--soc:#C88B4B;--soc-bg:#fbf0cf;--tech:#2f93aa;--tech-bg:#d8eef4;--plus:#355354;--minus:#C88B4B}
 .kind-card{border-radius:18px;padding:24px 28px;border:2px solid var(--paper-2);background:var(--card)}
 .kind-card h3{font-size:34px;margin-bottom:6px}
 .kind-card p{font-size:23px;line-height:1.4}
@@ -30,8 +30,8 @@ ol.steps b{font-weight:700}
 .sort-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--paper-2);font-size:26px;line-height:1.3}
 .sort-row button{font:700 21px var(--body);border:2px solid var(--Blue);background:transparent;color:var(--Blue);border-radius:999px;padding:8px 18px;cursor:pointer}
 .sort-row button.on{background:var(--Blue);color:var(--paper)}
-.sort-row.good button.on{background:#2e7d5b;border-color:#2e7d5b}
-.sort-row.bad button.on{background:#b3452c;border-color:#b3452c}
+.sort-row.good button.on{background:#355354;border-color:#355354}
+.sort-row.bad button.on{background:#C88B4B;border-color:#C88B4B}
 .sort-row .m{color:var(--minus);font-weight:700}.sort-row .p{color:var(--plus);font-weight:700}
 /* biome picker */
 .biomes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -71,11 +71,11 @@ ol.steps b{font-weight:700}
 .links li .sbtn{font-size:17px;padding:2px 10px}
 .empty{font-size:18px;color:var(--mute);font-style:italic}
 .bnote{font-size:18px;color:var(--mute);min-height:26px;margin-top:8px;line-height:1.3}
-.bnote.err{color:var(--minus)}.bnote.ok{color:#2e7d5b}
+.bnote.err{color:var(--minus)}.bnote.ok{color:#355354}
 .checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin-top:14px}
 .check{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start;font-size:19px;line-height:1.3}
 .check i{width:30px;height:30px;border-radius:50%;border:3px solid var(--paper-2);font:700 18px/24px var(--body);text-align:center;color:#fff;font-style:normal}
-.check.ok i{background:#2e7d5b;border-color:#2e7d5b}
+.check.ok i{background:#355354;border-color:#355354}
 .check b{display:block}
 .check span{color:var(--mute)}
 .bact{display:flex;gap:12px;align-items:center;margin-top:14px}
@@ -414,11 +414,11 @@ loadSession(LECTURE).then(d => fill(document, d)).catch(() => {
 /* === SETS DIAGRAMS === analysis and drawing. The admin page keeps a copy of
    analyseSets() and drawSets(): change both together. */
 const KINDS = {
-  eco: { label: 'Ecological', fill: '#e4efee', stroke: '#5f8f8b' },
+  eco: { label: 'Ecological', fill: '#e4efee', stroke: '#5F8B8C' },
   soc: { label: 'Social', fill: '#fbf0cf', stroke: '#C88B4B' },
   tech: { label: 'Technological', fill: '#d8eef4', stroke: '#2f93aa' },
 };
-const SIGN = { '+': '#355354', '-': '#b3452c' };
+const SIGN = { '+': '#355354', '-': '#C88B4B' };
 
 /* Counts, rubric checks and every simple directed cycle (feedback loop). */
 function analyseSets(model) {
@@ -567,7 +567,7 @@ function drawSets(model, opts = {}) {
     const { r } = best, bx = r.x0 + fs * 0.85, ly = best.q.y;
     labels += `<g><rect x="${r.x0.toFixed(1)}" y="${r.y0.toFixed(1)}" width="${lw.toFixed(1)}" height="${(fs * 1.6).toFixed(1)}" rx="6" fill="#FFFFFF" opacity=".92"/>`
       + `<circle cx="${bx.toFixed(1)}" cy="${ly.toFixed(1)}" r="${fs * 0.62}" fill="${col}"/><text x="${bx.toFixed(1)}" y="${(ly + fs * 0.36).toFixed(1)}" text-anchor="middle" font-family="${font}" font-weight="700" font-size="${fs + 2}" fill="#fff">${l.sign === '-' ? '−' : '+'}</text>`
-      + `<text x="${(bx + fs * 0.9).toFixed(1)}" y="${(ly + fs * 0.36).toFixed(1)}" font-family="${font}" font-size="${fs}" fill="${raw ? '#1E2829' : '#b3452c'}"${raw ? '' : ' font-style="italic"'}>${esc(txt)}</text></g>`;
+      + `<text x="${(bx + fs * 0.9).toFixed(1)}" y="${(ly + fs * 0.36).toFixed(1)}" font-family="${font}" font-size="${fs}" fill="${raw ? '#1E2829' : '#C88B4B'}"${raw ? '' : ' font-style="italic"'}>${esc(txt)}</text></g>`;
   });
   const boxes = nodes.map(n => {
     const p = pos[n.id], k = KINDS[n.kind] || KINDS.eco;
@@ -745,7 +745,7 @@ function renderChecks() {
     + item(r.rubric.cross, 'Crosses from nature and back', `From ecological: ${r.crossOut ? 'yes' : 'not yet'} · Back to ecological: ${r.crossBack ? 'yes' : 'not yet'}`)
     + item(r.rubric.labels, 'Every link has words', model.links.length ? (r.unlabelled ? `${r.unlabelled} link${r.unlabelled > 1 ? 's' : ''} still need${r.unlabelled > 1 ? '' : 's'} words` : `All ${model.links.length} links labelled`) : 'No links yet')
     + item(r.rubric.loop, 'A feedback loop', loop
-      ? `${esc(loop.path.join(' → '))}: <b style="display:inline;color:${loop.type === 'balancing' ? '#b3452c' : '#355354'}">${loop.type}</b> (${loop.minus} − link${loop.minus === 1 ? '' : 's'})${r.loops.length > 1 ? ` · <button type="button" class="x" id="loop-next" style="font-size:17px;color:var(--Blue);text-decoration:underline">next loop (${loopPick % r.loops.length + 1} of ${r.loops.length}${r.loops.length >= 40 ? '+' : ''})</button>` : ''}`
+      ? `${esc(loop.path.join(' → '))}: <b style="display:inline;color:${loop.type === 'balancing' ? '#C88B4B' : '#355354'}">${loop.type}</b> (${loop.minus} − link${loop.minus === 1 ? '' : 's'})${r.loops.length > 1 ? ` · <button type="button" class="x" id="loop-next" style="font-size:17px;color:var(--Blue);text-decoration:underline">next loop (${loopPick % r.loops.length + 1} of ${r.loops.length}${r.loops.length >= 40 ? '+' : ''})</button>` : ''}`
       : 'Follow your arrows: none lead back to where they started yet');
   $('#loop-next')?.addEventListener('click', () => { loopPick++; update(false); });
 }
@@ -784,7 +784,7 @@ function exportSvg() {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1420" viewBox="0 0 1000 710"><rect width="1000" height="710" fill="#FFFFFF"/>`
     + `<text x="24" y="36" font-family="${F}" font-size="24" fill="#355354">SETs diagram: ${esc(model.biome || 'my system')}</text><text x="24" y="60" font-family="${F}" font-size="15" fill="#586869">SOS110 Module 1 review${esc(who)}${loop ? ` · highlighted loop: ${loop.type}` : ''}</text>`
     + `<g transform="translate(0,90)">${drawSets(model, { w: 1000, h: 560, id: 'ex', font: F, highlight: new Set(loop ? loop.links : []) })}</g>${leg}`
-    + `<text x="620" y="688" font-family="${F}" font-size="17" fill="#1E2829"><tspan fill="#355354" font-weight="700">+</tspan> same way   <tspan fill="#b3452c" font-weight="700">−</tspan> opposite way</text></svg>`;
+    + `<text x="620" y="688" font-family="${F}" font-size="17" fill="#1E2829"><tspan fill="#355354" font-weight="700">+</tspan> same way   <tspan fill="#C88B4B" font-weight="700">−</tspan> opposite way</text></svg>`;
 }
 function download(blob, name) {
   const a = document.createElement('a');

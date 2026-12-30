@@ -7,9 +7,9 @@ const CHART = `<svg viewBox="0 0 560 300" width="560" height="300" role="img" ar
 <g stroke="#ddd" fill="none"><path d="M60 20V250H540M60 190H540M60 130H540M60 70H540"/></g>
 <g font-size="16" fill="#555"><text x="8" y="256">$0</text><text x="8" y="196">$2k</text><text x="8" y="136">$4k</text><text x="8" y="76">$6k</text><text x="52" y="274">0</text><text x="172" y="274">3</text><text x="292" y="274">6</text><text x="412" y="274">9</text><text x="522" y="274">12 yrs</text></g>
 <path d="M60 70H540" stroke="#222" stroke-width="3" fill="none" stroke-dasharray="8 6"/><text x="300" y="58" font-size="17" fill="#222">You paid $5,600 after the incentive</text>
-<path d="M60 250L540 10" stroke="#2e7d5b" stroke-width="5" fill="none"/><circle cx="347" cy="70" r="11" fill="#355354" stroke="#fff" stroke-width="3"/>
-<path d="M60 250L540 130" stroke="#b3452c" stroke-width="5" fill="none"/>
-<text x="352" y="110" font-size="18" fill="#355354" font-weight="700">5.6 yrs</text><text x="360" y="200" font-size="18" fill="#b3452c" font-weight="700">Lower sell-back rate</text><text x="110" y="170" font-size="18" fill="#2e7d5b" font-weight="700">Savings at full rate</text></svg>`;
+<path d="M60 250L540 10" stroke="#355354" stroke-width="5" fill="none"/><circle cx="347" cy="70" r="11" fill="#355354" stroke="#fff" stroke-width="3"/>
+<path d="M60 250L540 130" stroke="#C88B4B" stroke-width="5" fill="none"/>
+<text x="352" y="110" font-size="18" fill="#355354" font-weight="700">5.6 yrs</text><text x="360" y="200" font-size="18" fill="#C88B4B" font-weight="700">Lower sell-back rate</text><text x="110" y="170" font-size="18" fill="#355354" font-weight="700">Savings at full rate</text></svg>`;
 const SOL = [
   { id: 'sun', side: 'pro', i: 'sun', q: 'Sunshine: how much power can a Tempe roof make?', tag: 'Pro · Sunshine', img: 'sun', title: 'Arizona has about 350 sunny days a year',
     intro: 'More sun means more power from the same panels. A roof like this one can make more power than the home uses at midday.',
@@ -35,7 +35,7 @@ const SOL = [
 const ric = n => `<svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-${n}"/></svg>`;
 const picked = { pro: new Set(), con: new Set() };
 const colHead = (t, c, x) => `<div class="col" style="left:${x}px;top:352px;color:${c}">${t}</div>`;
-$('#cols').innerHTML = colHead('PROS', '#2e7d5b', 74) + colHead('CONS AND BARRIERS', '#b3452c', 560)
+$('#cols').innerHTML = colHead('PROS', '#355354', 74) + colHead('CONS AND BARRIERS', '#C88B4B', 560)
   + SOL.map(o => { const n = SOL.filter(x => x.side === o.side).indexOf(o); return `<button type="button" class="p" data-open="${o.id}" style="left:${o.side === 'pro' ? 74 : 560}px;top:${400 + n * 100}px;width:${o.side === 'pro' ? 420 : 440}px">${esc(o.q)}<span class="ic" data-ic="${o.id}">${ric(o.i)}</span></button>`; }).join('');
 const popHtml = o => `<div class="pop" id="pop-${o.id}" role="dialog" aria-modal="true" aria-label="${esc(o.title)}">
   <button class="x" type="button" data-close aria-label="Close">${ric('x')}</button>

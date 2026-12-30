@@ -40,8 +40,8 @@
 .q button{font:400 20px var(--body);border:2px solid var(--paper-2);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 18px;cursor:pointer}
 .q button:hover{border-color:var(--Sky)}
 .q button.on{border-color:var(--Blue);background:rgba(66,168,191,.16)}
-.q.done button.right{border-color:#2e7d5b;background:#2e7d5b;color:#fff}
-.q.done button.on.wrong{border-color:#b3452c;background:rgba(179,69,44,.12)}
+.q.done button.right{border-color:#355354;background:#355354;color:#fff}
+.q.done button.on.wrong{border-color:#C88B4B;background:rgba(179,69,44,.12)}
 .q .why{display:none;font-size:18px;color:var(--mute);margin-top:8px}
 .q.done .why{display:block}
 .fill .quiz{flex:1;grid-auto-rows:1fr;gap:0 48px}
@@ -73,8 +73,8 @@
 .sort-row.two{grid-template-columns:1fr auto auto}
 .sort-row button{font:700 21px var(--body);border:2px solid var(--Blue);background:transparent;color:var(--Blue);border-radius:999px;padding:7px 18px;cursor:pointer}
 .sort-row button.on{background:var(--Blue);color:var(--paper)}
-.sort-row.good button.on{background:#2e7d5b;border-color:#2e7d5b}
-.sort-row.bad button.on{background:#b3452c;border-color:#b3452c}
+.sort-row.good button.on{background:#355354;border-color:#355354}
+.sort-row.bad button.on{background:#C88B4B;border-color:#C88B4B}
 .sort-row .why{grid-column:1/-1;font-size:21px;color:var(--mute);display:none}
 .show-why .sort-row .why{display:block}
 .fill .sorter{flex:1;grid-auto-rows:1fr}
@@ -93,12 +93,12 @@
 /* town budget simulation */
 .budget{display:flex;justify-content:space-between;align-items:center;font-size:26px;padding:12px 20px;border-radius:12px;background:var(--card);border:2px solid var(--paper-2);margin-bottom:6px}
 .budget b{font:800 34px var(--display)}
-.budget.over{border-color:#b3452c;color:#b3452c}
+.budget.over{border-color:#C88B4B;color:#C88B4B}
 .pbar{display:grid;grid-template-columns:150px 1fr 64px;gap:14px;align-items:center;font-size:24px;text-align:left;margin-top:16px}
 .pbar .t{height:30px;background:var(--paper-2);border-radius:4px;overflow:hidden}
 .pbar .t i{display:block;height:100%;border-radius:0 4px 4px 0;transition:width .5s var(--ease)}
 .pbar b{font:800 32px var(--display);text-align:right}
-.pbar.weak span{color:#b3452c;font-weight:700}
+.pbar.weak span{color:#C88B4B;font-weight:700}
 /* SDG tiles */
 .sdgs{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
 .fill .sdgs{flex:1;grid-auto-rows:1fr}
@@ -127,7 +127,7 @@
 .web circle{stroke:#1E2829;stroke-width:3}
 .web text{font:700 21px 'Inter',sans-serif;fill:#1E2829;text-anchor:middle}
 .web .arr{stroke:#1E2829;stroke-width:5;fill:none;marker-end:url(#wa)}
-.web .heat{stroke:#b3452c;stroke-width:4;fill:none;stroke-dasharray:9 7;marker-end:url(#wh)}
+.web .heat{stroke:#C88B4B;stroke-width:4;fill:none;stroke-dasharray:9 7;marker-end:url(#wh)}
 .web .lbl{font:400 20px 'Inter',sans-serif;font-weight:400;fill:#555}
 .tree3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .tree3 .card{padding:26px 30px}
@@ -298,7 +298,7 @@
       <figure class="fig plain reveal d3">
         <svg class="venn" viewBox="0 0 860 780" role="img" aria-label="Three overlapping circles: social, ecological and technological systems, overlapping in the middle as the sustainability challenge">
           <circle cx="300" cy="290" r="235" fill="#C88B4B" fill-opacity=".38" stroke="#1E2829" stroke-width="4"/>
-          <circle cx="560" cy="290" r="235" fill="#2e7d5b" fill-opacity=".38" stroke="#1E2829" stroke-width="4"/>
+          <circle cx="560" cy="290" r="235" fill="#355354" fill-opacity=".38" stroke="#1E2829" stroke-width="4"/>
           <circle cx="430" cy="505" r="235" fill="#84A7A8" fill-opacity=".38" stroke="#1E2829" stroke-width="4"/>
           <text x="205" y="215" text-anchor="middle">Social</text><text class="s" x="205" y="250" text-anchor="middle">people, culture, rules</text>
           <text x="655" y="215" text-anchor="middle">Ecological</text><text class="s" x="655" y="250" text-anchor="middle">land, water, life</text>
@@ -369,14 +369,14 @@
         <svg class="web" viewBox="0 0 980 620" role="img" aria-label="Energy flows from the sun to producers, then primary consumers, then secondary consumers, and every level sends nutrients to decomposers, which return nutrients to producers; heat leaves at every step">
           <defs>
             <marker id="wa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1E2829"/></marker>
-            <marker id="wh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3452c"/></marker>
+            <marker id="wh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C88B4B"/></marker>
           </defs>
           <path class="arr" d="M145 165 L145 228"/>
           <path class="arr" d="M225 300 L370 300"/>
           <path class="arr" d="M567 300 L692 300"/>
           <path class="arr" d="M470 396 L470 432"/>
           <circle cx="145" cy="95" r="70" fill="#F6EADC"/><text x="145" y="102">Sun</text>
-          <circle cx="145" cy="310" r="78" fill="#2e7d5b" fill-opacity=".55"/><text x="145" y="300">Producers</text><text class="lbl" x="145" y="326">green plants</text>
+          <circle cx="145" cy="310" r="78" fill="#355354" fill-opacity=".55"/><text x="145" y="300">Producers</text><text class="lbl" x="145" y="326">green plants</text>
           <circle cx="470" cy="300" r="95" fill="#5F8B8C" fill-opacity=".7"/><text x="470" y="290">Primary</text><text x="470" y="316">consumers</text>
           <circle cx="790" cy="300" r="95" fill="#84A7A8" fill-opacity=".6"/><text x="790" y="290">Secondary</text><text x="790" y="316">consumers</text>
           <circle cx="470" cy="520" r="90" fill="#C88B4B" fill-opacity=".5"/><text x="470" y="514" style="font-size:19px">Decomposers</text><text class="lbl" x="470" y="540">microbes, fungi</text>

@@ -22,18 +22,18 @@
 /* causal loop diagrams */
 .cld{width:100%;height:auto;display:block;overflow:visible}
 .cld .node rect{fill:var(--card);stroke:var(--Blue);stroke-width:3}
-.cld .node.hum rect{stroke:#b3452c}
+.cld .node.hum rect{stroke:#C88B4B}
 .cld .node.act rect{stroke:var(--Green);stroke-width:4}
 .cld .node text{font:700 23px var(--body);fill:var(--ink);text-anchor:middle}
 .cld .lk path{fill:none;stroke:#586869;stroke-width:4}
 .cld .sg circle{stroke:var(--paper);stroke-width:3}
 .cld .sg text{font:700 26px var(--body);fill:#fff;text-anchor:middle}
-.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#b3452c}
+.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#C88B4B}
 .cld .sg.q circle{fill:var(--golden)}.cld .sg.q text{fill:var(--ink)}
 .cld .loop circle{fill:none;stroke-width:4}
 .cld .loop text{font:800 40px var(--display);text-anchor:middle}
-.cld .loop.R circle{stroke:#b3452c}.cld .loop.R text{fill:#b3452c}
-.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#2e7d5b}
+.cld .loop.R circle{stroke:#C88B4B}.cld .loop.R text{fill:#C88B4B}
+.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#355354}
 .cld .loop .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .cld .s{transition:opacity .6s var(--ease)}
@@ -42,7 +42,7 @@
 .cld .s.off path.draw{stroke-dashoffset:1}
 .cld .sg.pick{cursor:pointer}
 .cld .sg.pick:hover circle{stroke:var(--Sky)}
-.cld .sg.right circle{stroke:#2e7d5b;stroke-width:6}.cld .sg.wrong circle{stroke:#b3452c;stroke-width:6}
+.cld .sg.right circle{stroke:#355354;stroke-width:6}.cld .sg.wrong circle{stroke:#C88B4B;stroke-width:6}
 .seq .s{opacity:0}
 .slide.visible .seq .s{animation:lkin .9s var(--ease) forwards;animation-delay:calc(var(--i) * .55s + .5s)}
 @keyframes lkin{to{opacity:1}}
@@ -113,13 +113,13 @@
 .cs-slots{position:absolute;left:74px;top:270px;width:1660px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .cs-slot{height:136px;border:3px dashed #cfc8b6;border-radius:8px;position:relative;background:#F5F7F6;transition:background .25s var(--out),border-color .25s var(--out)}
 .cs-slot::before{content:attr(data-n);position:absolute;left:20px;top:50%;transform:translateY(-50%);font:800 56px var(--display);color:var(--accent)}
-.cs-slot.over{background:#f6e6c8;border-color:var(--accent)}
+.cs-slot.over{background:#F6EADC;border-color:var(--accent)}
 .cs-slot.ok{border:3px solid var(--rg);background:#eef6f0}
-.cs-slot.bad{border:3px solid var(--rb);background:#fbeee9}
+.cs-slot.bad{border:3px solid var(--rb);background:#F6EADC}
 .cs-slot .cs-card{position:absolute;left:78px;right:10px;top:10px;bottom:10px;width:auto}
 .cs-label{position:absolute;left:74px;top:590px;font:700 22px var(--rbody);letter-spacing:.14em;text-transform:uppercase;color:#555}
 .cs-pool{position:absolute;left:74px;top:628px;width:1660px;min-height:128px;display:flex;gap:10px;align-items:stretch;border-radius:8px}
-.cs-pool.over{background:#f6e6c8}
+.cs-pool.over{background:#F6EADC}
 .cs-card{display:flex;align-items:center;gap:12px;flex:1;min-width:0;border:0;border-top:5px solid var(--red);background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.18);padding:10px 14px;text-align:left;font:inherit;color:#222;cursor:grab;transition:transform .16s var(--out)}
 .cs-card:active{transform:scale(.97)}
 .cs-card .ic{flex:none;margin:0;width:44px;height:44px}
@@ -201,7 +201,7 @@
     <figure class="npref mr" style="--i:3"><img src="img/albedo.jpg" alt="A diagram of a landscape split in two. On the left, ground without snow or ice absorbs more heat. On the right, snow and ice reflect more heat."><figcaption>Ice reflects heat. Bare ground absorbs it.<br><span>Image: the-m-factory.com</span></figcaption></figure>
     <div class="nfig mr" style="--i:2"><svg viewBox="0 0 1660 540" role="img" aria-label="A drawing of a mountain valley. Warming air heats a high slope with thawing permafrost and a hanging glacier. An ice-rock avalanche falls, mixes with water into a debris flow, rushes down a steep gorge and floods villages downstream.">
 <defs><pattern id="np-dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2" fill="#7fb4c8"/></pattern>
-<marker id="np-ar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b3452c"/></marker></defs>
+<marker id="np-ar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#C88B4B"/></marker></defs>
 <path d="M0 140 L180 90 L360 120 L520 230 L700 300 L900 360 L1100 410 L1300 440 L1660 450 L1660 540 L0 540Z" fill="#b9ab8c"/>
 <path d="M0 205 L180 160 L360 190 L520 295 L700 360 L900 420 L1100 465 L1300 490 L1660 497 L1660 540 L0 540Z" fill="#9c8e72"/>
 <path d="M0 160 L180 110 L360 140 L520 250 L600 285 L600 330 L520 295 L360 190 L180 170 L0 215Z" fill="url(#np-dots)" stroke="#5fa0b8" stroke-width="3" stroke-dasharray="10 7"/>
@@ -210,7 +210,7 @@
 <path d="M400 125 L430 160 L415 185 M470 155 L490 195" fill="none" stroke="#7fb4c8" stroke-width="3"/>
 <circle cx="70" cy="45" r="28" fill="#F6EADC" stroke="#C88B4B" stroke-width="4"/>
 <g stroke="#C88B4B" stroke-width="4" stroke-linecap="round"><path d="M70 0v-0M70 -2"/><path d="M110 18l16 -10M112 48h22M104 76l14 12"/></g>
-<g fill="none" stroke="#b3452c" stroke-width="5" stroke-linecap="round" marker-end="url(#np-ar)"><path d="M150 110 q20 6 40 30"/><path d="M215 75 q30 4 55 40"/><path d="M290 90 q20 6 36 24"/></g>
+<g fill="none" stroke="#C88B4B" stroke-width="5" stroke-linecap="round" marker-end="url(#np-ar)"><path d="M150 110 q20 6 40 30"/><path d="M215 75 q30 4 55 40"/><path d="M290 90 q20 6 36 24"/></g>
 <g fill="#6b6256"><path d="M585 252 l26 -12 l16 18 l-10 22 l-30 -4z"/><path d="M650 285 l24 -8 l14 14 l-12 16 l-24 -2z"/><path d="M715 312 l20 -10 l14 12 l-8 14 l-22 0z"/></g>
 <g fill="#f4f8fb" stroke="#9cb4bf" stroke-width="2"><path d="M605 232 l20 -8 l12 12 l-12 12 l-20 -2z"/><path d="M680 268 l18 -8 l12 10 l-10 12 l-18 -2z"/></g>
 <g stroke="#8a8a8a" stroke-width="4" stroke-linecap="round"><path d="M560 215 l22 22M630 265 l-20 -2M700 295 l-20 -4"/></g>
@@ -219,7 +219,7 @@
 <g fill="#5e4a35"><circle cx="880" cy="342" r="9"/><circle cx="960" cy="362" r="12"/><circle cx="1050" cy="388" r="9"/><circle cx="1130" cy="402" r="13"/><circle cx="1230" cy="416" r="10"/></g>
 <path d="M1330 436 Q1400 408 1480 424 T1660 418 L1660 470 L1330 470Z" fill="#a08060" opacity=".7"/>
 <g fill="#FFFFFF" stroke="#586869" stroke-width="3"><rect x="1420" y="396" width="48" height="34"/><rect x="1500" y="388" width="48" height="42"/><rect x="1580" y="398" width="48" height="32"/></g>
-<g fill="#b3452c"><path d="M1414 396 l30 -22 l30 22z"/><path d="M1494 388 l30 -22 l30 22z"/><path d="M1574 398 l30 -22 l30 22z"/></g>
+<g fill="#C88B4B"><path d="M1414 396 l30 -22 l30 22z"/><path d="M1494 388 l30 -22 l30 22z"/><path d="M1574 398 l30 -22 l30 22z"/></g>
 <g font-family="Inter,sans-serif" font-weight="700" font-size="27" fill="#222">
 <text x="190" y="54">Warming earth</text>
 <text x="430" y="58">Thawing ground and</text><text x="430" y="86">hanging glaciers</text>

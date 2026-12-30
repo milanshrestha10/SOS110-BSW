@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;1,400;1,500&display=swap');
 *{margin:0;padding:0;box-sizing:border-box}
 /* ===========================================
    FIXED 16:9 STAGE: MANDATORY BASE STYLES
@@ -161,7 +161,7 @@ svg {
 .slide.visible .band{width:620px}
 .band-num{position:absolute;left:120px;top:160px;font:800 80px/1 var(--display);color:var(--paper)}
 .band-num em{color:var(--golden);font-style:normal}
-.band-text{position:absolute;left:120px;top:330px;width:440px;font:400 28px/1.5 var(--body);color:rgba(246,242,233,.92)}
+.band-text{position:absolute;left:120px;top:330px;width:440px;font:400 28px/1.5 var(--body);color:rgba(245,247,246,.92)}
 .band-text>span:first-child{display:block;font:800 48px/1.12 var(--sans);letter-spacing:-.01em;color:var(--paper)}
 .band-text small{display:block;margin-top:18px;font-size:27px;line-height:1.4;opacity:.9}
 .swatches{position:absolute;left:120px;bottom:120px;display:flex;gap:16px}
@@ -225,7 +225,7 @@ ol.num li::before{content:counter(n);position:absolute;left:0;top:-4px;width:52p
 .btn:disabled{opacity:.45;cursor:default}
 .field{font:400 34px var(--body);padding:16px 24px;border:2px solid var(--paper-2);border-radius:12px;background:var(--card);color:var(--ink);width:360px}
 .status{font-size:24px;margin-top:18px;min-height:36px;color:var(--mute)}
-.status.ok{color:#2e7d5b}.status.err{color:#b3452c}
+.status.ok{color:#355354}.status.err{color:#1E2829;font-weight:700}
 
 /* === POLL === */
 .poll{display:grid;gap:18px;max-width:1300px}
@@ -233,8 +233,8 @@ ol.num li::before{content:counter(n);position:absolute;left:0;top:-4px;width:52p
 .opt b{width:52px;height:52px;flex:none;border-radius:50%;background:var(--paper-2);font:800 28px/52px var(--display);text-align:center}
 .opt:hover{border-color:var(--Sky)}
 .opt.picked{border-color:var(--Blue);background:rgba(66,168,191,.12)}.opt.picked b{background:var(--Blue);color:var(--paper)}
-.opt.right{border-color:#2e7d5b}.opt.right b{background:#2e7d5b;color:#fff}
-.opt.wrong{border-color:#b3452c}
+.opt.right{border-color:#355354}.opt.right b{background:#355354;color:#fff}
+.opt.wrong{border-color:#C88B4B}
 
 /* === SIMULATION === */
 .sim{display:grid;grid-template-columns:1fr 620px;gap:48px;align-items:start}
@@ -296,7 +296,7 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .ico.sm{width:46px;height:46px}.ico.sm svg{width:25px;height:25px}
 .ico.lg{width:84px;height:84px}.ico.lg svg{width:44px;height:44px}
 .ico.sky{background:var(--Sky)}.ico.green{background:var(--Green)}.ico.gold{background:var(--golden);color:var(--ink)}
-.ico.mars{background:#c0674a}.ico.good{background:#2e7d5b}.ico.bad{background:#b3452c}
+.ico.mars{background:#C88B4B}.ico.good{background:#355354}.ico.bad{background:#C88B4B}
 .ih{display:flex;align-items:center;gap:18px}
 .card .ico{margin-bottom:16px}
 .k.ih{gap:14px}
@@ -317,7 +317,7 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .hero{background:var(--paper)}
 .hero-img{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:cover;object-position:center 80%;opacity:0;transform:scale(1.08);transition:opacity 2.2s .3s ease,transform 10s .3s var(--ease)}
 .slide.visible .hero-img{opacity:1;transform:none}
-.hero-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,247,240,.97) 0%,rgba(250,247,240,.93) 36%,rgba(250,247,240,.62) 56%,rgba(250,247,240,.12) 76%,rgba(250,247,240,0) 88%)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(245,247,246,.97) 0%,rgba(245,247,246,.93) 36%,rgba(245,247,246,.62) 56%,rgba(245,247,246,.12) 76%,rgba(245,247,246,0) 88%)}
 .hero-text{position:absolute;left:140px;top:120px;width:1020px;color:var(--ink)}
 .hero-badge{display:flex;align-items:center;gap:22px}
 .hero-badge b{font:800 64px/1 var(--display);color:var(--ink);border:3px solid var(--golden);border-radius:14px;padding:10px 18px 12px;background:rgba(255,255,255,.6)}
@@ -333,7 +333,7 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .hero .title-terms{position:static;margin-top:34px;width:auto}
 .hero .goldline{position:static;margin-top:44px;width:0}
 .slide.visible.hero .goldline{width:200px}
-.hero-cap{position:absolute;right:40px;bottom:30px;font-size:18px;color:rgba(246,242,233,.95);text-shadow:0 1px 6px rgba(0,0,0,.75)}
+.hero-cap{position:absolute;right:40px;bottom:30px;font-size:18px;color:rgba(245,247,246,.95);text-shadow:0 1px 6px rgba(0,0,0,.75)}
 
 /* LAYOUT HELPERS: .content.fill grows the body down to the bottom margin (no empty band);
    .content.center sits shorter slides in the middle of the stage. */
@@ -362,7 +362,7 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
    headings, Archivo Narrow body (stand-in for Helvetica Neue LT Pro 47 Light Condensed), red tap icons that open
    pop-up context panels, transparent PNG cutouts. Panels are .pop[id="pop-NAME"] opened by [data-open="NAME"]
    and closed by [data-close], the shade or Esc (deck.js). Photos: credit as "Name / Unsplash". */
-.ref{--red:#355354;--rg:#2e7d5b;--rb:#b3452c;--rbody:'Inter','Segoe UI',sans-serif;background:#F5F7F6;font-family:var(--rbody);color:#222}
+.ref{--red:#355354;--rg:#355354;--rb:#C88B4B;--rbody:'Inter','Segoe UI',sans-serif;background:#F5F7F6;font-family:var(--rbody);color:#222}
 .ref .top{position:absolute;left:60px;right:60px;top:26px;font:600 22px var(--rbody);letter-spacing:.12em;text-transform:uppercase;color:#555}
 .ref .card{position:absolute;left:60px;right:60px;top:80px;bottom:110px;background:#fff}
 .ref h2{position:absolute;left:70px;top:44px;margin:0;font:800 78px/1 var(--display);color:#1E2829}
@@ -401,7 +401,7 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .ref .box .l{font:700 20px var(--rbody);letter-spacing:.14em;text-transform:uppercase;color:#555}
 .ref .box .v{font:800 62px/1.05 var(--display);margin:6px 0 4px}.ref .box .v small{font:400 28px var(--rbody)}
 .ref .box .d{font:400 25px/1.25 var(--rbody)}
-.ref .box.warn{border-top-color:var(--rb);background:#fbeee9}
+.ref .box.warn{border-top-color:var(--rb);background:#F6EADC}
 .ref .go{display:flex;gap:16px;align-items:center;margin-top:12px}
 .ref .rbtn{font:700 28px var(--rbody);letter-spacing:.04em;background:var(--red);color:#fff;padding:14px 34px;border-radius:6px;border:2px solid var(--red);cursor:pointer}.ref .rbtn.g{background:#fff;color:var(--red)}
 .ref .two{display:grid;grid-template-columns:1fr 580px;gap:44px;align-items:center}
@@ -444,7 +444,7 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .ref .steps{list-style:none;counter-reset:s;margin:0 0 20px}
 .ref .steps li,.ref .check li{font:400 32px/1.3 var(--rbody)}
 .ref .steps li{counter-increment:s;position:relative;padding:4px 0 4px 64px;margin:12px 0}
-.ref .steps li::before{content:counter(s);position:absolute;left:0;top:4px;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;font:700 26px/44px var(--rbody);text-align:center}
+.ref .steps li::before{content:counter(s);position:absolute;left:0;top:4px;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#1E2829;font:700 26px/44px var(--rbody);text-align:center}
 .ref .check{list-style:none;margin:6px 0 0}
 .ref .check li{position:relative;padding:12px 0 12px 62px;margin:8px 0}
 .ref .check li::before{content:"";position:absolute;left:0;top:14px;width:40px;height:40px;border-radius:50%;background:var(--rg)}
@@ -457,11 +457,11 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .ref .fun{display:flex;flex-direction:column;gap:16px}
 .ref .fun div{border-radius:6px;padding:16px 30px;font:800 48px/1.1 var(--display);background:#F5F7F6}
 .ref .fun small{display:block;font:700 20px var(--rbody);letter-spacing:.14em;text-transform:uppercase;color:#666;margin-bottom:2px}
-.ref .fun .f1{width:100%}.ref .fun .f2{width:76%;background:#e4e8dc}.ref .fun .f3{width:92%;background:#f6e6c8;border-left:8px solid var(--accent)}
+.ref .fun .f1{width:100%}.ref .fun .f2{width:76%;background:#e4e8dc}.ref .fun .f3{width:92%;background:#F6EADC;border-left:8px solid var(--accent)}
 .ref .tests{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 0 20px}
 .ref .tests div{border-top:5px solid var(--accent);background:#F5F7F6;padding:16px 12px;text-align:center;font:800 38px var(--display)}
 .ref .sample p{font:400 30px/1.4 var(--rbody);margin:0 0 22px}
-.ref .cite{background:#f6e6c8;padding:0 6px;font-weight:700;white-space:nowrap}
+.ref .cite{background:#F6EADC;padding:0 6px;font-weight:700;white-space:nowrap}
 .ref .pop a{color:var(--accent)}
 .ref .refs p{font:400 27px/1.3 var(--rbody);padding-left:50px;text-indent:-50px;margin:0 0 16px;max-width:1250px}
 .ref .refs a{word-break:break-all}
@@ -475,7 +475,7 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .ref .fld.code{width:300px;text-transform:uppercase;letter-spacing:.2em;margin:0}
 .ref .rbtn{transition:transform .16s var(--out)}.ref .rbtn:active{transform:scale(.97)}
 .ref .ci-row{display:flex;gap:18px;align-items:center}
-.ref .status.ok{color:var(--rg)}.ref .status.err{color:var(--rb)}
+.ref .status.ok{color:var(--rg)}.ref .status.err{color:#1E2829;font-weight:700}
 @media (prefers-reduced-motion: reduce){
   .mp,.mr,.mi,.ref .photo>img.ph{opacity:1!important;transform:none!important;transition:none!important}
 }
@@ -492,10 +492,10 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 @media (prefers-reduced-motion: reduce){.ref .fact,.ref .ic,.ref .rbtn{transition:none!important}}
 
 /* ANSWER ICON (Milan, 2026-10-30): the icon that opens a pop-up where students write an answer that submits is a BLACK
-   round pencil (gold pencil on black, ASU gold #FFC627), unlike the learn-only icons. It is .note (corner button) or any
+   round pencil (gold pencil on black, ASU gold #C88B4B), unlike the learn-only icons. It is .note (corner button) or any
    .ic that holds the #i-pencil / #i-doc symbol, so small inline copies and the panel tag match. Keep every
    answer-submitting pop-up on this icon in all new decks. */
-.ref .note,.ref .ic:has(use[href="#i-pencil"]),.ref .ic:has(use[href="#i-doc"]){background:#000;color:#FFC627}
+.ref .note,.ref .ic:has(use[href="#i-pencil"]),.ref .ic:has(use[href="#i-doc"]){background:#000;color:#C88B4B}
 .ref .note{box-shadow:0 3px 12px rgba(0,0,0,.35);transition:transform .16s var(--ease)}
 .ref .note:hover{transform:scale(1.1)}.ref .note:active{transform:scale(.97)}
 .ref .ic.done:has(use[href="#i-pencil"]),.ref .ic.done:has(use[href="#i-doc"]),.ref .note.done{background:var(--rg);color:#fff}
@@ -517,8 +517,8 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .poll.multi{gap:12px;max-width:none}
 .poll.multi .opt{font-size:26px;line-height:1.2;padding:12px 24px;gap:22px}
 .poll.multi .opt b{width:46px;height:46px;font-size:26px;line-height:46px;border-radius:10px}
-.poll.multi .opt.picked::after{content:"\2713";margin-left:auto;font-size:34px;color:var(--red,#b3452c)}
-.webapp .slide:not(.ref) .poll.multi .opt.picked b{background:var(--red,#b3452c);color:#fff}
+.poll.multi .opt.picked::after{content:"\2713";margin-left:auto;font-size:34px;color:var(--red,#C88B4B)}
+.webapp .slide:not(.ref) .poll.multi .opt.picked b{background:var(--red,#C88B4B);color:#fff}
 .webapp .slide:not(.ref) .poll.multi .opt{font-size:30px}
 .webapp .slide:not(.ref) .poll.multi .opt b{font-size:26px;line-height:46px}
 @media (max-width:900px){.pollwrap{grid-template-columns:1fr}}

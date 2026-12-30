@@ -96,7 +96,7 @@
 .ck{display:grid;grid-template-columns:34px 1fr;gap:16px;width:100%;text-align:left;background:none;border:0;border-top:2px solid var(--paper-2);padding:18px 0;cursor:pointer;font:inherit;color:var(--ink)}
 .ck:last-child{border-bottom:2px solid var(--paper-2)}
 .ck i{width:30px;height:30px;border-radius:6px;border:3px solid var(--Blue);margin-top:3px;font:700 19px/24px var(--body);text-align:center;color:#fff;font-style:normal}
-.ck.on i{background:#2e7d5b;border-color:#2e7d5b}
+.ck.on i{background:#355354;border-color:#355354}
 .ck.on i::after{content:'✓'}
 .ck b{display:block;font:800 25px/1.25 var(--display)}
 .ck small{display:block;font-size:18px;line-height:1.35;color:var(--mute);margin-top:3px}
@@ -123,13 +123,13 @@
 .upl{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;flex:1;min-height:0}
 .tick{display:grid;grid-template-columns:38px 1fr;gap:14px;align-items:start;width:100%;text-align:left;background:var(--card);border:2px solid var(--paper-2);border-radius:14px;margin-bottom:16px;padding:18px 22px;font:400 25px/1.36 var(--body);color:var(--ink);cursor:pointer}
 .tick i{width:32px;height:32px;border-radius:8px;border:3px solid var(--Green);font:700 20px/26px var(--body);text-align:center;color:#fff;font-style:normal}
-.tick.on i{background:#2e7d5b;border-color:#2e7d5b}
+.tick.on i{background:#355354;border-color:#355354}
 .tick.on i::after{content:'✓'}
 .conv{display:grid;grid-template-columns:150px 1fr;gap:10px 18px;align-items:center;font-size:21px;line-height:1.35;background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:18px 22px}
 .conv svg{width:150px;height:46px}
 .rules{display:grid;gap:12px;margin-top:18px}
 .rules div{border-radius:14px;padding:12px 20px;font-size:20px;line-height:1.38;background:rgba(66,168,191,.12)}
-.rules div.warn{background:rgba(179,69,44,.1);border-left:8px solid #b3452c}
+.rules div.warn{background:rgba(179,69,44,.1);border-left:8px solid #C88B4B}
 .rules b{color:var(--deep)}
 
 /* === CYCLE SYSTEMS BUILDER === */
@@ -152,14 +152,14 @@
 .cy button.t{font:700 17px var(--body);border:2px solid var(--Blue);background:#fff;color:var(--Blue);border-radius:10px;padding:6px 11px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
 .cy button.t.on{background:var(--Blue);color:var(--paper)}
 .cy button.t.sm{font-size:16px;padding:6px 12px}
-.cy button.t.clear{border-color:#b3452c;color:#b3452c;background:#fdf1ee}
-.cy button.t.clear:hover{background:#b3452c;color:#fff}
-.cy button.t.pos{color:#2f6b3f;border-color:#2f6b3f}.cy button.t.pos.on{background:#2f6b3f;color:#fff}
-.cy button.t.neg{color:#A4373A;border-color:#A4373A}.cy button.t.neg.on{background:#A4373A;color:#fff}
-.cy button.t[data-tool="erase"].on{background:#b3452c;border-color:#b3452c;color:#fff}
-.cy button.t.armed{background:#b3452c;border-color:#b3452c;color:#fff}
+.cy button.t.clear{border-color:#C88B4B;color:#C88B4B;background:#fdf1ee}
+.cy button.t.clear:hover{background:#C88B4B;color:#1E2829}
+.cy button.t.pos{color:#355354;border-color:#355354}.cy button.t.pos.on{background:#355354;color:#fff}
+.cy button.t.neg{color:#C88B4B;border-color:#C88B4B}.cy button.t.neg.on{background:#C88B4B;color:#1E2829}
+.cy button.t[data-tool="erase"].on{background:#C88B4B;border-color:#C88B4B;color:#1E2829}
+.cy button.t.armed{background:#C88B4B;border-color:#C88B4B;color:#1E2829}
 .cy button.t .sw{width:22px;height:16px;border-radius:4px;border:2.5px solid currentColor}
-.cy button.t .sw.h{border-radius:6px;background:#fbeeec;border-color:#A4373A}
+.cy button.t .sw.h{border-radius:6px;background:#F6EADC;border-color:#C88B4B}
 .cy button.t .sw.c{border-radius:9px;border-style:dashed}
 .cy .sep{width:2px;height:30px;background:var(--paper-2);margin:0 4px}
 .cy-tipbar{display:flex;align-items:center;gap:8px}
@@ -172,23 +172,23 @@
 .cy-pal h5 small{flex-basis:100%;font:italic 400 13px var(--body);letter-spacing:0;text-transform:none;color:var(--mute)}
 .cy-pal h5 .sw{width:18px;height:12px;border:2.5px solid var(--Blue);border-radius:3px;background:#fff}
 .cy-pal h5 .sw.f{height:6px;border:2px solid #1E2829;border-radius:0;background:#FFFFFF}
-.cy-pal h5 .sw.h{border-color:#A4373A;background:#fbeeec}
+.cy-pal h5 .sw.h{border-color:#C88B4B;background:#F6EADC}
 .cy-pal-list{display:flex;flex-wrap:wrap;gap:4px}
 .cy-pal .pi{display:inline-flex;align-items:center;gap:5px;font:400 14px/1.2 var(--body);text-align:left;color:var(--ink);background:#fff;border:1.5px solid #bcd9e0;border-radius:7px;padding:4px 7px;cursor:pointer}
 .cy-pal .pi:hover{border-color:var(--Blue);background:rgba(66,168,191,.08)}
 .cy-pal .pi.stock{border-left:5px solid var(--Blue)}
 .cy-pal .pi.flow{border-radius:999px}
-.cy-pal .pi.human{width:100%;display:grid;grid-template-columns:22px 1fr;column-gap:6px;background:#fbeeec;border-color:#e2b2a4;border-left:5px solid #A4373A}
-.cy-pal .pi.human .pic{grid-row:span 2;stroke:#A4373A}
+.cy-pal .pi.human{width:100%;display:grid;grid-template-columns:22px 1fr;column-gap:6px;background:#F6EADC;border-color:#e2b2a4;border-left:5px solid #C88B4B}
+.cy-pal .pi.human .pic{grid-row:span 2;stroke:#C88B4B}
 .cy-pal .pic{flex:none;width:19px;height:19px;fill:none;stroke:var(--Blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .cy-pal .pi.flow .pic{stroke:#355354}
 .cy-pal .pi.human b{display:block;font-weight:700}
 .cy-pal .pi.human{padding:3px 8px}
-.cy-pal .pi.human span{font-size:13px;color:#b3452c}
+.cy-pal .pi.human span{font-size:13px;color:#C88B4B}
 .cy-pal .pi.used{opacity:.55}
 .cy-pal .pi.human{position:relative}
 .cy-pal .pi.human.used::after{position:absolute;right:8px;top:5px}
-.cy-pal .pi.used::after{content:' ✓';color:#2e7d5b;font-weight:700}
+.cy-pal .pi.used::after{content:' ✓';color:#355354;font-weight:700}
 .cy-pal-empty{font-size:17px;color:var(--mute);padding:6px 2px}
 .cy-board{display:flex;flex-direction:column;gap:8px;min-height:0}
 .cy-key{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font:700 13.5px var(--sans);color:var(--mute);background:var(--card);border:2px solid var(--paper-2);border-radius:12px;padding:6px 14px}
@@ -217,47 +217,47 @@
 .cy-checks li{display:flex;gap:10px;align-items:flex-start;margin:5px 0;color:var(--mute)}
 .cy-checks li i{flex:none;width:20px;height:20px;border-radius:50%;border:2.5px solid var(--paper-2);margin-top:1px}
 .cy-checks li.ok{color:var(--ink)}
-.cy-checks li.ok i{background:#2e7d5b;border-color:#2e7d5b;position:relative}
+.cy-checks li.ok i{background:#355354;border-color:#355354;position:relative}
 .cy-checks li.ok i::after{content:'';position:absolute;left:5px;top:1px;width:5px;height:10px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
 .cy-foot{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .cy-foot .btn{font-size:21px;padding:12px 16px;grid-column:1/-1}
 .cy-saved{font-size:16px;color:var(--mute);grid-column:1/-1;min-height:22px}
-.cy-saved.ok{color:#2e7d5b}.cy-saved.err{color:#b3452c}
+.cy-saved.ok{color:#355354}.cy-saved.err{color:#C88B4B}
 
 /* diagram pieces (builder, worked example and the printed page) */
 .cy-node .shape{fill:#FFFFFF;stroke:#355354;stroke-width:3}
-.cy-node.human .shape{fill:#fbeeec;stroke:#A4373A}
-.cy-node.cloud .shape{fill:#f4f8f7;stroke:#586869;stroke-width:2.5;vector-effect:non-scaling-stroke}
+.cy-node.human .shape{fill:#F6EADC;stroke:#C88B4B}
+.cy-node.cloud .shape{fill:#F5F7F6;stroke:#586869;stroke-width:2.5;vector-effect:non-scaling-stroke}
 .cy-node.sel .shape{stroke:#C88B4B;stroke-width:5}
-.cy-node.pending .shape{stroke:#2e7d5b;stroke-width:6}
+.cy-node.pending .shape{stroke:#355354;stroke-width:6}
 .cy-node .nm{font:400 20px 'Inter',sans-serif;fill:#1E2829;text-anchor:middle}
 .cy-node.stock .nm{font-weight:700}
 .cy-node.human .nm{fill:#5e1f21}
 .cy-node .tag{font:700 11px 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;fill:#586869;text-anchor:middle}
 .cy-node .ic{fill:none;stroke:#355354;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}
-.cy-node.human .ic{stroke:#A4373A}
+.cy-node.human .ic{stroke:#C88B4B}
 .cy-flow .hit{fill:none;stroke:transparent;stroke-width:24;cursor:pointer}
 .cy-flow .pipe-o{fill:none;stroke:#1E2829;stroke-width:9}
 .cy-flow .pipe-i{fill:none;stroke:#FFFFFF;stroke-width:4.2}
 .cy-flow .head{fill:#1E2829}
-.cy-flow.human .pipe-o{stroke:#A4373A}.cy-flow.human .head{fill:#A4373A}
+.cy-flow.human .pipe-o{stroke:#C88B4B}.cy-flow.human .head{fill:#C88B4B}
 .cy-flow.sel .pipe-o{stroke:#C88B4B}.cy-flow.sel .head{fill:#C88B4B}
-.cy-flow.pending .pipe-o{stroke:#2e7d5b}
+.cy-flow.pending .pipe-o{stroke:#355354}
 .cy-flow .valve{cursor:pointer}
 .cy-flow .v-tie,.cy-flow .v-knob{fill:#FFFFFF;stroke:#355354;stroke-width:2.4;stroke-linejoin:round}
 .cy-flow .v-stem{stroke:#355354;stroke-width:2.4}
-.cy-flow.human .v-tie,.cy-flow.human .v-knob{stroke:#A4373A}.cy-flow.human .v-stem{stroke:#A4373A}
+.cy-flow.human .v-tie,.cy-flow.human .v-knob{stroke:#C88B4B}.cy-flow.human .v-stem{stroke:#C88B4B}
 .cy-flow.sel .v-tie,.cy-flow.sel .v-knob{stroke:#C88B4B;stroke-width:3.4}
 .cy-flow .lab-bg{fill:#fff;stroke:#bcd9e0;stroke-width:1.5}
 .cy-flow.human .lab-bg{stroke:#e2b2a4}
 .cy-flow.sel .lab-bg{stroke:#C88B4B;stroke-width:3}
 .cy-flow .lab{font:400 16px 'Inter',sans-serif;fill:#1E2829;text-anchor:middle;pointer-events:none}
 .cy-flow .lab.empty{fill:#586869;font-style:italic}
-.cy-flow .lab-ico{font:700 17px 'Inter',sans-serif;fill:#A4373A;text-anchor:middle}
+.cy-flow .lab-ico{font:700 17px 'Inter',sans-serif;fill:#C88B4B;text-anchor:middle}
 .cy-link .hit{fill:none;stroke:transparent;stroke-width:18;cursor:pointer}
 .cy-link .line{fill:none;stroke-width:2.8}
-.cy-link.pos .line{stroke:#2f6b3f}.cy-link.pos .head{fill:#2f6b3f}.cy-link.pos .sgn-bg{stroke:#2f6b3f}.cy-link.pos .sgn{fill:#2f6b3f}
-.cy-link.neg .line{stroke:#A4373A}.cy-link.neg .head{fill:#A4373A}.cy-link.neg .sgn-bg{stroke:#A4373A}.cy-link.neg .sgn{fill:#A4373A}
+.cy-link.pos .line{stroke:#355354}.cy-link.pos .head{fill:#355354}.cy-link.pos .sgn-bg{stroke:#355354}.cy-link.pos .sgn{fill:#355354}
+.cy-link.neg .line{stroke:#C88B4B}.cy-link.neg .head{fill:#C88B4B}.cy-link.neg .sgn-bg{stroke:#C88B4B}.cy-link.neg .sgn{fill:#C88B4B}
 .cy-link .sgn-bg{fill:#FFFFFF;stroke-width:2.2}
 .cy-link .sgn{font:800 18px 'Montserrat',sans-serif;text-anchor:middle;pointer-events:none}
 .cy-link.sel .line{stroke-width:4.5}.cy-link.sel .sgn-bg{stroke:#C88B4B;stroke-width:3}
@@ -277,11 +277,11 @@
   .ps-legend{font-size:8.5pt;color:#586869;display:flex;gap:.12in;justify-content:center;white-space:nowrap}
   .ps-legend .lg::before{content:'';display:inline-block;width:.28in;height:.14in;margin-right:5px;vertical-align:middle;border:2px solid #355354;border-radius:3px;background:#FFFFFF}
   .ps-legend .flow::before{height:4px;border:2.5px solid #1E2829;border-radius:0}
-  .ps-legend .hflow::before{height:4px;border:2.5px solid #A4373A;border-radius:0}
-  .ps-legend .pos::before{height:0;border-width:2px 0 0;border-color:#2f6b3f;border-radius:0}
-  .ps-legend .neg::before{height:0;border-width:2px 0 0;border-color:#A4373A;border-radius:0}
-  .ps-legend .human::before{background:#fbeeec;border-color:#A4373A}
-  .ps-legend .cloud::before{border-color:#586869;border-radius:8px;background:#f4f8f7}
+  .ps-legend .hflow::before{height:4px;border:2.5px solid #C88B4B;border-radius:0}
+  .ps-legend .pos::before{height:0;border-width:2px 0 0;border-color:#355354;border-radius:0}
+  .ps-legend .neg::before{height:0;border-width:2px 0 0;border-color:#C88B4B;border-radius:0}
+  .ps-legend .human::before{background:#F6EADC;border-color:#C88B4B}
+  .ps-legend .cloud::before{border-color:#586869;border-radius:8px;background:#F5F7F6}
   .ps-summary{display:grid;grid-template-columns:1.2fr 1fr;gap:.25in;border-top:2px solid #F6EADC;padding-top:.08in;font-size:10pt;line-height:1.38}
   .ps-summary h2{font:700 9pt 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#355354;margin:.02in 0 .03in}
   .ps-summary ol{padding-left:.2in}
@@ -434,10 +434,10 @@
         <dl>
           <div><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="8" y="6" width="104" height="32" rx="5" fill="#FFFFFF" stroke="#355354" stroke-width="2.6"/><text x="60" y="27" text-anchor="middle" font-size="15" font-weight="700" font-family="Inter,sans-serif" fill="#1E2829">Soil N</text></svg><dt>Stock</dt><dd>a box for each pool or reservoir</dd></div>
           <div><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M6 28 H96" stroke="#1E2829" stroke-width="9"/><path d="M6 28 H96" stroke="#FFFFFF" stroke-width="4.4"/><path d="M110 28 l-14 -8 v16 Z" fill="#1E2829"/><path d="M50 28 V16" stroke="#355354" stroke-width="2"/><circle cx="50" cy="12" r="4" fill="#FFFFFF" stroke="#355354" stroke-width="2"/><path transform="translate(50,28)" d="M-11 -8 L11 8 V-8 L-11 8 Z" fill="#FFFFFF" stroke="#355354" stroke-width="2" stroke-linejoin="round"/></svg><dt>Flow</dt><dd>a pipe with a valve, labeled with its process; the head shows direction</dd></div>
-          <div><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 H32 C41 36 41 25 34 24 C35 15 25 12 21 18 C18 10 7 11 8 20 C1 20 0 36 8 36 Z" fill="#f4f8f7" stroke="#586869" stroke-width="2"/><path d="M42 28 H96" stroke="#1E2829" stroke-width="9"/><path d="M42 28 H96" stroke="#FFFFFF" stroke-width="4.4"/><path d="M110 28 l-14 -8 v16 Z" fill="#1E2829"/><path d="M68 28 V16" stroke="#355354" stroke-width="2"/><circle cx="68" cy="12" r="4" fill="#FFFFFF" stroke="#355354" stroke-width="2"/><path transform="translate(68,28)" d="M-11 -8 L11 8 V-8 L-11 8 Z" fill="#FFFFFF" stroke="#355354" stroke-width="2" stroke-linejoin="round"/></svg><dt>Cloud</dt><dd>where matter enters from, or leaves to, outside your system</dd></div>
-          <div><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 Q56 6 98 32" fill="none" stroke="#2f6b3f" stroke-width="2.6"/><path d="M110 38 l-15 -1 l7 -11 Z" fill="#2f6b3f"/><circle cx="55" cy="21" r="10" fill="#FFFFFF" stroke="#2f6b3f" stroke-width="2"/><text x="55" y="27" text-anchor="middle" font-size="17" font-weight="800" font-family="Inter,sans-serif" fill="#2f6b3f">+</text></svg><dt>+ arrow</dt><dd>the two change in the same direction</dd></div>
-          <div><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 Q56 6 98 32" fill="none" stroke="#A4373A" stroke-width="2.6"/><path d="M110 38 l-15 -1 l7 -11 Z" fill="#A4373A"/><circle cx="55" cy="21" r="10" fill="#FFFFFF" stroke="#A4373A" stroke-width="2"/><text x="55" y="27" text-anchor="middle" font-size="17" font-weight="800" font-family="Inter,sans-serif" fill="#A4373A">−</text></svg><dt>− arrow</dt><dd>the two change in opposite directions</dd></div>
-          <div><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="8" y="5" width="104" height="34" rx="11" fill="#fbeeec" stroke="#A4373A" stroke-width="2.4"/><path transform="translate(30,22) scale(.85)" d="M-11 5 v-4 l3 -6 h14 l4 6 h1 v4 z M-6 5 a2.5 2.5 0 1 0 .1 0 M6 5 a2.5 2.5 0 1 0 .1 0" fill="none" stroke="#A4373A" stroke-width="2.4" stroke-linejoin="round"/><text x="74" y="27" text-anchor="middle" font-size="14" font-weight="700" font-family="Inter,sans-serif" fill="#7a2a2c">Traffic</text></svg><dt>Human touchpoint</dt><dd>an icon card, wired to the process it changes</dd></div>
+          <div><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 H32 C41 36 41 25 34 24 C35 15 25 12 21 18 C18 10 7 11 8 20 C1 20 0 36 8 36 Z" fill="#F5F7F6" stroke="#586869" stroke-width="2"/><path d="M42 28 H96" stroke="#1E2829" stroke-width="9"/><path d="M42 28 H96" stroke="#FFFFFF" stroke-width="4.4"/><path d="M110 28 l-14 -8 v16 Z" fill="#1E2829"/><path d="M68 28 V16" stroke="#355354" stroke-width="2"/><circle cx="68" cy="12" r="4" fill="#FFFFFF" stroke="#355354" stroke-width="2"/><path transform="translate(68,28)" d="M-11 -8 L11 8 V-8 L-11 8 Z" fill="#FFFFFF" stroke="#355354" stroke-width="2" stroke-linejoin="round"/></svg><dt>Cloud</dt><dd>where matter enters from, or leaves to, outside your system</dd></div>
+          <div><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 Q56 6 98 32" fill="none" stroke="#355354" stroke-width="2.6"/><path d="M110 38 l-15 -1 l7 -11 Z" fill="#355354"/><circle cx="55" cy="21" r="10" fill="#FFFFFF" stroke="#355354" stroke-width="2"/><text x="55" y="27" text-anchor="middle" font-size="17" font-weight="800" font-family="Inter,sans-serif" fill="#355354">+</text></svg><dt>+ arrow</dt><dd>the two change in the same direction</dd></div>
+          <div><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 Q56 6 98 32" fill="none" stroke="#C88B4B" stroke-width="2.6"/><path d="M110 38 l-15 -1 l7 -11 Z" fill="#C88B4B"/><circle cx="55" cy="21" r="10" fill="#FFFFFF" stroke="#C88B4B" stroke-width="2"/><text x="55" y="27" text-anchor="middle" font-size="17" font-weight="800" font-family="Inter,sans-serif" fill="#C88B4B">−</text></svg><dt>− arrow</dt><dd>the two change in opposite directions</dd></div>
+          <div><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="8" y="5" width="104" height="34" rx="11" fill="#F6EADC" stroke="#C88B4B" stroke-width="2.4"/><path transform="translate(30,22) scale(.85)" d="M-11 5 v-4 l3 -6 h14 l4 6 h1 v4 z M-6 5 a2.5 2.5 0 1 0 .1 0 M6 5 a2.5 2.5 0 1 0 .1 0" fill="none" stroke="#C88B4B" stroke-width="2.4" stroke-linejoin="round"/><text x="74" y="27" text-anchor="middle" font-size="14" font-weight="700" font-family="Inter,sans-serif" fill="#7a2a2c">Traffic</text></svg><dt>Human touchpoint</dt><dd>an icon card, wired to the process it changes</dd></div>
         </dl>
         <p class="ck-note">The same marks work in InsightMaker, Miro, Canva or on paper.</p>
       </div>
@@ -484,10 +484,10 @@
         <b>Key</b>
         <span><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="8" y="6" width="104" height="32" rx="5" fill="#FFFFFF" stroke="#355354" stroke-width="2.6"/><text x="60" y="27" text-anchor="middle" font-size="15" font-weight="700" font-family="Inter,sans-serif" fill="#1E2829">Soil N</text></svg>Stock</span>
         <span><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M6 28 H96" stroke="#1E2829" stroke-width="9"/><path d="M6 28 H96" stroke="#FFFFFF" stroke-width="4.4"/><path d="M110 28 l-14 -8 v16 Z" fill="#1E2829"/><path d="M50 28 V16" stroke="#355354" stroke-width="2"/><circle cx="50" cy="12" r="4" fill="#FFFFFF" stroke="#355354" stroke-width="2"/><path transform="translate(50,28)" d="M-11 -8 L11 8 V-8 L-11 8 Z" fill="#FFFFFF" stroke="#355354" stroke-width="2" stroke-linejoin="round"/></svg>Flow</span>
-        <span><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 H32 C41 36 41 25 34 24 C35 15 25 12 21 18 C18 10 7 11 8 20 C1 20 0 36 8 36 Z" fill="#f4f8f7" stroke="#586869" stroke-width="2"/><path d="M42 28 H96" stroke="#1E2829" stroke-width="9"/><path d="M42 28 H96" stroke="#FFFFFF" stroke-width="4.4"/><path d="M110 28 l-14 -8 v16 Z" fill="#1E2829"/><path d="M68 28 V16" stroke="#355354" stroke-width="2"/><circle cx="68" cy="12" r="4" fill="#FFFFFF" stroke="#355354" stroke-width="2"/><path transform="translate(68,28)" d="M-11 -8 L11 8 V-8 L-11 8 Z" fill="#FFFFFF" stroke="#355354" stroke-width="2" stroke-linejoin="round"/></svg>Cloud</span>
-        <span><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 Q56 6 98 32" fill="none" stroke="#2f6b3f" stroke-width="2.6"/><path d="M110 38 l-15 -1 l7 -11 Z" fill="#2f6b3f"/><circle cx="55" cy="21" r="10" fill="#FFFFFF" stroke="#2f6b3f" stroke-width="2"/><text x="55" y="27" text-anchor="middle" font-size="17" font-weight="800" font-family="Inter,sans-serif" fill="#2f6b3f">+</text></svg>+ same way</span>
-        <span><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 Q56 6 98 32" fill="none" stroke="#A4373A" stroke-width="2.6"/><path d="M110 38 l-15 -1 l7 -11 Z" fill="#A4373A"/><circle cx="55" cy="21" r="10" fill="#FFFFFF" stroke="#A4373A" stroke-width="2"/><text x="55" y="27" text-anchor="middle" font-size="17" font-weight="800" font-family="Inter,sans-serif" fill="#A4373A">−</text></svg>− opposite way</span>
-        <span><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="8" y="5" width="104" height="34" rx="11" fill="#fbeeec" stroke="#A4373A" stroke-width="2.4"/><path transform="translate(30,22) scale(.85)" d="M-11 5 v-4 l3 -6 h14 l4 6 h1 v4 z M-6 5 a2.5 2.5 0 1 0 .1 0 M6 5 a2.5 2.5 0 1 0 .1 0" fill="none" stroke="#A4373A" stroke-width="2.4" stroke-linejoin="round"/><text x="74" y="27" text-anchor="middle" font-size="14" font-weight="700" font-family="Inter,sans-serif" fill="#7a2a2c">Traffic</text></svg>Human touchpoint</span>
+        <span><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 H32 C41 36 41 25 34 24 C35 15 25 12 21 18 C18 10 7 11 8 20 C1 20 0 36 8 36 Z" fill="#F5F7F6" stroke="#586869" stroke-width="2"/><path d="M42 28 H96" stroke="#1E2829" stroke-width="9"/><path d="M42 28 H96" stroke="#FFFFFF" stroke-width="4.4"/><path d="M110 28 l-14 -8 v16 Z" fill="#1E2829"/><path d="M68 28 V16" stroke="#355354" stroke-width="2"/><circle cx="68" cy="12" r="4" fill="#FFFFFF" stroke="#355354" stroke-width="2"/><path transform="translate(68,28)" d="M-11 -8 L11 8 V-8 L-11 8 Z" fill="#FFFFFF" stroke="#355354" stroke-width="2" stroke-linejoin="round"/></svg>Cloud</span>
+        <span><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 Q56 6 98 32" fill="none" stroke="#355354" stroke-width="2.6"/><path d="M110 38 l-15 -1 l7 -11 Z" fill="#355354"/><circle cx="55" cy="21" r="10" fill="#FFFFFF" stroke="#355354" stroke-width="2"/><text x="55" y="27" text-anchor="middle" font-size="17" font-weight="800" font-family="Inter,sans-serif" fill="#355354">+</text></svg>+ same way</span>
+        <span><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M8 36 Q56 6 98 32" fill="none" stroke="#C88B4B" stroke-width="2.6"/><path d="M110 38 l-15 -1 l7 -11 Z" fill="#C88B4B"/><circle cx="55" cy="21" r="10" fill="#FFFFFF" stroke="#C88B4B" stroke-width="2"/><text x="55" y="27" text-anchor="middle" font-size="17" font-weight="800" font-family="Inter,sans-serif" fill="#C88B4B">−</text></svg>− opposite way</span>
+        <span><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="8" y="5" width="104" height="34" rx="11" fill="#F6EADC" stroke="#C88B4B" stroke-width="2.4"/><path transform="translate(30,22) scale(.85)" d="M-11 5 v-4 l3 -6 h14 l4 6 h1 v4 z M-6 5 a2.5 2.5 0 1 0 .1 0 M6 5 a2.5 2.5 0 1 0 .1 0" fill="none" stroke="#C88B4B" stroke-width="2.4" stroke-linejoin="round"/><text x="74" y="27" text-anchor="middle" font-size="14" font-weight="700" font-family="Inter,sans-serif" fill="#7a2a2c">Traffic</text></svg>Human touchpoint</span>
       </div>
       <div class="cy-canvas">
         <svg id="cy-svg" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" aria-label="2 · Diagram canvas"></svg>

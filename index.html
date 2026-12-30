@@ -10,7 +10,7 @@
 <!-- === FONTS === webapp design: DM Serif Display headings, Archivo Narrow body -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700;800&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 
 <style>
 /* ===========================================
@@ -21,9 +21,9 @@
    Add a card in the <template> below when a new lecture folder is published.
    =========================================== */
 :root {
-  --page:#F5F7F6; --card:#fff; --soft:#F5F7F6; --line:#d9d4c7;
+  --page:#F5F7F6; --card:#fff; --soft:#F5F7F6; --line:#D4E2E2;
   --ink:#222; --head:#1E2829; --mute:#555;
-  --accent:#C88B4B; --red:#355354; --red-d:#c42f2f; --green:#2e7d5b;
+  --accent:#C88B4B; --red:#355354; --red-d:#C88B4B; --green:#355354;
   --display:'Inter Tight','Segoe UI',sans-serif;
   --body:'Inter','Segoe UI',sans-serif;
   --ease:cubic-bezier(.23,1,.32,1);
@@ -72,7 +72,7 @@ h2 { font:800 clamp(28px, 4vw, 40px)/1.1 var(--display); color:var(--head); marg
 .btn.quiet { background:#fff; color:var(--red); border:2px solid var(--red); padding:7px 18px; font-size:16px; margin:0; }
 .btn.quiet:hover, .btn.quiet:focus-visible { background:var(--red); color:#fff; }
 .msg { min-height:1.5em; margin-top:14px; font-size:17px; }
-.msg.err { color:#b3452c; }
+.msg.err { color:#C88B4B; }
 .gate hr { border:0; border-top:1px solid var(--line); margin:28px 0 20px; }
 .code-row { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:12px; }
 .code-row input { font:700 20px var(--body); letter-spacing:.12em; text-transform:uppercase; padding:10px 18px; border:2px solid var(--line); border-radius:0; background:#fff; color:var(--ink); width:230px; }
