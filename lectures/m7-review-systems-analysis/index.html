@@ -22,18 +22,18 @@
 /* causal loop diagrams */
 .cld{width:100%;height:auto;display:block;overflow:visible}
 .cld .node rect{fill:var(--card);stroke:var(--Blue);stroke-width:3}
-.cld .node.hum rect{stroke:#b3452c}
+.cld .node.hum rect{stroke:#C88B4B}
 .cld .node.act rect{stroke:var(--Green);stroke-width:4}
 .cld .node text{font:700 23px var(--body);fill:var(--ink);text-anchor:middle}
 .cld .lk path{fill:none;stroke:#586869;stroke-width:4}
 .cld .sg circle{stroke:var(--paper);stroke-width:3}
 .cld .sg text{font:700 26px var(--body);fill:#fff;text-anchor:middle}
-.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#b3452c}
+.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#C88B4B}
 .cld .sg.q circle{fill:var(--golden)}.cld .sg.q text{fill:var(--ink)}
 .cld .loop circle{fill:none;stroke-width:4}
 .cld .loop text{font:800 40px var(--display);text-anchor:middle}
-.cld .loop.R circle{stroke:#b3452c}.cld .loop.R text{fill:#b3452c}
-.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#2e7d5b}
+.cld .loop.R circle{stroke:#C88B4B}.cld .loop.R text{fill:#C88B4B}
+.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#355354}
 .cld .loop .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .cld .s{transition:opacity .6s var(--ease)}
@@ -42,7 +42,7 @@
 .cld .s.off path.draw{stroke-dashoffset:1}
 .cld .sg.pick{cursor:pointer}
 .cld .sg.pick:hover circle{stroke:var(--Sky)}
-.cld .sg.right circle{stroke:#2e7d5b;stroke-width:6}.cld .sg.wrong circle{stroke:#b3452c;stroke-width:6}
+.cld .sg.right circle{stroke:#355354;stroke-width:6}.cld .sg.wrong circle{stroke:#C88B4B;stroke-width:6}
 .seq .s{opacity:0}
 .slide.visible .seq .s{animation:lkin .9s var(--ease) forwards;animation-delay:calc(var(--i) * .55s + .5s)}
 @keyframes lkin{to{opacity:1}}
@@ -111,7 +111,7 @@
 .ref .nfig>svg{width:100%;height:100%;display:block}
 .ref .hs b{font:800 32px/1 var(--display)}
 
-.ref .row .ic.done{background:#2e7d5b}
+.ref .row .ic.done{background:#355354}
 .ref .pop .chk{display:block;font:400 30px/1.5 var(--rbody);margin:2px 0}
 .ref .pop .chk input{width:26px;height:26px;margin-right:12px;accent-color:#355354;vertical-align:-4px}
 .ref .pop .two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:8px 0 10px}
@@ -288,8 +288,8 @@
 <g fill="none" stroke="#1E2829" stroke-width="5" marker-end="url(#sh-ar)"><path d="M340 110 H 520"/><path d="M340 205 H 520"/></g>
 <g font-family="var(--rbody)" text-anchor="middle" fill="#1E2829">
 <text x="166" y="162" font-size="30" font-weight="700">Step</text>
-<text x="430" y="92" font-size="46" font-weight="700" fill="#2e7d5b">+</text>
-<text x="430" y="252" font-size="46" font-weight="700" fill="#b3452c">−</text>
+<text x="430" y="92" font-size="46" font-weight="700" fill="#355354">+</text>
+<text x="430" y="252" font-size="46" font-weight="700" fill="#C88B4B">−</text>
 <text x="830" y="162" font-size="30" font-weight="700">Choice?</text>
 <text x="1160" y="164" font-size="30" font-weight="700">Start</text>
 <text x="1505" y="162" font-size="30" font-weight="700">Data</text>
@@ -305,7 +305,7 @@
 <text x="1505" y="336">An input or output:</text><text x="1505" y="372">data or information</text>
 </g>
 <rect x="46" y="420" width="1568" height="80" rx="10" fill="#F5F7F6" stroke="none"/>
-<text x="830" y="470" text-anchor="middle" font-family="var(--rbody)" font-size="30" fill="#1E2829"><tspan font-weight="700" fill="#2e7d5b">+</tspan> both things move the same way (more A, more B).   <tspan font-weight="700" fill="#b3452c">−</tspan> they move opposite ways (more A, less B).</text>
+<text x="830" y="470" text-anchor="middle" font-family="var(--rbody)" font-size="30" fill="#1E2829"><tspan font-weight="700" fill="#355354">+</tspan> both things move the same way (more A, more B).   <tspan font-weight="700" fill="#C88B4B">−</tspan> they move opposite ways (more A, less B).</text>
 </svg></div>
   </div>
   <div class="bar"><span>Use<b>5 shapes</b></span><span class="src">Arrows need a + or − label.</span></div>

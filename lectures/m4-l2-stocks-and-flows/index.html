@@ -31,8 +31,8 @@
 .q button{font:400 20px var(--body);border:2px solid var(--paper-2);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 18px;cursor:pointer}
 .q button:hover{border-color:var(--Sky)}
 .q button.on{border-color:var(--Blue);background:rgba(66,168,191,.16)}
-.q.done button.right{border-color:#2e7d5b;background:#2e7d5b;color:#fff}
-.q.done button.on.wrong{border-color:#b3452c;background:rgba(179,69,44,.12)}
+.q.done button.right{border-color:#355354;background:#355354;color:#fff}
+.q.done button.on.wrong{border-color:#C88B4B;background:rgba(179,69,44,.12)}
 .q .why{display:none;font-size:18px;color:var(--mute);margin-top:8px}
 .q.done .why{display:block}
 .fill .quiz{flex:1;grid-auto-rows:1fr;gap:0 48px}
@@ -110,18 +110,18 @@
 /* causal loop diagrams */
 .cld{width:100%;height:auto;display:block;overflow:visible}
 .cld .node rect{fill:var(--card);stroke:var(--Blue);stroke-width:3}
-.cld .node.hum rect{stroke:#b3452c}
+.cld .node.hum rect{stroke:#C88B4B}
 .cld .node.act rect{stroke:var(--Green);stroke-width:4}
 .cld .node text{font:700 23px var(--body);fill:var(--ink);text-anchor:middle}
 .cld .lk path{fill:none;stroke:#586869;stroke-width:4}
 .cld .sg circle{stroke:var(--paper);stroke-width:3}
 .cld .sg text{font:700 26px var(--body);fill:#fff;text-anchor:middle}
-.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#b3452c}
+.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#C88B4B}
 .cld .sg.q circle{fill:var(--golden)}.cld .sg.q text{fill:var(--ink)}
 .cld .loop circle{fill:none;stroke-width:4}
 .cld .loop text{font:800 40px var(--display);text-anchor:middle}
-.cld .loop.R circle{stroke:#b3452c}.cld .loop.R text{fill:#b3452c}
-.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#2e7d5b}
+.cld .loop.R circle{stroke:#C88B4B}.cld .loop.R text{fill:#C88B4B}
+.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#355354}
 .cld .loop .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .cld .s{transition:opacity .6s var(--ease)}
@@ -130,7 +130,7 @@
 .cld .s.off path.draw{stroke-dashoffset:1}
 .cld .sg.pick{cursor:pointer}
 .cld .sg.pick:hover circle{stroke:var(--Sky)}
-.cld .sg.right circle{stroke:#2e7d5b;stroke-width:6}.cld .sg.wrong circle{stroke:#b3452c;stroke-width:6}
+.cld .sg.right circle{stroke:#355354;stroke-width:6}.cld .sg.wrong circle{stroke:#C88B4B;stroke-width:6}
 .seq .s{opacity:0}
 .slide.visible .seq .s{animation:lkin .9s var(--ease) forwards;animation-delay:calc(var(--i) * .55s + .5s)}
 @keyframes lkin{to{opacity:1}}
@@ -164,10 +164,10 @@
 .ssd .nl{font:700 24px var(--body);fill:var(--ink)}
 .ssd .ml{font:700 19px var(--body);letter-spacing:.12em;text-transform:uppercase;fill:var(--deep)}
 .ssd .bl{font:800 40px var(--display)}
-.ssd .sg{font:700 40px var(--body)}.ssd .sg.p{fill:var(--Blue)}.ssd .sg.n{fill:#b3452c}
-.ssd .lk{fill:none;stroke-width:5}.ssd .lk.r{stroke:#b3452c}.ssd .lk.b{stroke:#2e7d5b}
+.ssd .sg{font:700 40px var(--body)}.ssd .sg.p{fill:var(--Blue)}.ssd .sg.n{fill:#C88B4B}
+.ssd .lk{fill:none;stroke-width:5}.ssd .lk.r{stroke:#C88B4B}.ssd .lk.b{stroke:#355354}
 .ssd .fluid{fill:none;stroke-width:8;stroke-linecap:round}
-.ssd .fluid.in{stroke:#2e7d5b}.ssd .fluid.out{stroke:#c76f1e}
+.ssd .fluid.in{stroke:#355354}.ssd .fluid.out{stroke:#C88B4B}
 .ssd .b,.ssd-cards .b{transition:opacity .4s var(--ease)}
 .ssd .b.off,.ssd-cards .b.off{opacity:0}
 .ssd .draw{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset .9s var(--ease)}
@@ -185,10 +185,10 @@
 .sc{background:var(--card);border:2px solid var(--paper-2);border-left:8px solid var(--Sky);border-radius:14px;padding:12px 18px;font-size:21px;line-height:1.38}
 .sc b{display:block;font:700 16px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--Blue);margin-bottom:3px}
 .sc.wide{grid-column:1 / -1}
-.sc.flow{border-left-color:#2e7d5b}.sc.flow b{color:#2e7d5b}
-.sc.note{border-left-color:var(--golden);background:#fdf6df}.sc.note b{color:#8a6a14}
-.sc.r{border-left-color:#b3452c}.sc.r b{color:#b3452c}
-.sc.bal{border-left-color:var(--Green)}.sc.bal b{color:#2e7d5b}
+.sc.flow{border-left-color:#355354}.sc.flow b{color:#355354}
+.sc.note{border-left-color:var(--golden);background:#fdf6df}.sc.note b{color:#355354}
+.sc.r{border-left-color:#C88B4B}.sc.r b{color:#C88B4B}
+.sc.bal{border-left-color:var(--Green)}.sc.bal b{color:#355354}
 .ssd-foot{display:flex;gap:14px;align-items:center;margin-top:16px}
 .ssd-cap{flex:1;font-size:24px;line-height:1.35;color:var(--ink)}
 .ssd-cap b{color:var(--Blue)}
@@ -201,7 +201,7 @@
 .chg-slide .chg{margin:6px 0 4px}
 .chg .fog{animation:fog 9s ease-in-out infinite alternate}
 @keyframes fog{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
-.chg .qm{font:800 54px var(--display);fill:#b88a14;text-anchor:middle;animation:qm 2.4s ease-in-out infinite}
+.chg .qm{font:800 54px var(--display);fill:#C88B4B;text-anchor:middle;animation:qm 2.4s ease-in-out infinite}
 @keyframes qm{0%,100%{opacity:.25}50%{opacity:1}}
 .slide.visible .chg .ball.wob{animation:wob 4s ease-in-out infinite}
 @keyframes wob{0%,100%{offset-distance:0%}50%{offset-distance:38%}}
@@ -235,7 +235,7 @@
 .chart{width:100%;height:auto;background:var(--card);border:2px solid var(--paper-2);border-radius:14px}
 .chart text{font:400 15px var(--body);fill:var(--mute)}
 .tubmsg{font-size:22px;line-height:1.4;min-height:62px}
-.tubmsg.win{color:#2e7d5b}.tubmsg.lose{color:#b3452c}
+.tubmsg.win{color:#355354}.tubmsg.lose{color:#C88B4B}
 .go-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .go-row .btn{font-size:22px;padding:12px 24px}
 .go-row select{font:400 20px var(--body);padding:10px 12px;border:2px solid var(--paper-2);border-radius:10px;background:var(--card);color:var(--ink)}
@@ -271,9 +271,9 @@
 .cyc .fl path{fill:none;stroke:#9fbfc6;stroke-width:5}
 .cyc .fl.h path{stroke:#e2a191;stroke-dasharray:12 8}
 .cyc .fl circle{fill:var(--Blue)}
-.cyc .fl.h circle{fill:#b3452c}
+.cyc .fl.h circle{fill:#C88B4B}
 .cyc .fl text{font:700 20px var(--body);fill:var(--mute);text-anchor:middle;paint-order:stroke;stroke:var(--paper);stroke-width:6px}
-.cyc .fl.h text{fill:#b3452c}
+.cyc .fl.h text{fill:#C88B4B}
 .cyc-note{font-size:23px;line-height:1.42;min-height:100px}
 .steps{font-size:25px;line-height:1.4;color:var(--ink);margin:0 0 18px}
 /* video */
@@ -357,7 +357,7 @@
     <div class="grid g2 sys reveal d3" style="gap:40px">
       <div>
         <svg viewBox="0 0 760 400" role="img" aria-label="Open system: energy and matter both flow in from the left and out to the right, across the boundary of a river ecosystem">
-          <rect x="190" y="70" width="380" height="270" rx="30" fill="#e8f3f2" stroke="#5F8B8C" stroke-width="5" stroke-dasharray="16 10"/>
+          <rect x="190" y="70" width="380" height="270" rx="30" fill="#ECF2F2" stroke="#5F8B8C" stroke-width="5" stroke-dasharray="16 10"/>
           <text class="sm" x="380" y="110" text-anchor="middle">Boundary</text>
           <text class="lbl" x="380" y="215" text-anchor="middle">A river</text>
           <text class="note" x="380" y="250" text-anchor="middle">ecosystem</text>
@@ -377,7 +377,7 @@
       </div>
       <div>
         <svg viewBox="0 0 760 400" role="img" aria-label="Closed system: sunlight comes in and heat goes out, but matter circles inside the boundary of planet Earth and never leaves">
-          <circle cx="380" cy="205" r="150" fill="#e8f3f2" stroke="#5F8B8C" stroke-width="5" stroke-dasharray="16 10"/>
+          <circle cx="380" cy="205" r="150" fill="#ECF2F2" stroke="#5F8B8C" stroke-width="5" stroke-dasharray="16 10"/>
           <text class="lbl" x="380" y="200" text-anchor="middle">Planet Earth</text>
           <text class="note" x="380" y="236" text-anchor="middle">same atoms, reused</text>
           <g stroke="#F6EADC" stroke-width="9" stroke-linecap="round"><path class="flowdash" d="M40 90 L225 160"/><path class="flowdash" d="M535 160 L720 90"/></g>
@@ -424,7 +424,7 @@
     <h2 class="reveal d2" style="font-size:66px;margin-bottom:20px">Energy <em>flows</em> through, matter <em>cycles</em> around</h2>
     <div class="nat" style="flex:1">
       <div class="side reveal d3">
-        <div class="k" style="color:#b88a14">Earth is an open system for energy</div>
+        <div class="k" style="color:#C88B4B">Earth is an open system for energy</div>
         <div class="card gold"><h3>Photosynthesis</h3><p>The engine for life. Plants capture sunlight and clean the air of CO₂.</p></div>
         <div class="card blue"><h3>Slow geological cycles</h3><p>Volcanic eruptions and weathering release elements from rock.</p></div>
       </div>
@@ -432,7 +432,7 @@
         <defs>
           <radialGradient id="globe" cx=".38" cy=".35" r=".7"><stop offset="0" stop-color="#9fd3df"/><stop offset=".6" stop-color="#84A7A8"/><stop offset="1" stop-color="#355354"/></radialGradient>
           <marker id="ra" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5F8B8C"/></marker>
-          <marker id="rr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#b3452c"/></marker>
+          <marker id="rr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#C88B4B"/></marker>
         </defs>
         <circle cx="450" cy="380" r="240" fill="none" stroke="#5F8B8C" stroke-width="18" class="ring" opacity=".9"/>
         <path id="ringpath" d="M450 140 a240 240 0 1 1 -0.1 0" fill="none"/>
@@ -449,17 +449,17 @@
         <rect x="350" y="596" width="200" height="52" rx="26" fill="#FFFFFF" stroke="#ECF2F2" stroke-width="2"/><text x="450" y="631" text-anchor="middle" style="font:800 30px var(--display)">Geosphere</text>
         <rect x="112" y="354" width="200" height="52" rx="26" fill="#FFFFFF" stroke="#ECF2F2" stroke-width="2"/><text x="212" y="389" text-anchor="middle" style="font:800 30px var(--display)">Plants</text>
         <rect x="588" y="354" width="200" height="52" rx="26" fill="#FFFFFF" stroke="#ECF2F2" stroke-width="2"/><text x="688" y="389" text-anchor="middle" style="font:800 30px var(--display)">Animals</text>
-        <path d="M250 680 Q450 760 650 680" fill="none" stroke="#b3452c" stroke-width="7" marker-end="url(#rr)" marker-start="url(#rr)"/>
-        <text x="450" y="712" text-anchor="middle" style="font:700 19px var(--body);fill:#b3452c">slow geological cycles</text>
+        <path d="M250 680 Q450 760 650 680" fill="none" stroke="#C88B4B" stroke-width="7" marker-end="url(#rr)" marker-start="url(#rr)"/>
+        <text x="450" y="712" text-anchor="middle" style="font:700 19px var(--body);fill:#C88B4B">slow geological cycles</text>
         <circle cx="110" cy="110" r="58" fill="#F6EADC"/><circle cx="110" cy="110" r="42" fill="#f5dc8a"/>
         <g stroke="#e0b52e" stroke-width="7" stroke-linecap="round">
           <path class="ray" d="M180 160 l50 50"/><path class="ray" d="M150 190 l50 50" style="animation-delay:.6s"/><path class="ray" d="M200 130 l50 50" style="animation-delay:1.2s"/>
         </g>
-        <text x="40" y="40" style="font:700 19px var(--body);fill:#b88a14">SUNLIGHT IN</text>
-        <g stroke="#b3452c" stroke-width="5" fill="none" stroke-linecap="round">
+        <text x="40" y="40" style="font:700 19px var(--body);fill:#C88B4B">SUNLIGHT IN</text>
+        <g stroke="#C88B4B" stroke-width="5" fill="none" stroke-linecap="round">
           <path class="heat" d="M690 150 q10 -12 0 -24 t0 -24 t0 -24"/><path class="heat" d="M720 160 q10 -12 0 -24 t0 -24 t0 -24" style="animation-delay:.8s"/><path class="heat" d="M750 170 q10 -12 0 -24 t0 -24 t0 -24" style="animation-delay:1.6s"/>
         </g>
-        <text x="700" y="40" style="font:700 19px var(--body);fill:#b3452c">HEAT OUT</text>
+        <text x="700" y="40" style="font:700 19px var(--body);fill:#C88B4B">HEAT OUT</text>
       </svg>
       <div class="side reveal d4">
         <div class="k">Earth is a closed system for matter</div>
@@ -548,10 +548,10 @@
         <svg class="tub" viewBox="0 0 760 600" role="img" aria-label="A bathtub with a faucet and a drain; the water level shows the stock">
           <defs>
             <clipPath id="tubclip"><path d="M120 150 H640 V420 Q640 470 590 470 H170 Q120 470 120 420 Z"/></clipPath>
-            <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#3b97ae"/></linearGradient>
+            <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#5F8B8C"/></linearGradient>
           </defs>
-          <rect x="80" y="30" width="250" height="34" rx="12" fill="#9aa8ad"/>
-          <rect x="296" y="52" width="34" height="64" rx="8" fill="#9aa8ad"/>
+          <rect x="80" y="30" width="250" height="34" rx="12" fill="#ACC4C5"/>
+          <rect x="296" y="52" width="34" height="64" rx="8" fill="#ACC4C5"/>
           <rect x="150" y="12" width="60" height="22" rx="6" fill="#6f7f85"/>
           <text x="90" y="100">Inflow</text>
           <rect id="stream" x="306" y="116" width="14" height="330" fill="#ACC4C5" opacity=".9"/>
@@ -560,12 +560,12 @@
             <rect x="110" y="200" width="540" height="87" fill="#5F8B8C" opacity=".22"/>
             <rect id="water" x="110" y="460" width="540" height="20" fill="url(#wg)"/>
           </g>
-          <path d="M120 150 H640 V420 Q640 470 590 470 H170 Q120 470 120 420 Z" fill="none" stroke="#c7d3d6" stroke-width="10"/>
-          <path d="M100 150 H660" stroke="#b3452c" stroke-width="4" stroke-dasharray="10 8"/>
-          <text x="560" y="140" style="fill:#b3452c">Overflow</text>
+          <path d="M120 150 H640 V420 Q640 470 590 470 H170 Q120 470 120 420 Z" fill="none" stroke="#ACC4C5" stroke-width="10"/>
+          <path d="M100 150 H660" stroke="#C88B4B" stroke-width="4" stroke-dasharray="10 8"/>
+          <text x="560" y="140" style="fill:#C88B4B">Overflow</text>
           <line x1="650" y1="200" x2="700" y2="200" stroke="#5F8B8C" stroke-width="3"/><line x1="650" y1="287" x2="700" y2="287" stroke="#5F8B8C" stroke-width="3"/>
-          <text x="666" y="250" style="fill:#2e7d5b">Goal</text>
-          <rect x="360" y="470" width="40" height="40" fill="#9aa8ad"/>
+          <text x="666" y="250" style="fill:#355354">Goal</text>
+          <rect x="360" y="470" width="40" height="40" fill="#ACC4C5"/>
           <rect id="drip" x="372" y="510" width="16" height="70" fill="#ACC4C5"/>
           <text x="420" y="560">Outflow</text>
           <text id="stock-l" x="380" y="440" text-anchor="middle" style="fill:#355354;font-size:26px">Stock</text>
@@ -608,17 +608,17 @@
     <h2 class="reveal d2" style="font-size:70px">Feedback loops <em>amplify</em> or <em>dampen</em> change</h2>
     <div class="grid g2 reveal d3" style="gap:50px;flex:1">
       <div>
-        <h3 style="color:#b3452c">Positive feedback · reinforcing</h3>
+        <h3 style="color:#C88B4B">Positive feedback · reinforcing</h3>
         <p class="small">A change causes <b>more of the same change</b>. It speeds up and pushes the system away from balance.</p>
         <svg class="cld seq" id="cld-r" viewBox="0 0 760 470" role="img" aria-label="Reinforcing loop: warmer temperature melts Arctic ice, which exposes dark ocean, which absorbs more heat, which warms temperature further"></svg>
       </div>
       <div>
-        <h3 style="color:#2e7d5b">Negative feedback · balancing</h3>
+        <h3 style="color:#355354">Negative feedback · balancing</h3>
         <p class="small">A change triggers a response that <b>pulls the system back</b> toward balance. It dampens change.</p>
         <svg class="cld seq" id="cld-b" viewBox="0 0 760 470" role="img" aria-label="Balancing loop: more elk feed more wolves; more wolves mean fewer elk"></svg>
       </div>
     </div>
-    <div class="signs reveal d4"><span><i style="background:var(--Blue)">+</i>Same direction: more leads to more, less to less</span><span><i style="background:#b3452c">−</i>Opposite direction: more leads to less</span><span>Count the − links: an <b>even</b> number makes a reinforcing loop, an <b>odd</b> number a balancing loop.</span></div>
+    <div class="signs reveal d4"><span><i style="background:var(--Blue)">+</i>Same direction: more leads to more, less to less</span><span><i style="background:#C88B4B">−</i>Opposite direction: more leads to less</span><span>Count the − links: an <b>even</b> number makes a reinforcing loop, an <b>odd</b> number a balancing loop.</span></div>
   </div>
 </section>
 
@@ -630,12 +630,12 @@
     <h2 class="reveal d2" style="font-size:66px;margin-bottom:10px">Two diagrams, <em>one system</em></h2>
     <svg class="ssd reveal d3" id="ssd" viewBox="0 0 1760 500" role="img" aria-label="Building a stock-and-flow diagram and a causal loop diagram of a population, step by step">
       <defs>
-        <linearGradient id="ssd-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#3b97ae"/></linearGradient>
-        <marker id="ssd-r" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#b3452c"/></marker>
-        <marker id="ssd-b" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2e7d5b"/></marker>
+        <linearGradient id="ssd-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#5F8B8C"/></linearGradient>
+        <marker id="ssd-r" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#C88B4B"/></marker>
+        <marker id="ssd-b" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#355354"/></marker>
         <clipPath id="ssd-tank"><rect x="344" y="164" width="192" height="142" rx="12"/></clipPath>
       </defs>
-      <line x1="880" y1="20" x2="880" y2="490" stroke="#c7d3d6" stroke-width="3" stroke-dasharray="4 12"/>
+      <line x1="880" y1="20" x2="880" y2="490" stroke="#ACC4C5" stroke-width="3" stroke-dasharray="4 12"/>
       <text class="ph" x="440" y="34">Stock-and-flow diagram</text><text class="ps" x="440" y="68">shows how much changes over time</text>
       <text class="ph" x="1320" y="34">Causal loop diagram</text><text class="ps" x="1320" y="68">shows why it changes</text>
       <!-- 1 the stock -->
@@ -644,7 +644,7 @@
       <!-- 2 the inflow, and the stock fills -->
       <g class="b" data-b="2">
         <g clip-path="url(#ssd-tank)"><g class="water"><rect x="344" y="226" width="192" height="80" fill="url(#ssd-w)"/><path d="M344 228 q48 -8 96 0 q48 8 96 0" fill="none" stroke="#d6f1f7" stroke-width="3"/></g></g>
-        <path class="pop" d="M108 245 q0 -24 24 -24 q8 -20 32 -13 q20 -9 30 11 q22 2 18 26 z" fill="#e3ebed" stroke="#9aa8ad" stroke-width="2"/>
+        <path class="pop" d="M108 245 q0 -24 24 -24 q8 -20 32 -13 q20 -9 30 11 q22 2 18 26 z" fill="#ECF2F2" stroke="#ACC4C5" stroke-width="2"/>
         <path d="M210 235 H335" stroke="#5F8B8C" stroke-width="16" stroke-linecap="round" opacity=".3"/>
         <path class="fluid in draw" pathLength="1" d="M210 235 H335"/>
         <path class="pop" d="M262 222 L282 248 L282 222 L262 248 Z" fill="#FFFFFF" stroke="#355354" stroke-width="3"/>
@@ -655,23 +655,23 @@
         <path class="fluid out draw" pathLength="1" d="M545 235 H670"/>
         <path class="pop" d="M598 222 L618 248 L618 222 L598 248 Z" fill="#FFFFFF" stroke="#355354" stroke-width="3"/>
         <text class="pop fl" x="608" y="200">Deaths</text>
-        <path class="pop" d="M668 245 q0 -24 24 -24 q8 -20 32 -13 q20 -9 30 11 q22 2 18 26 z" fill="#e3ebed" stroke="#9aa8ad" stroke-width="2"/></g>
+        <path class="pop" d="M668 245 q0 -24 24 -24 q8 -20 32 -13 q20 -9 30 11 q22 2 18 26 z" fill="#ECF2F2" stroke="#ACC4C5" stroke-width="2"/></g>
       <!-- 4 the population node -->
       <g class="b" data-b="4"><g class="pop"><circle cx="1060" cy="270" r="68" fill="#FFFFFF" stroke="#355354" stroke-width="5"/><text class="nl" x="1060" y="278">Population</text></g></g>
       <!-- 5 reinforcing loop -->
       <g class="b" data-b="5">
-        <g class="pop"><circle cx="1460" cy="157" r="56" fill="#FFFFFF" stroke="#b3452c" stroke-width="5"/><text class="nl" x="1460" y="165">Births</text></g>
+        <g class="pop"><circle cx="1460" cy="157" r="56" fill="#FFFFFF" stroke="#C88B4B" stroke-width="5"/><text class="nl" x="1460" y="165">Births</text></g>
         <path class="lk r draw" pathLength="1" d="M1126 252 Q1237 115 1398 162" marker-end="url(#ssd-r)"/>
         <path class="lk r draw" pathLength="1" d="M1416 195 Q1280 328 1126 300" marker-end="url(#ssd-r)"/>
         <text class="sg p pop" x="1352" y="138">+</text><text class="sg p pop" x="1168" y="330">+</text>
-        <g class="badge"><circle cx="1266" cy="226" r="32" fill="rgba(179,69,44,.12)" stroke="#b3452c" stroke-width="4"/><text class="bl" x="1266" y="240" fill="#b3452c">R</text></g></g>
+        <g class="badge"><circle cx="1266" cy="226" r="32" fill="rgba(179,69,44,.12)" stroke="#C88B4B" stroke-width="4"/><text class="bl" x="1266" y="240" fill="#C88B4B">R</text></g></g>
       <!-- 6 balancing loop -->
       <g class="b" data-b="6">
-        <g class="pop"><circle cx="1460" cy="400" r="56" fill="#FFFFFF" stroke="#2e7d5b" stroke-width="5"/><text class="nl" x="1460" y="408">Deaths</text></g>
+        <g class="pop"><circle cx="1460" cy="400" r="56" fill="#FFFFFF" stroke="#355354" stroke-width="5"/><text class="nl" x="1460" y="408">Deaths</text></g>
         <path class="lk b draw" pathLength="1" d="M1128 284 Q1300 300 1404 382" marker-end="url(#ssd-b)"/>
         <path class="lk b draw" pathLength="1" d="M1408 428 Q1230 470 1098 330" marker-end="url(#ssd-b)"/>
         <text class="sg p pop" x="1330" y="322">+</text><text class="sg n pop" x="1140" y="404">−</text>
-        <g class="badge"><circle cx="1262" cy="368" r="32" fill="rgba(117,162,159,.16)" stroke="#2e7d5b" stroke-width="4"/><text class="bl" x="1262" y="382" fill="#2e7d5b">B</text></g></g>
+        <g class="badge"><circle cx="1262" cy="368" r="32" fill="rgba(117,162,159,.16)" stroke="#355354" stroke-width="4"/><text class="bl" x="1262" y="382" fill="#355354">B</text></g></g>
       <!-- 7 one system -->
       <g class="b" data-b="7"><g class="pop"><circle cx="880" cy="270" r="62" fill="#F6EADC" stroke="#FFFFFF" stroke-width="6"/><text class="ml" x="880" y="264">One</text><text class="ml" x="880" y="290">system</text></g></g>
     </svg>
@@ -727,10 +727,10 @@
       <div class="card accent two">
         <span class="tag">Threshold</span>
         <svg class="chg" viewBox="0 0 760 330" role="img" aria-label="A ball resting in one valley is pushed to the edge, crosses the threshold and rolls into a new valley">
-          <path d="M20 150 C 120 300, 250 300, 330 130 C 360 70, 400 70, 430 130 C 510 300, 640 300, 740 150 L740 330 L20 330 Z" fill="#e8f3f2"/>
+          <path d="M20 150 C 120 300, 250 300, 330 130 C 360 70, 400 70, 430 130 C 510 300, 640 300, 740 150 L740 330 L20 330 Z" fill="#ECF2F2"/>
           <path d="M20 150 C 120 300, 250 300, 330 130 C 360 70, 400 70, 430 130 C 510 300, 640 300, 740 150" fill="none" stroke="#5F8B8C" stroke-width="6"/>
-          <line x1="380" y1="48" x2="380" y2="320" stroke="#b3452c" stroke-width="3" stroke-dasharray="10 8"/>
-          <text x="380" y="34" class="lb" style="fill:#b3452c">THE EDGE</text>
+          <line x1="380" y1="48" x2="380" y2="320" stroke="#C88B4B" stroke-width="3" stroke-dasharray="10 8"/>
+          <text x="380" y="34" class="lb" style="fill:#C88B4B">THE EDGE</text>
           <text x="180" y="314" class="lb">THIS STATE</text><text x="585" y="314" class="lb">NEW STATE</text>
           <circle class="ball" r="26" fill="#355354"/>
         </svg>
@@ -740,14 +740,14 @@
       <div class="card gold two">
         <span class="tag">Tipping point</span>
         <svg class="chg" viewBox="0 0 760 330" role="img" aria-label="The same ridge hidden in fog: nobody can see exactly where the edge is">
-          <path d="M20 150 C 120 300, 250 300, 330 130 C 360 70, 400 70, 430 130 C 510 300, 640 300, 740 150 L740 330 L20 330 Z" fill="#e8f3f2"/>
+          <path d="M20 150 C 120 300, 250 300, 330 130 C 360 70, 400 70, 430 130 C 510 300, 640 300, 740 150 L740 330 L20 330 Z" fill="#ECF2F2"/>
           <path d="M20 150 C 120 300, 250 300, 330 130 C 360 70, 400 70, 430 130 C 510 300, 640 300, 740 150" fill="none" stroke="#5F8B8C" stroke-width="6"/>
           <circle class="ball wob" r="26" fill="#355354"/>
           <g class="fog"><ellipse cx="380" cy="120" rx="200" ry="92" fill="#f4f2ee" opacity=".93"/><ellipse cx="300" cy="150" rx="110" ry="50" fill="#f4f2ee" opacity=".8"/><ellipse cx="470" cy="140" rx="120" ry="54" fill="#f4f2ee" opacity=".8"/></g>
           <text class="qm" x="300" y="120">?</text><text class="qm" x="380" y="88" style="animation-delay:.6s">?</text><text class="qm" x="460" y="124" style="animation-delay:1.2s">?</text>
           <text x="180" y="314" class="lb">THIS STATE</text><text x="585" y="314" class="lb">NEW STATE</text>
         </svg>
-        <p class="cap" style="color:#b88a14">Hard to predict</p>
+        <p class="cap" style="color:#C88B4B">Hard to predict</p>
         <p class="def"><b>Tipping points</b> are difficult to predict: complex interactions make the exact threshold <b>uncertain</b>.</p>
       </div>
       <div class="card green two">
@@ -756,13 +756,13 @@
           <polygon points="250,300 290,230 330,300" fill="#355354"/>
           <g class="lever">
             <rect x="80" y="216" width="620" height="16" rx="8" fill="#F6EADC"/>
-            <rect x="95" y="120" width="130" height="96" rx="10" fill="#b3452c"/><text x="160" y="178" class="wt">LARGE</text>
+            <rect x="95" y="120" width="130" height="96" rx="10" fill="#C88B4B"/><text x="160" y="178" class="wt">LARGE</text>
             <circle cx="660" cy="196" r="20" fill="#355354"/><text x="610" y="160" class="lb">SMALL</text>
           </g>
           <path class="push" d="M660 60 V130" stroke="#355354" stroke-width="6" marker-end="url(#chg-a)"/>
           <defs><marker id="chg-a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 10 5 0 10z" fill="#355354"/></marker></defs>
         </svg>
-        <p class="cap" style="color:#2e7d5b">Small change, big effect</p>
+        <p class="cap" style="color:#355354">Small change, big effect</p>
         <p class="def">A <b>leverage point</b> is a place in a system where a <b>small change</b> can produce <b>large effects</b>, like national energy-efficiency standards.</p>
       </div>
     </div>
@@ -911,7 +911,7 @@
         <figure class="fig plain"><img id="cyc-img" src="img/nitrogen-cycle.jpg" alt=""></figure>
         <p class="credit" id="cyc-credit"></p>
         <p class="cyc-note" id="cyc-note" style="margin-top:12px"></p>
-        <div class="legend"><span><i style="background:var(--Blue)"></i>Natural flow</span><span><i style="background:#b3452c"></i>Flow people added or sped up</span></div>
+        <div class="legend"><span><i style="background:var(--Blue)"></i>Natural flow</span><span><i style="background:#C88B4B"></i>Flow people added or sped up</span></div>
       </div>
     </div>
   </div>
@@ -1083,7 +1083,7 @@ $('[data-tubs]').innerHTML = TUBS.map(([dir, a, b, h, p]) => `<div class="mini">
     <defs><clipPath id="mc-${dir || 'eq'}"><rect x="60" y="30" width="180" height="110" rx="14"/></clipPath></defs>
     <path class="flowdash" d="M20 12 H95 V60" fill="none" stroke="#84A7A8" stroke-width="${a}"/>
     <g clip-path="url(#mc-${dir || 'eq'})"><rect x="60" y="30" width="180" height="110" fill="#f4f8f8"/><rect class="w ${dir}" x="60" y="${dir ? 60 : 75}" width="180" height="${dir ? 120 : 110}" fill="#ACC4C5"/></g>
-    <rect x="60" y="30" width="180" height="110" rx="14" fill="none" stroke="#c7d3d6" stroke-width="6"/>
+    <rect x="60" y="30" width="180" height="110" rx="14" fill="none" stroke="#ACC4C5" stroke-width="6"/>
     <path class="flowdash" d="M150 140 V160 H285" fill="none" stroke="#84A7A8" stroke-width="${b}"/>
   </svg><h4>${h}</h4><p>${p}</p></div>`).join('');
 
@@ -1341,7 +1341,7 @@ function drawTub() {
   /* chart: last 60 s of the stock, with the goal band */
   const pts = tub.hist.map(([t, s]) => `${(40 + (t - Math.max(0, tub.t - 60)) / 60 * 590).toFixed(1)},${(195 - s / CAP * 180).toFixed(1)}`).join(' ');
   $('#chart').innerHTML = `<rect x="40" y="${195 - HI / CAP * 180}" width="590" height="${(HI - LO) / CAP * 180}" fill="#5F8B8C" opacity=".2"/>`
-    + `<line x1="40" y1="15" x2="630" y2="15" stroke="#b3452c" stroke-dasharray="6 6"/><line x1="40" y1="195" x2="630" y2="195" stroke="#c7d3d6"/>`
+    + `<line x1="40" y1="15" x2="630" y2="15" stroke="#C88B4B" stroke-dasharray="6 6"/><line x1="40" y1="195" x2="630" y2="195" stroke="#ACC4C5"/>`
     + `<text x="4" y="20">100</text><text x="14" y="199">0</text><text x="560" y="208">last 60 s</text><text x="46" y="32">Stock (L)</text>`
     + `<polyline points="${pts}" fill="none" stroke="#355354" stroke-width="4" stroke-linejoin="round"/>`;
 }

@@ -10,7 +10,7 @@
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === LECTURE-ONLY STYLES === */
-:root{--birth:#355354;--death:#c0462a;--pop:#5f8f8b;--ok:#2e7d5b;--bad:#b3452c}
+:root{--birth:#355354;--death:#C88B4B;--pop:#5F8B8C;--ok:#355354;--bad:#C88B4B}
 .tagline{position:absolute;left:740px;top:520px;width:1080px;font:italic 400 40px/1.3 var(--body);color:var(--mute)}
 .title-terms{top:640px}
 h2.tight{font-size:66px;margin:10px 0 24px}
@@ -21,7 +21,7 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .signin .field{width:560px}
 .privacy{font-size:22px;color:var(--mute);margin-top:10px;max-width:1300px}
 /* locked slides: the practice and the game open after check-in */
-.lock{position:absolute;inset:0;z-index:5;display:none;align-items:center;justify-content:center;background:rgba(246,242,233,.94)}
+.lock{position:absolute;inset:0;z-index:5;display:none;align-items:center;justify-content:center;background:rgba(245,247,246,.94)}
 .slide.locked .lock{display:flex}
 .lock .box{background:var(--card);border:2px solid var(--paper-2);border-top:10px solid var(--golden);border-radius:20px;padding:50px 70px;text-align:center;max-width:980px}
 .lock h3{font-size:56px;margin-bottom:16px}
@@ -61,7 +61,7 @@ h2.tight{font-size:66px;margin:10px 0 24px}
 .country dt{color:var(--mute)}.country dd{font-weight:700;text-align:right}
 .country .mission{font-size:19px;border-top:1px solid var(--paper-2);padding-top:10px;margin-top:auto}
 .country .go{font-weight:700;color:var(--Blue)}
-.s1{background:#6b5a3a}.s2{background:#c0462a}.s3{background:#C88B4B}.s4{background:#2e7d5b}.s5{background:#355354}
+.s1{background:#6b5a3a}.s2{background:#C88B4B}.s3{background:#C88B4B}.s4{background:#355354}.s5{background:#355354}
 .how{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
 .how div{background:var(--Blue);color:var(--paper);border-radius:16px;padding:18px 24px;font-size:22px;line-height:1.38}
 .how b{color:var(--golden);font:800 28px var(--display);display:block}
@@ -556,9 +556,9 @@ function stageOf(cbr, cdr) {
   // natural increase: the gap while births exceed deaths
   s += `<path d="${path(bp)}${path(dp.slice().reverse()).replace('M', 'L')}Z" fill="rgba(10,120,173,.12)"/>`;
   s += `<path d="${path(bp)}" fill="none" stroke="#355354" stroke-width="4"/>`;
-  s += `<path d="${path(dp)}" fill="none" stroke="#c0462a" stroke-width="4"/>`;
+  s += `<path d="${path(dp)}" fill="none" stroke="#C88B4B" stroke-width="4"/>`;
   s += txt(X(0.24), Y(41) - 4, 'Birth rate', { size: 22, fill: '#1E2829', weight: 700 }) + `<circle cx="${X(0.24) - 14}" cy="${Y(41) - 11}" r="7" fill="#355354"/>`;
-  s += txt(X(0.35), Y(10), 'Death rate', { size: 22, fill: '#1E2829', weight: 700 }) + `<circle cx="${X(0.35) - 14}" cy="${Y(10) - 7}" r="7" fill="#c0462a"/>`;
+  s += txt(X(0.35), Y(10), 'Death rate', { size: 22, fill: '#1E2829', weight: 700 }) + `<circle cx="${X(0.35) - 14}" cy="${Y(10) - 7}" r="7" fill="#C88B4B"/>`;
   s += txt(X(0.335), Y(29), 'The gap =', { size: 22, fill: '#355354', weight: 700, anchor: 'middle' }) + txt(X(0.335), Y(29) + 28, 'population growth', { size: 22, fill: '#355354', weight: 700, anchor: 'middle' });
   s += txt(X(0.87), Y(15), 'Deaths exceed births', { size: 18, fill: '#1E2829', anchor: 'middle' });
   s += txt(x0 - 50, y0 - 30, 'per 1,000', { size: 16 });
@@ -626,11 +626,11 @@ drawEco('exp');
   gens.forEach(g => { s += txt(X(g), y1 + 24, g * 25, { anchor: 'middle', size: 15 }); });
   s += txt((x0 + x1) / 2, y1 + 48, 'Years', { anchor: 'middle', size: 16 });
   s += `<path d="${path(gens.map(g => [X(g), Y(pop[g])]))}${path(gens.slice().reverse().map(g => [X(g), Y(food[g])])).replace('M', 'L')}Z" fill="rgba(192,70,42,.12)"/>`;
-  s += `<path d="${path(gens.map(g => [X(g), Y(pop[g])]))}" fill="none" stroke="#c0462a" stroke-width="3"/><path d="${path(gens.map(g => [X(g), Y(food[g])]))}" fill="none" stroke="#5f8f8b" stroke-width="3"/>`;
-  gens.forEach(g => { s += `<circle cx="${X(g)}" cy="${Y(pop[g])}" r="6" fill="#c0462a"><title>Population ×${pop[g]}</title></circle><circle cx="${X(g)}" cy="${Y(food[g])}" r="6" fill="#5f8f8b"><title>Food ×${food[g]}</title></circle>`; });
+  s += `<path d="${path(gens.map(g => [X(g), Y(pop[g])]))}" fill="none" stroke="#C88B4B" stroke-width="3"/><path d="${path(gens.map(g => [X(g), Y(food[g])]))}" fill="none" stroke="#5F8B8C" stroke-width="3"/>`;
+  gens.forEach(g => { s += `<circle cx="${X(g)}" cy="${Y(pop[g])}" r="6" fill="#C88B4B"><title>Population ×${pop[g]}</title></circle><circle cx="${X(g)}" cy="${Y(food[g])}" r="6" fill="#5F8B8C"><title>Food ×${food[g]}</title></circle>`; });
   s += txt(X(6) - 10, Y(64) + 26, 'People: 1, 2, 4, 8…', { anchor: 'end', size: 17, fill: '#1E2829', weight: 700 });
   s += txt(X(6) - 10, Y(7) - 12, 'Food: 1, 2, 3, 4…', { anchor: 'end', size: 17, fill: '#1E2829', weight: 700 });
-  s += txt(X(5.7), Y(18), 'shortfall', { anchor: 'end', size: 17, fill: '#c0462a', weight: 700 });
+  s += txt(X(5.7), Y(18), 'shortfall', { anchor: 'end', size: 17, fill: '#C88B4B', weight: 700 });
   $('#malthus-ratio').innerHTML = s;
 
   // the trap: income per person flat for centuries, then the escape after about 1800
@@ -712,8 +712,8 @@ function practice() {
   for (let i = 0; i <= 4; i++) { const v = nice * i / 4; s += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="#ECF2F2"/>` + txt(x0 - 10, Y(v) + 6, v >= 1000 ? `${v / 1000}B` : `${v}M`, { anchor: 'end', size: 17 }); }
   [0, 25, 50, 75, 100].forEach(t => { s += txt(X(t), y1 + 30, `${t} yrs`, { anchor: 'middle', size: 17 }); });
   s += `<line x1="${x0}" x2="${x1}" y1="${Y(10)}" y2="${Y(10)}" stroke="#586869" stroke-dasharray="6 6"/>` + txt(x1, Y(10) - 8, 'start: 10 million', { anchor: 'end', size: 16 });
-  s += `<path d="${path(pop.map((p, t) => [X(t), Y(p)]))}" fill="none" stroke="#5f8f8b" stroke-width="4"/>`;
-  [25, 50, 75, 100].forEach(t => { s += `<circle cx="${X(t)}" cy="${Y(pop[t])}" r="8" fill="#5f8f8b" stroke="#FFFFFF" stroke-width="2"><title>After ${t} years: ${people(pop[t])}</title></circle>`; });
+  s += `<path d="${path(pop.map((p, t) => [X(t), Y(p)]))}" fill="none" stroke="#5F8B8C" stroke-width="4"/>`;
+  [25, 50, 75, 100].forEach(t => { s += `<circle cx="${X(t)}" cy="${Y(pop[t])}" r="8" fill="#5F8B8C" stroke="#FFFFFF" stroke-width="2"><title>After ${t} years: ${people(pop[t])}</title></circle>`; });
   s += txt(x0, y0 - 6, 'Population', { size: 18, fill: '#1E2829', weight: 700 });
   $('#p-chart').innerHTML = s;
   const pct = (b - d) / 10, st = stageOf(b, d);
@@ -924,10 +924,10 @@ function drawDtm() {
       s += `<path d="${path([bp[i - 1], bp[i], dp[i], dp[i - 1]])}Z" fill="${grow ? 'rgba(10,120,173,.13)' : 'rgba(192,70,42,.13)'}"/>`;
     }
   }
-  s += `<path d="${path(bp)}" fill="none" stroke="#355354" stroke-width="3"/><path d="${path(dp)}" fill="none" stroke="#c0462a" stroke-width="3"/>`;
+  s += `<path d="${path(bp)}" fill="none" stroke="#355354" stroke-width="3"/><path d="${path(dp)}" fill="none" stroke="#C88B4B" stroke-width="3"/>`;
   h.forEach((p, i) => {
     s += `<circle cx="${bp[i][0]}" cy="${bp[i][1]}" r="7" fill="#355354" stroke="#FFFFFF" stroke-width="2"><title>${p.year}: ${fmt(p.cbr)} births per 1,000</title></circle>`;
-    s += `<circle cx="${dp[i][0]}" cy="${dp[i][1]}" r="7" fill="#c0462a" stroke="#FFFFFF" stroke-width="2"><title>${p.year}: ${fmt(p.cdr)} deaths per 1,000</title></circle>`;
+    s += `<circle cx="${dp[i][0]}" cy="${dp[i][1]}" r="7" fill="#C88B4B" stroke="#FFFFFF" stroke-width="2"><title>${p.year}: ${fmt(p.cdr)} deaths per 1,000</title></circle>`;
   });
   // direct labels at the newest point: to the right while there is room, else above/below the points
   const last = h.at(-1), lb = Y(last.cbr), ld = Y(last.cdr), bTop = lb <= ld;

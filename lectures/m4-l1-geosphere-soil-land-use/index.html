@@ -85,8 +85,8 @@
 .q button{font:400 20px var(--body);border:2px solid var(--paper-2);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 18px;cursor:pointer}
 .q button:hover{border-color:var(--Sky)}
 .q button.on{border-color:var(--Blue);background:rgba(66,168,191,.16)}
-.q.done button.right{border-color:#2e7d5b;background:#2e7d5b;color:#fff}
-.q.done button.on.wrong{border-color:#b3452c;background:rgba(179,69,44,.12)}
+.q.done button.right{border-color:#355354;background:#355354;color:#fff}
+.q.done button.on.wrong{border-color:#C88B4B;background:rgba(179,69,44,.12)}
 .q .why{display:none;font-size:18px;color:var(--mute);margin-top:8px}
 .q.done .why{display:block}
 /* timelapse exploration */
@@ -147,7 +147,7 @@
 .sph ul{list-style:none;font-size:19px;line-height:1.35}
 .sph li{margin:5px 0;padding-left:16px;position:relative}
 .sph li::before{content:'';position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--Green)}
-.sph.on{border:3px solid #b3452c;background:#fff8f2}
+.sph.on{border:3px solid #C88B4B;background:#fff8f2}
 /* plate boundary flip cards */
 .vocab.three{grid-template-columns:repeat(3,1fr)}
 .vocab.three .vcard{height:220px}
@@ -169,7 +169,7 @@
 .water{display:grid;gap:22px;margin-top:18px}
 .wrow{display:grid;grid-template-columns:260px 1fr 70px;gap:16px;align-items:center;font-size:22px}
 .wrow i{height:40px;border-radius:0 6px 6px 0;background:var(--Sky);display:block;transition:width .3s var(--ease)}
-.wrow.run i{background:#b3452c}
+.wrow.run i{background:#C88B4B}
 .wrow.et i{background:var(--Green)}
 .wrow.deep i{background:var(--Blue)}
 .wrow b{font:800 32px var(--display);text-align:right;font-variant-numeric:tabular-nums}
@@ -190,7 +190,7 @@
 .act.on{border-color:var(--Blue);background:rgba(66,168,191,.14)}
 .act.on .c{background:var(--Blue);color:var(--paper)}
 .act.no{opacity:.42;cursor:not-allowed}
-.act.dud.on{border-color:#b3452c;background:rgba(179,69,44,.08)}
+.act.dud.on{border-color:#C88B4B;background:rgba(179,69,44,.08)}
 .meter{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;margin-top:14px;font-size:19px;color:var(--mute)}
 .meter i{height:12px;border-radius:6px;background:var(--paper-2);overflow:hidden}
 .meter em{display:block;height:100%;background:var(--golden);transition:width .3s var(--ease)}
@@ -208,18 +208,18 @@
 /* causal loop diagrams */
 .cld{width:100%;height:auto;display:block;overflow:visible}
 .cld .node rect{fill:var(--card);stroke:var(--Blue);stroke-width:3}
-.cld .node.hum rect{stroke:#b3452c}
+.cld .node.hum rect{stroke:#C88B4B}
 .cld .node.act rect{stroke:var(--Green);stroke-width:4}
 .cld .node text{font:700 23px var(--body);fill:var(--ink);text-anchor:middle}
 .cld .lk path{fill:none;stroke:#586869;stroke-width:4}
 .cld .sg circle{stroke:var(--paper);stroke-width:3}
 .cld .sg text{font:700 26px var(--body);fill:#fff;text-anchor:middle}
-.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#b3452c}
+.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#C88B4B}
 .cld .sg.q circle{fill:var(--golden)}.cld .sg.q text{fill:var(--ink)}
 .cld .loop circle{fill:none;stroke-width:4}
 .cld .loop text{font:800 40px var(--display);text-anchor:middle}
-.cld .loop.R circle{stroke:#b3452c}.cld .loop.R text{fill:#b3452c}
-.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#2e7d5b}
+.cld .loop.R circle{stroke:#C88B4B}.cld .loop.R text{fill:#C88B4B}
+.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#355354}
 .cld .loop .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .cld .s{transition:opacity .6s var(--ease)}
@@ -228,7 +228,7 @@
 .cld .s.off path.draw{stroke-dashoffset:1}
 .cld .sg.pick{cursor:pointer}
 .cld .sg.pick:hover circle{stroke:var(--Sky)}
-.cld .sg.right circle{stroke:#2e7d5b;stroke-width:6}.cld .sg.wrong circle{stroke:#b3452c;stroke-width:6}
+.cld .sg.right circle{stroke:#355354;stroke-width:6}.cld .sg.wrong circle{stroke:#C88B4B;stroke-width:6}
 #cld-ex-svg .node text{font-size:26px}
 /* exercise answers */
 .ex{display:grid;gap:14px}
@@ -1174,7 +1174,7 @@ function drawSoil() {
   soilNow = { practices: chosen.map(p => p.id), loss, sustainable: loss <= TOLERABLE, topsoilLeft: Math.round(left * 100) };
   $('#soil-v').textContent = loss;
   const cat = $('#soil-cat');
-  const [label, col] = loss <= 2 ? ['Regenerating', '#8cc68c'] : loss <= TOLERABLE ? ['Within tolerable loss', '#F6EADC'] : ['Losing topsoil fast', '#d9604c'];
+  const [label, col] = loss <= 2 ? ['Regenerating', '#ACC4C5'] : loss <= TOLERABLE ? ['Within tolerable loss', '#F6EADC'] : ['Losing topsoil fast', '#C88B4B'];
   cat.textContent = label; cat.style.background = col;
   /* hillside: brown topsoil band thins as 50 years of loss add up */
   const top = 18 + 50 * left;

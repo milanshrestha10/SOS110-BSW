@@ -6,12 +6,12 @@
    LT Pro 47 Light Condensed), gold #C88B4B accent, red #355354 for everything you tap, calm ease-out motion.
    Layout, behaviour and data hooks stay as authored; only colour, type, chrome and motion change.
    =========================================== */
-:root:has(.webapp){--stage-bg:#d9d4c7}
+:root:has(.webapp){--stage-bg:#D4E2E2}
 .webapp{
   --slide-bg:#F5F7F6;--paper:#F5F7F6;--paper-2:#e6e1d4;--card:#fff;
   --ink:#222;--mute:#555;
-  --Blue:#1E2829;--deep:#111;--Sky:#C88B4B;--Green:#2e7d5b;--golden:#C88B4B;--accent:#C88B4B;
-  --red:#355354;--red-d:#c42f2f;
+  --Blue:#1E2829;--deep:#111;--Sky:#C88B4B;--Green:#355354;--golden:#C88B4B;--accent:#C88B4B;
+  --red:#355354;--red-d:#C88B4B;
   --body:'Inter','Segoe UI',sans-serif;
   --sans:'Inter Tight','Segoe UI',sans-serif;
   --ease:cubic-bezier(.23,1,.32,1);
@@ -43,10 +43,10 @@
 .webapp .slide:not(.ref) .ico{background:#1E2829;color:#fff}
 .webapp .slide:not(.ref) .ico.sky,.webapp .slide:not(.ref) .ico.gold{background:var(--accent);color:#fff}
 .webapp .slide:not(.ref) .ico.green,.webapp .slide:not(.ref) .ico.good{background:var(--Green)}
-.webapp .slide:not(.ref) .ico.mars,.webapp .slide:not(.ref) .ico.bad{background:#b3452c}
+.webapp .slide:not(.ref) .ico.mars,.webapp .slide:not(.ref) .ico.bad{background:#C88B4B}
 
 /* --- big filled panels (definitions, what's due, key lines) are white with a gold top rule, not solid brown --- */
-.webapp .slide:not(.ref) .ej-def,.webapp .slide:not(.ref) .due-now,.webapp .slide:not(.ref) .wie-def,.webapp .slide:not(.ref) .dim-lead,.webapp .slide:not(.ref) .erat{background:#fff;border:2px solid #d9d4c7;border-top:6px solid var(--accent);border-radius:0;color:var(--ink)}
+.webapp .slide:not(.ref) .ej-def,.webapp .slide:not(.ref) .due-now,.webapp .slide:not(.ref) .wie-def,.webapp .slide:not(.ref) .dim-lead,.webapp .slide:not(.ref) .erat{background:#fff;border:2px solid #D4E2E2;border-top:6px solid var(--accent);border-radius:0;color:var(--ink)}
 .webapp .slide:not(.ref) .ej-def .tag,.webapp .slide:not(.ref) .due-now .tag,.webapp .slide:not(.ref) .wie-def .tag,.webapp .slide:not(.ref) .dim-lead .tag{color:var(--accent)}
 
 /* --- vocabulary flip cards --- */
@@ -63,7 +63,7 @@
 .webapp .slide:not(.ref) .btn.ghost:hover{background:var(--red);color:#fff}
 .webapp .slide:not(.ref) .field{border:2px solid #cfc9ba;border-radius:0;font-family:var(--body)}
 .webapp .slide:not(.ref) .field:focus{outline:3px solid var(--red);outline-offset:2px}
-.webapp .slide:not(.ref) .opt{border:2px solid #d9d4c7;border-radius:0;font:400 32px var(--body);transition:transform .16s var(--ease),border-color .2s}
+.webapp .slide:not(.ref) .opt{border:2px solid #D4E2E2;border-radius:0;font:400 32px var(--body);transition:transform .16s var(--ease),border-color .2s}
 .webapp .slide:not(.ref) .opt:hover{border-color:var(--red)}.webapp .opt:active{transform:scale(.985)}
 .webapp .slide:not(.ref) .opt b{background:#F5F7F6;font:800 30px/52px var(--display)}
 .webapp .slide:not(.ref) .opt.picked{border-color:var(--red);background:#fdf1f1}.webapp .opt.picked b{background:var(--red);color:#fff}
@@ -90,7 +90,7 @@
 
 /* --- deck chrome: red on hover, same look as the reference pages --- */
 body:has(.webapp) .deck-progress{background:#C88B4B}
-body:has(.webapp) .deck-side button,body:has(.webapp) .deck-controls{background:#fff;color:#222;border:1px solid #d9d4c7}
+body:has(.webapp) .deck-side button,body:has(.webapp) .deck-controls{background:#fff;color:#222;border:1px solid #D4E2E2}
 body:has(.webapp) .deck-side small{color:#555}
 body:has(.webapp) .deck-controls button{background:#F5F7F6;color:#222}
 body:has(.webapp) .deck-side button:hover,body:has(.webapp) .deck-side button:focus-visible,

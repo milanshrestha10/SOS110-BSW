@@ -38,7 +38,7 @@
 .exl .pic img{width:100%;display:block;border-radius:14px}
 .three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px}
 .three .col{background:var(--card);border:2px solid var(--paper-2);border-top:8px solid var(--Sky);border-radius:16px;padding:18px 22px}
-.three .col.s{border-top-color:var(--golden)}.three .col.e{border-top-color:#2e7d5b}
+.three .col.s{border-top-color:var(--golden)}.three .col.e{border-top-color:#355354}
 .three h3{font:800 34px var(--display);margin:0 0 6px}.three .d{font-size:20px;color:var(--mute);margin-bottom:10px}
 .three .chipsel{flex-direction:column;align-items:stretch}.three .chipsel button{text-align:left;font-size:21px;border-radius:14px;line-height:1.25}
 /* exercise 3, part 2: world map of the largest cities */
@@ -73,8 +73,8 @@
 .srt-q{font:800 52px/1.2 var(--display);min-height:200px}
 .srt-btns{display:flex;gap:18px;flex-wrap:wrap}
 .srt-btns .btn{font-size:30px;padding:16px 36px}
-.srt-btns .btn.right{background:#2e7d5b;border-color:#2e7d5b;color:#fff}.srt-btns .btn.wrong{background:#b3452c;border-color:#b3452c;color:#fff}
-.srt-go{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.srt-go .btn{font-size:30px;padding:16px 36px}.srt-go .btn.sent{background:#2e7d5b!important;border-color:#2e7d5b!important;color:#fff!important;opacity:1!important}.srt-go .status{font-size:26px}
+.srt-btns .btn.right{background:#355354;border-color:#355354;color:#fff}.srt-btns .btn.wrong{background:#C88B4B;border-color:#C88B4B;color:#1E2829}
+.srt-go{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.srt-go .btn{font-size:30px;padding:16px 36px}.srt-go .btn.sent{background:#355354!important;border-color:#355354!important;color:#fff!important;opacity:1!important}.srt-go .status{font-size:26px}
 .srt-fb{font-size:29px;line-height:1.38;min-height:120px}.srt-fb b{color:var(--Blue)}
 #srt-next{align-self:flex-start;font-size:26px}
 /* motion polish: strong ease-out, short UI timings, press feedback, transform and opacity only */
@@ -104,7 +104,7 @@ p,li{text-wrap:pretty}
 .sp .amt b{font:800 34px var(--display);min-width:130px;text-align:center}
 .sp .risk{display:grid;grid-template-columns:1fr 64px;gap:12px;align-items:center}
 .sp .bar2{height:38px;background:var(--paper-2);border-radius:8px;overflow:hidden}
-.sp .bar2 i{display:block;height:100%;background:#b3452c;border-radius:0 8px 8px 0;transition:width .3s var(--io)}
+.sp .bar2 i{display:block;height:100%;background:#C88B4B;border-radius:0 8px 8px 0;transition:width .3s var(--io)}
 .sp .risk b{font:800 38px var(--display);text-align:right}
 .sp .tabs{display:flex;gap:12px;margin-bottom:6px}
 .sp .tabs button{font:700 26px var(--body);border:2px solid var(--Blue);background:#fff;color:var(--Blue);border-radius:999px;padding:10px 28px;cursor:pointer}
@@ -116,7 +116,7 @@ p,li{text-wrap:pretty}
 .sp .left{font:800 40px var(--display)}.sp .left span{color:var(--accent)}
 .role{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
 .role .btn{font-size:28px;padding:12px 28px}
-.rolebadge{font:800 46px var(--display);padding:6px 24px;border-radius:14px;color:#fff;background:#2e7d5b}.rolebadge.against{background:#b3452c}
+.rolebadge{font:800 46px var(--display);padding:6px 24px;border-radius:14px;color:#fff;background:#355354}.rolebadge.against{background:#C88B4B}
 .claim{background:var(--Blue);color:#fff;border-radius:18px;padding:20px 30px;font:800 40px/1.2 var(--display)}
 .claim b{display:block;font:700 18px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--golden);margin-bottom:6px}
 .arg{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1;min-height:0}
@@ -211,8 +211,8 @@ p,li{text-wrap:pretty}
     <div class="hi reveal d3">
       <figure class="fig plain" style="margin:0"><img src="img/phoenix-heat-island.jpg" alt="Climate Central map of urban heat island intensity in Phoenix, Arizona, by census block group, with an inset profile showing 5 pm and 5 am temperatures from desert through xeric residential, freeway, urban core, park, mesic residential and agriculture. Hottest areas are the dense urban core; parks and green areas are cooler."><figcaption style="position:static;color:#444;background:transparent;font-size:24px;padding:10px 4px 0">Source: Climate Central and the City of Phoenix.</figcaption></figure>
       <div class="hic">
-        <div class="card" style="border-top:8px solid #b3452c;padding:20px 28px"><span class="tag">1 · The “Equality” trap</span><h3 style="font:800 36px var(--display);margin:0 0 6px">Uniform allocation: the same dollars everywhere</h3><p style="font-size:24px;line-height:1.32;margin:0">Every neighborhood gets an equal share. It sounds fair, but Arcadia already has shade and South Phoenix has almost none, so the hottest block is still the hottest.</p></div>
-        <div class="card" style="border-top:8px solid #2e7d5b;padding:20px 28px"><span class="tag">2 · The “Equity” pivot</span><h3 style="font:800 36px var(--display);margin:0 0 6px">Needs-based allocation: more where the need is greatest</h3><p style="font-size:24px;line-height:1.32;margin:0">Put more of the money into the hottest, least-shaded blocks. The same budget lowers the heat where people are most at risk. You will test both in this exercise.</p></div>
+        <div class="card" style="border-top:8px solid #C88B4B;padding:20px 28px"><span class="tag">1 · The “Equality” trap</span><h3 style="font:800 36px var(--display);margin:0 0 6px">Uniform allocation: the same dollars everywhere</h3><p style="font-size:24px;line-height:1.32;margin:0">Every neighborhood gets an equal share. It sounds fair, but Arcadia already has shade and South Phoenix has almost none, so the hottest block is still the hottest.</p></div>
+        <div class="card" style="border-top:8px solid #355354;padding:20px 28px"><span class="tag">2 · The “Equity” pivot</span><h3 style="font:800 36px var(--display);margin:0 0 6px">Needs-based allocation: more where the need is greatest</h3><p style="font-size:24px;line-height:1.32;margin:0">Put more of the money into the hottest, least-shaded blocks. The same budget lowers the heat where people are most at risk. You will test both in this exercise.</p></div>
       </div>
     </div>
     <p class="src reveal d4" style="margin-top:12px">Map shows urban heat island intensity (°F) by census block group. The tree cover, air conditioning and heat risk numbers used in the exercise are made-up teaching numbers, not real data for these neighborhoods.</p>
@@ -339,10 +339,10 @@ const EQ = [5, 5, 5, 5];
 
 /* === NEIGHBORHOOD PICTURE (slide 3) === */
 $('#bandsvg').innerHTML = NB.map((b, i) => {
-  const y = 24 + i * 218, houses = [0, 1, 2, 3, 4].map(k => `<rect x="${40 + k * 74}" y="${y + 100}" width="56" height="52" fill="#1E2829"/><path d="M${34 + k * 74} ${y + 102}L${68 + k * 74} ${y + 76}L${102 + k * 74} ${y + 102}Z" fill="#8a6a14"/>`).join('');
-  const trees = Array.from({ length: b.trees }, (_, k) => `<rect x="${62 + k * 40}" y="${y + 126}" width="8" height="30" fill="#1d5a40"/><circle cx="${66 + k * 40}" cy="${y + 116}" r="22" fill="#2e7d5b"/>`).join('');
+  const y = 24 + i * 218, houses = [0, 1, 2, 3, 4].map(k => `<rect x="${40 + k * 74}" y="${y + 100}" width="56" height="52" fill="#1E2829"/><path d="M${34 + k * 74} ${y + 102}L${68 + k * 74} ${y + 76}L${102 + k * 74} ${y + 102}Z" fill="#355354"/>`).join('');
+  const trees = Array.from({ length: b.trees }, (_, k) => `<rect x="${62 + k * 40}" y="${y + 126}" width="8" height="30" fill="#1d5a40"/><circle cx="${66 + k * 40}" cy="${y + 116}" r="22" fill="#355354"/>`).join('');
   const heat = Math.round(b.base);
-  return `<rect x="14" y="${y}" width="672" height="200" rx="16" fill="#fff" stroke="#1E2829" stroke-width="4"/><text x="36" y="${y + 50}" font-size="38" font-weight="700" fill="#1E2829">${b.n}</text><text x="664" y="${y + 50}" text-anchor="end" font-size="30" font-weight="700" fill="#b3452c">Heat risk ${heat}</text>${houses}${trees}<rect x="14" y="${y + 160}" width="672" height="40" rx="0" fill="#e4d8bd"/><text x="36" y="${y + 188}" font-size="24" font-weight="700" fill="#1E2829">${b.note}</text>`;
+  return `<rect x="14" y="${y}" width="672" height="200" rx="16" fill="#fff" stroke="#1E2829" stroke-width="4"/><text x="36" y="${y + 50}" font-size="38" font-weight="700" fill="#1E2829">${b.n}</text><text x="664" y="${y + 50}" text-anchor="end" font-size="30" font-weight="700" fill="#C88B4B">Heat risk ${heat}</text>${houses}${trees}<rect x="14" y="${y + 160}" width="672" height="40" rx="0" fill="#D4E2E2"/><text x="36" y="${y + 188}" font-size="24" font-weight="700" fill="#1E2829">${b.note}</text>`;
 }).join('');
 
 /* === ATTENDANCE === */

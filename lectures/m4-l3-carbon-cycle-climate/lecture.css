@@ -33,7 +33,7 @@
 .slide.visible .sb .t i{width:var(--w)}
 .sb .t b{position:absolute;left:calc(var(--w) + 12px);top:7px;font:700 20px var(--body);white-space:nowrap}
 .sb.rock .t b{left:auto;right:14px;color:#fff}
-.sb.rock i{background:#8a7b6a}.sb.sea i{background:var(--Sky)}.sb.land i{background:var(--Green)}.sb.fos i{background:#c76f1e}.sb.air i{background:var(--golden)}
+.sb.rock i{background:#586869}.sb.sea i{background:var(--Sky)}.sb.land i{background:var(--Green)}.sb.fos i{background:#C88B4B}.sb.air i{background:var(--golden)}
 .sb.air span{font-weight:700}
 .stock-side .card .tag{margin-bottom:4px}
 
@@ -53,7 +53,7 @@
 .chart{width:100%;height:auto;background:var(--card);border:2px solid var(--paper-2);border-radius:14px}
 .chart text{font:400 18px var(--body);fill:var(--mute)}
 .tubmsg{font-size:22px;line-height:1.4;min-height:62px;margin:0}
-.tubmsg.win{color:#2e7d5b}.tubmsg.lose{color:#b3452c}
+.tubmsg.win{color:#355354}.tubmsg.lose{color:#C88B4B}
 .go-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .go-row .btn{font-size:22px;padding:12px 26px}
 .go-row .status{margin:0;font-size:20px}
@@ -129,12 +129,12 @@
 /* impacts and adaptation */
 .adapt-def{position:relative;border-radius:18px;overflow:hidden;height:120px;margin:-18px 0 24px}
 .adapt-def img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
-.adapt-def p{position:absolute;inset:0;display:flex;align-items:center;padding:0 40px;font-size:26px;line-height:1.35;background:linear-gradient(90deg,rgba(250,247,240,.97) 0%,rgba(250,247,240,.93) 68%,rgba(250,247,240,.15) 92%)}
+.adapt-def p{position:absolute;inset:0;display:flex;align-items:center;padding:0 40px;font-size:26px;line-height:1.35;background:linear-gradient(90deg,rgba(245,247,246,.97) 0%,rgba(245,247,246,.93) 68%,rgba(245,247,246,.15) 92%)}
 .adapt-def p span{max-width:1080px}
 .adapt-def p b{color:var(--Blue);margin-right:8px}
 .imp-list{font-size:25px;line-height:1.35}
 .imp-list li{padding-left:64px;margin:0 0 24px}
-.imp-list li::before{width:44px;height:44px;font-size:24px;line-height:44px;background:#b3452c}
+.imp-list li::before{width:44px;height:44px;font-size:24px;line-height:44px;background:#C88B4B}
 .vocab.strat{flex:1;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:18px 22px}
 .vocab.strat .vcard{height:auto;min-height:150px}
 .vocab.strat .vcard .f,.vocab.strat .vcard .b{padding:14px 24px}
@@ -153,10 +153,10 @@
 .cld .lk path{fill:none;stroke:#586869;stroke-width:4}
 .cld .sg circle{stroke:var(--paper);stroke-width:3}
 .cld .sg text{font:700 26px var(--body);fill:#fff;text-anchor:middle}
-.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#b3452c}
+.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#C88B4B}
 .cld .loop circle{fill:none;stroke-width:4}
 .cld .loop text{font:800 40px var(--display);text-anchor:middle}
-.cld .loop.R circle{stroke:#b3452c}.cld .loop.R text{fill:#b3452c}
+.cld .loop.R circle{stroke:#C88B4B}.cld .loop.R text{fill:#C88B4B}
 .cld .loop .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .seq .s{opacity:0}
@@ -168,7 +168,7 @@
 .loss-bars div{display:grid;grid-template-columns:120px 1fr 70px;gap:12px;align-items:center;font-size:20px}
 .loss-bars i{display:block;height:30px;width:0;background:var(--Sky);border-radius:0 6px 6px 0;transition:width 1.6s 1s var(--ease)}
 .slide.visible .loss-bars i{width:var(--w)}
-.loss-bars div + div i{background:#b3452c}
+.loss-bars div + div i{background:#C88B4B}
 .loss-bars b{font:800 36px var(--display);color:var(--Blue)}
 
 /* Imja Lake */
@@ -186,8 +186,8 @@ table.imja tr:nth-child(odd) td{background:#fdf6df}
 .thame-list li,.do-list li{margin:0 0 26px}
 .do-list li{margin-bottom:34px}
 .sc{background:var(--card);border:2px solid var(--paper-2);border-left:8px solid var(--golden);border-radius:14px;padding:12px 18px;font-size:21px;line-height:1.38}
-.sc b{display:block;font:700 16px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#8a6a14;margin-bottom:3px}
-.sc.flow{border-left-color:#2e7d5b}.sc.flow b{color:#2e7d5b}
+.sc b{display:block;font:700 16px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#355354;margin-bottom:3px}
+.sc.flow{border-left-color:#355354}.sc.flow b{color:#355354}
 
 @media (prefers-reduced-motion: reduce){
   .seq .s{opacity:1!important;animation:none!important}

@@ -31,8 +31,8 @@
 .q button{font:400 20px var(--body);border:2px solid var(--paper-2);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 18px;cursor:pointer}
 .q button:hover{border-color:var(--Sky)}
 .q button.on{border-color:var(--Blue);background:rgba(66,168,191,.16)}
-.q.done button.right{border-color:#2e7d5b;background:#2e7d5b;color:#fff}
-.q.done button.on.wrong{border-color:#b3452c;background:rgba(179,69,44,.12)}
+.q.done button.right{border-color:#355354;background:#355354;color:#fff}
+.q.done button.on.wrong{border-color:#C88B4B;background:rgba(179,69,44,.12)}
 .q .why{display:none;font-size:18px;color:var(--mute);margin-top:8px}
 .q.done .why{display:block}
 .fill .quiz{flex:1;grid-auto-rows:1fr;gap:0 48px}
@@ -72,18 +72,18 @@
 /* causal loop diagrams */
 .cld{width:100%;height:auto;display:block;overflow:visible}
 .cld .node rect{fill:var(--card);stroke:var(--Blue);stroke-width:3}
-.cld .node.hum rect{stroke:#b3452c}
+.cld .node.hum rect{stroke:#C88B4B}
 .cld .node.act rect{stroke:var(--Green);stroke-width:4}
 .cld .node text{font:700 23px var(--body);fill:var(--ink);text-anchor:middle}
 .cld .lk path{fill:none;stroke:#586869;stroke-width:4}
 .cld .sg circle{stroke:var(--paper);stroke-width:3}
 .cld .sg text{font:700 26px var(--body);fill:#fff;text-anchor:middle}
-.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#b3452c}
+.cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#C88B4B}
 .cld .sg.q circle{fill:var(--golden)}.cld .sg.q text{fill:var(--ink)}
 .cld .loop circle{fill:none;stroke-width:4}
 .cld .loop text{font:800 40px var(--display);text-anchor:middle}
-.cld .loop.R circle{stroke:#b3452c}.cld .loop.R text{fill:#b3452c}
-.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#2e7d5b}
+.cld .loop.R circle{stroke:#C88B4B}.cld .loop.R text{fill:#C88B4B}
+.cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#355354}
 .cld .loop .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 .cld .s{transition:opacity .6s var(--ease)}
@@ -92,7 +92,7 @@
 .cld .s.off path.draw{stroke-dashoffset:1}
 .cld .sg.pick{cursor:pointer}
 .cld .sg.pick:hover circle{stroke:var(--Sky)}
-.cld .sg.right circle{stroke:#2e7d5b;stroke-width:6}.cld .sg.wrong circle{stroke:#b3452c;stroke-width:6}
+.cld .sg.right circle{stroke:#355354;stroke-width:6}.cld .sg.wrong circle{stroke:#C88B4B;stroke-width:6}
 .seq .s{opacity:0}
 .slide.visible .seq .s{animation:lkin .9s var(--ease) forwards;animation-delay:calc(var(--i) * .55s + .5s)}
 @keyframes lkin{to{opacity:1}}
@@ -153,10 +153,10 @@
 .ssd .nl{font:700 24px var(--body);fill:var(--ink)}
 .ssd .ml{font:700 19px var(--body);letter-spacing:.12em;text-transform:uppercase;fill:var(--deep)}
 .ssd .bl{font:800 40px var(--display)}
-.ssd .sg{font:700 40px var(--body)}.ssd .sg.p{fill:var(--Blue)}.ssd .sg.n{fill:#b3452c}
-.ssd .lk{fill:none;stroke-width:5}.ssd .lk.r{stroke:#b3452c}.ssd .lk.b{stroke:#2e7d5b}
+.ssd .sg{font:700 40px var(--body)}.ssd .sg.p{fill:var(--Blue)}.ssd .sg.n{fill:#C88B4B}
+.ssd .lk{fill:none;stroke-width:5}.ssd .lk.r{stroke:#C88B4B}.ssd .lk.b{stroke:#355354}
 .ssd .fluid{fill:none;stroke-width:8;stroke-linecap:round}
-.ssd .fluid.in{stroke:#2e7d5b}.ssd .fluid.out{stroke:#c76f1e}
+.ssd .fluid.in{stroke:#355354}.ssd .fluid.out{stroke:#C88B4B}
 .ssd .b,.ssd-cards .b{transition:opacity .4s var(--ease)}
 .ssd .b.off,.ssd-cards .b.off{opacity:0}
 .ssd .draw{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset .9s var(--ease)}
@@ -174,10 +174,10 @@
 .sc{background:var(--card);border:2px solid var(--paper-2);border-left:8px solid var(--Sky);border-radius:14px;padding:12px 18px;font-size:21px;line-height:1.38}
 .sc b{display:block;font:700 16px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--Blue);margin-bottom:3px}
 .sc.wide{grid-column:1 / -1}
-.sc.flow{border-left-color:#2e7d5b}.sc.flow b{color:#2e7d5b}
-.sc.note{border-left-color:var(--golden);background:#fdf6df}.sc.note b{color:#8a6a14}
-.sc.r{border-left-color:#b3452c}.sc.r b{color:#b3452c}
-.sc.bal{border-left-color:var(--Green)}.sc.bal b{color:#2e7d5b}
+.sc.flow{border-left-color:#355354}.sc.flow b{color:#355354}
+.sc.note{border-left-color:var(--golden);background:#fdf6df}.sc.note b{color:#355354}
+.sc.r{border-left-color:#C88B4B}.sc.r b{color:#C88B4B}
+.sc.bal{border-left-color:var(--Green)}.sc.bal b{color:#355354}
 .ssd-foot{display:flex;gap:14px;align-items:center;margin-top:16px}
 .ssd-cap{flex:1;font-size:24px;line-height:1.35;color:var(--ink)}
 .ssd-cap b{color:var(--Blue)}
@@ -190,7 +190,7 @@
 .chg-slide .chg{margin:6px 0 4px}
 .chg .fog{animation:fog 9s ease-in-out infinite alternate}
 @keyframes fog{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
-.chg .qm{font:800 54px var(--display);fill:#b88a14;text-anchor:middle;animation:qm 2.4s ease-in-out infinite}
+.chg .qm{font:800 54px var(--display);fill:#C88B4B;text-anchor:middle;animation:qm 2.4s ease-in-out infinite}
 @keyframes qm{0%,100%{opacity:.25}50%{opacity:1}}
 .slide.visible .chg .ball.wob{animation:wob 4s ease-in-out infinite}
 @keyframes wob{0%,100%{offset-distance:0%}50%{offset-distance:38%}}
@@ -224,7 +224,7 @@
 .chart{width:100%;height:auto;background:var(--card);border:2px solid var(--paper-2);border-radius:14px}
 .chart text{font:400 15px var(--body);fill:var(--mute)}
 .tubmsg{font-size:22px;line-height:1.4;min-height:62px}
-.tubmsg.win{color:#2e7d5b}.tubmsg.lose{color:#b3452c}
+.tubmsg.win{color:#355354}.tubmsg.lose{color:#C88B4B}
 .go-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .go-row .btn{font-size:22px;padding:12px 24px}
 .go-row select{font:400 20px var(--body);padding:10px 12px;border:2px solid var(--paper-2);border-radius:10px;background:var(--card);color:var(--ink)}
@@ -260,9 +260,9 @@
 .cyc .fl path{fill:none;stroke:#9fbfc6;stroke-width:5}
 .cyc .fl.h path{stroke:#e2a191;stroke-dasharray:12 8}
 .cyc .fl circle{fill:var(--Blue)}
-.cyc .fl.h circle{fill:#b3452c}
+.cyc .fl.h circle{fill:#C88B4B}
 .cyc .fl text{font:700 20px var(--body);fill:var(--mute);text-anchor:middle;paint-order:stroke;stroke:var(--paper);stroke-width:6px}
-.cyc .fl.h text{fill:#b3452c}
+.cyc .fl.h text{fill:#C88B4B}
 .cyc-note{font-size:23px;line-height:1.42;min-height:100px}
 .steps{font-size:25px;line-height:1.4;color:var(--ink);margin:0 0 18px}
 /* video */
@@ -368,10 +368,10 @@
         <svg class="tub" viewBox="0 0 760 600" role="img" aria-label="A bathtub with a faucet and a drain; the water level shows the stock">
           <defs>
             <clipPath id="tubclip"><path d="M120 150 H640 V420 Q640 470 590 470 H170 Q120 470 120 420 Z"/></clipPath>
-            <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#3b97ae"/></linearGradient>
+            <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#5F8B8C"/></linearGradient>
           </defs>
-          <rect x="80" y="30" width="250" height="34" rx="12" fill="#9aa8ad"/>
-          <rect x="296" y="52" width="34" height="64" rx="8" fill="#9aa8ad"/>
+          <rect x="80" y="30" width="250" height="34" rx="12" fill="#ACC4C5"/>
+          <rect x="296" y="52" width="34" height="64" rx="8" fill="#ACC4C5"/>
           <rect x="150" y="12" width="60" height="22" rx="6" fill="#6f7f85"/>
           <text x="90" y="100">Inflow</text>
           <rect id="stream" x="306" y="116" width="14" height="330" fill="#ACC4C5" opacity=".9"/>
@@ -380,12 +380,12 @@
             <rect x="110" y="200" width="540" height="87" fill="#5F8B8C" opacity=".22"/>
             <rect id="water" x="110" y="460" width="540" height="20" fill="url(#wg)"/>
           </g>
-          <path d="M120 150 H640 V420 Q640 470 590 470 H170 Q120 470 120 420 Z" fill="none" stroke="#c7d3d6" stroke-width="10"/>
-          <path d="M100 150 H660" stroke="#b3452c" stroke-width="4" stroke-dasharray="10 8"/>
-          <text x="560" y="140" style="fill:#b3452c">Overflow</text>
+          <path d="M120 150 H640 V420 Q640 470 590 470 H170 Q120 470 120 420 Z" fill="none" stroke="#ACC4C5" stroke-width="10"/>
+          <path d="M100 150 H660" stroke="#C88B4B" stroke-width="4" stroke-dasharray="10 8"/>
+          <text x="560" y="140" style="fill:#C88B4B">Overflow</text>
           <line x1="650" y1="200" x2="700" y2="200" stroke="#5F8B8C" stroke-width="3"/><line x1="650" y1="287" x2="700" y2="287" stroke="#5F8B8C" stroke-width="3"/>
-          <text x="666" y="250" style="fill:#2e7d5b">Goal</text>
-          <rect x="360" y="470" width="40" height="40" fill="#9aa8ad"/>
+          <text x="666" y="250" style="fill:#355354">Goal</text>
+          <rect x="360" y="470" width="40" height="40" fill="#ACC4C5"/>
           <rect id="drip" x="372" y="510" width="16" height="70" fill="#ACC4C5"/>
           <text x="420" y="560">Outflow</text>
           <text id="stock-l" x="380" y="440" text-anchor="middle" style="fill:#355354;font-size:26px">Stock</text>
@@ -428,12 +428,12 @@
     <h2 class="reveal d2" style="font-size:66px;margin-bottom:10px">Two diagrams, <em>one system</em></h2>
     <svg class="ssd reveal d3" id="ssd" viewBox="0 0 1760 500" role="img" aria-label="Building a stock-and-flow diagram and a causal loop diagram of a population, step by step">
       <defs>
-        <linearGradient id="ssd-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#3b97ae"/></linearGradient>
-        <marker id="ssd-r" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#b3452c"/></marker>
-        <marker id="ssd-b" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2e7d5b"/></marker>
+        <linearGradient id="ssd-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#5F8B8C"/></linearGradient>
+        <marker id="ssd-r" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#C88B4B"/></marker>
+        <marker id="ssd-b" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#355354"/></marker>
         <clipPath id="ssd-tank"><rect x="344" y="164" width="192" height="142" rx="12"/></clipPath>
       </defs>
-      <line x1="880" y1="20" x2="880" y2="490" stroke="#c7d3d6" stroke-width="3" stroke-dasharray="4 12"/>
+      <line x1="880" y1="20" x2="880" y2="490" stroke="#ACC4C5" stroke-width="3" stroke-dasharray="4 12"/>
       <text class="ph" x="440" y="34">Stock-and-flow diagram</text><text class="ps" x="440" y="68">shows how much changes over time</text>
       <text class="ph" x="1320" y="34">Causal loop diagram</text><text class="ps" x="1320" y="68">shows why it changes</text>
       <!-- 1 the stock -->
@@ -442,7 +442,7 @@
       <!-- 2 the inflow, and the stock fills -->
       <g class="b" data-b="2">
         <g clip-path="url(#ssd-tank)"><g class="water"><rect x="344" y="226" width="192" height="80" fill="url(#ssd-w)"/><path d="M344 228 q48 -8 96 0 q48 8 96 0" fill="none" stroke="#d6f1f7" stroke-width="3"/></g></g>
-        <path class="pop" d="M108 245 q0 -24 24 -24 q8 -20 32 -13 q20 -9 30 11 q22 2 18 26 z" fill="#e3ebed" stroke="#9aa8ad" stroke-width="2"/>
+        <path class="pop" d="M108 245 q0 -24 24 -24 q8 -20 32 -13 q20 -9 30 11 q22 2 18 26 z" fill="#ECF2F2" stroke="#ACC4C5" stroke-width="2"/>
         <path d="M210 235 H335" stroke="#5F8B8C" stroke-width="16" stroke-linecap="round" opacity=".3"/>
         <path class="fluid in draw" pathLength="1" d="M210 235 H335"/>
         <path class="pop" d="M262 222 L282 248 L282 222 L262 248 Z" fill="#FFFFFF" stroke="#355354" stroke-width="3"/>
@@ -453,23 +453,23 @@
         <path class="fluid out draw" pathLength="1" d="M545 235 H670"/>
         <path class="pop" d="M598 222 L618 248 L618 222 L598 248 Z" fill="#FFFFFF" stroke="#355354" stroke-width="3"/>
         <text class="pop fl" x="608" y="200">Deaths</text>
-        <path class="pop" d="M668 245 q0 -24 24 -24 q8 -20 32 -13 q20 -9 30 11 q22 2 18 26 z" fill="#e3ebed" stroke="#9aa8ad" stroke-width="2"/></g>
+        <path class="pop" d="M668 245 q0 -24 24 -24 q8 -20 32 -13 q20 -9 30 11 q22 2 18 26 z" fill="#ECF2F2" stroke="#ACC4C5" stroke-width="2"/></g>
       <!-- 4 the population node -->
       <g class="b" data-b="4"><g class="pop"><circle cx="1060" cy="270" r="68" fill="#FFFFFF" stroke="#355354" stroke-width="5"/><text class="nl" x="1060" y="278">Population</text></g></g>
       <!-- 5 reinforcing loop -->
       <g class="b" data-b="5">
-        <g class="pop"><circle cx="1460" cy="157" r="56" fill="#FFFFFF" stroke="#b3452c" stroke-width="5"/><text class="nl" x="1460" y="165">Births</text></g>
+        <g class="pop"><circle cx="1460" cy="157" r="56" fill="#FFFFFF" stroke="#C88B4B" stroke-width="5"/><text class="nl" x="1460" y="165">Births</text></g>
         <path class="lk r draw" pathLength="1" d="M1126 252 Q1237 115 1398 162" marker-end="url(#ssd-r)"/>
         <path class="lk r draw" pathLength="1" d="M1416 195 Q1280 328 1126 300" marker-end="url(#ssd-r)"/>
         <text class="sg p pop" x="1352" y="138">+</text><text class="sg p pop" x="1168" y="330">+</text>
-        <g class="badge"><circle cx="1266" cy="226" r="32" fill="rgba(179,69,44,.12)" stroke="#b3452c" stroke-width="4"/><text class="bl" x="1266" y="240" fill="#b3452c">R</text></g></g>
+        <g class="badge"><circle cx="1266" cy="226" r="32" fill="rgba(179,69,44,.12)" stroke="#C88B4B" stroke-width="4"/><text class="bl" x="1266" y="240" fill="#C88B4B">R</text></g></g>
       <!-- 6 balancing loop -->
       <g class="b" data-b="6">
-        <g class="pop"><circle cx="1460" cy="400" r="56" fill="#FFFFFF" stroke="#2e7d5b" stroke-width="5"/><text class="nl" x="1460" y="408">Deaths</text></g>
+        <g class="pop"><circle cx="1460" cy="400" r="56" fill="#FFFFFF" stroke="#355354" stroke-width="5"/><text class="nl" x="1460" y="408">Deaths</text></g>
         <path class="lk b draw" pathLength="1" d="M1128 284 Q1300 300 1404 382" marker-end="url(#ssd-b)"/>
         <path class="lk b draw" pathLength="1" d="M1408 428 Q1230 470 1098 330" marker-end="url(#ssd-b)"/>
         <text class="sg p pop" x="1330" y="322">+</text><text class="sg n pop" x="1140" y="404">−</text>
-        <g class="badge"><circle cx="1262" cy="368" r="32" fill="rgba(117,162,159,.16)" stroke="#2e7d5b" stroke-width="4"/><text class="bl" x="1262" y="382" fill="#2e7d5b">B</text></g></g>
+        <g class="badge"><circle cx="1262" cy="368" r="32" fill="rgba(117,162,159,.16)" stroke="#355354" stroke-width="4"/><text class="bl" x="1262" y="382" fill="#355354">B</text></g></g>
       <!-- 7 one system -->
       <g class="b" data-b="7"><g class="pop"><circle cx="880" cy="270" r="62" fill="#F6EADC" stroke="#FFFFFF" stroke-width="6"/><text class="ml" x="880" y="264">One</text><text class="ml" x="880" y="290">system</text></g></g>
     </svg>
@@ -796,7 +796,7 @@ function drawTub() {
   /* chart: last 60 s of the stock, with the goal band */
   const pts = tub.hist.map(([t, s]) => `${(40 + (t - Math.max(0, tub.t - 60)) / 60 * 590).toFixed(1)},${(195 - s / CAP * 180).toFixed(1)}`).join(' ');
   $('#chart').innerHTML = `<rect x="40" y="${195 - HI / CAP * 180}" width="590" height="${(HI - LO) / CAP * 180}" fill="#5F8B8C" opacity=".2"/>`
-    + `<line x1="40" y1="15" x2="630" y2="15" stroke="#b3452c" stroke-dasharray="6 6"/><line x1="40" y1="195" x2="630" y2="195" stroke="#c7d3d6"/>`
+    + `<line x1="40" y1="15" x2="630" y2="15" stroke="#C88B4B" stroke-dasharray="6 6"/><line x1="40" y1="195" x2="630" y2="195" stroke="#ACC4C5"/>`
     + `<text x="4" y="20">100</text><text x="14" y="199">0</text><text x="560" y="208">last 60 s</text><text x="46" y="32">Stock (L)</text>`
     + `<polyline points="${pts}" fill="none" stroke="#355354" stroke-width="4" stroke-linejoin="round"/>`;
 }

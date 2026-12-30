@@ -71,10 +71,10 @@ export function cld(svg, { nodes, links, loops = [] }, opts = {}) {
    peaks near 435 ppm. */
 const GTC = 2.12, PRE = 280, K = 0.0204, T = 80, E0 = 11, C0 = 422, Y0 = 2025, Y1 = 2100;
 export const PATHS = {
-  grow: { name: 'Keep growing', sub: 'up 1% a year', color: '#b3452c', e: y => E0 * 1.01 ** (y - Y0) },
-  steady: { name: 'Hold steady', sub: 'same every year', color: '#c76f1e', e: () => E0 },
+  grow: { name: 'Keep growing', sub: 'up 1% a year', color: '#C88B4B', e: y => E0 * 1.01 ** (y - Y0) },
+  steady: { name: 'Hold steady', sub: 'same every year', color: '#C88B4B', e: () => E0 },
   nz2070: { name: 'Net zero by 2070', sub: 'cut a little each year', color: '#355354', e: y => Math.max(0, E0 * (1 - (y - Y0) / 45)) },
-  nz2050: { name: 'Net zero by 2050', sub: 'cut fast', color: '#2e7d5b', e: y => Math.max(0, E0 * (1 - (y - Y0) / 25)) },
+  nz2050: { name: 'Net zero by 2050', sub: 'cut fast', color: '#355354', e: y => Math.max(0, E0 * (1 - (y - Y0) / 25)) },
 };
 export function runPath(key) {
   const out = [];
@@ -96,7 +96,7 @@ export function carbonTub() {
     let g = '';
     for (let c = 250; c <= 750; c += 50) g += `<line x1="90" y1="${Y(c)}" x2="830" y2="${Y(c)}" stroke="#ECF2F2"/><text x="80" y="${Y(c) + 6}" text-anchor="end">${c}</text>`;
     for (let y = 2030; y <= 2100; y += 10) g += `<text x="${X(y)}" y="532" text-anchor="middle">${y}</text>`;
-    g += `<line x1="90" y1="${Y(PRE)}" x2="830" y2="${Y(PRE)}" stroke="#5F8B8C" stroke-width="3" stroke-dasharray="10 8"/><text x="100" y="${Y(PRE) - 10}" style="fill:#2e7d5b">Before industry: 280 ppm</text>`;
+    g += `<line x1="90" y1="${Y(PRE)}" x2="830" y2="${Y(PRE)}" stroke="#5F8B8C" stroke-width="3" stroke-dasharray="10 8"/><text x="100" y="${Y(PRE) - 10}" style="fill:#355354">Before industry: 280 ppm</text>`;
     g += `<text x="14" y="24">CO₂ in the air (ppm)</text>`;
     const line = (pts, color, w = 5) => `<polyline points="${pts.map(p => `${X(p.y).toFixed(1)},${Y(p.c).toFixed(1)}`).join(' ')}" fill="none" stroke="${color}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/>`;
     Object.entries(runs).forEach(([k]) => { if (!partial || k !== pick) { const pts = runPath(k); g += line(pts, PATHS[k].color); const L = pts[pts.length - 1]; g += `<text x="${X(Y1) + 6}" y="${Y(L.c) + 6}" style="fill:${PATHS[k].color};font-weight:700">${Math.round(L.c)}</text>`; } });
