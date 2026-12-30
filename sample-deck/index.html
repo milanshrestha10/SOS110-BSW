@@ -9,29 +9,29 @@
 <!-- === FONTS === DM Serif Display for headers, PT Serif for body text -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 /* ===========================================
    CSS CUSTOM PROPERTIES (THEME)
    Brand palette from the course design system:
-   Green #75a29f · golden #eccf72 · Sky #42a8bf · Blue #0d7397
+   Green #5F8B8C · golden #F6EADC · Sky #84A7A8 · Blue #355354
    Paper + ink neutrals are added here (the system ships none).
    =========================================== */
 :root {
-    --Green: #75a29f;
-    --golden: #eccf72;
-    --Sky: #42a8bf;
-    --Blue: #0d7397;
+    --Green: #5F8B8C;
+    --golden: #F6EADC;
+    --Sky: #84A7A8;
+    --Blue: #355354;
 
-    --paper: #f6f2e9;      /* warm page */
-    --paper-deep: #ece5d6; /* raised panels / hairlines */
-    --ink: #10313d;        /* deep blue-black body text */
-    --ink-muted: #4c6670;
-    --on-blue: #f6f2e9;
+    --paper: #F5F7F6;      /* warm page */
+    --paper-deep: #ECF2F2; /* raised panels / hairlines */
+    --ink: #1E2829;        /* deep blue-black body text */
+    --ink-muted: #586869;
+    --on-blue: #F5F7F6;
 
-    --font-display: 'DM Serif Display', Georgia, serif;
-    --font-body: 'PT Serif', Georgia, serif;
+    --font-display: 'Inter Tight',sans-serif;
+    --font-body: 'Inter',sans-serif;
 
     --pad-x: 120px;
     --pad-y: 80px;
@@ -39,7 +39,7 @@
     --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
     --dur: 0.8s;
 
-    --stage-bg: #0a2a35;
+    --stage-bg: #1E2829;
     --slide-bg: var(--paper);
 }
 
@@ -157,7 +157,7 @@ h1, h2, h3, .display { font-family: var(--font-display); font-weight: 400; lette
 .s2-head h2 { font-size: 100px; line-height: 1.02; max-width: 1400px; margin-top: 26px; }
 .s2-head h2 em { font-style: italic; color: var(--Blue); }
 .cards { position: absolute; left: var(--pad-x); right: var(--pad-x); top: 520px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; }
-.card { background: #fffdf8; border: 1px solid var(--paper-deep); border-top: 10px solid var(--c); padding: 40px 44px 44px; border-radius: 4px; }
+.card { background: #FFFFFF; border: 1px solid var(--paper-deep); border-top: 10px solid var(--c); padding: 40px 44px 44px; border-radius: 4px; }
 .card .v { font-family: var(--font-display); font-size: 132px; line-height: 1; color: var(--ink); }
 .card .t { font-family: var(--font-display); font-size: 42px; margin-top: 14px; color: var(--Blue); }
 .card .n { font-size: 25px; line-height: 1.55; margin-top: 14px; color: var(--ink-muted); }
@@ -172,7 +172,7 @@ h1, h2, h3, .display { font-family: var(--font-display); font-weight: 400; lette
 .s3-left { background: var(--Green); color: var(--ink); padding: var(--pad-y) 90px var(--pad-y) var(--pad-x); display: flex; flex-direction: column; justify-content: center; }
 .s3-left .eyebrow { color: var(--ink); opacity: 0.8; }
 .s3-left h2 { font-size: 150px; line-height: 0.95; margin-top: 30px; }
-.s3-left h2 em { font-style: italic; color: #fffdf8; }
+.s3-left h2 em { font-style: italic; color: #FFFFFF; }
 .s3-left p { font-size: 28px; line-height: 1.5; margin-top: 40px; max-width: 470px; }
 .s3-right { padding: var(--pad-y) var(--pad-x) var(--pad-y) 110px; display: flex; flex-direction: column; justify-content: center; }
 .steps { list-style: none; }

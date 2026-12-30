@@ -145,6 +145,17 @@
     if (sym) document.body.insertAdjacentHTML('afterbegin', `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${sym}</svg>`);
   })();
 
+  /* Milan Brand Book: the mark sits on every title and end slide (teal, left, clear space kept) */
+  (() => {
+    const me = [...document.scripts].find(x => /shared\/deck\.js/.test(x.src));
+    if (!me) return;
+    const url = me.src.replace(/deck\.js.*$/, 'logo-teal.png');
+    document.querySelectorAll('.slide.hero').forEach(h => {
+      const i = new Image(); i.src = url; i.alt = 'Milan Shrestha logo'; i.className = 'brand-mark';
+      h.appendChild(i);
+    });
+  })();
+
   /* Mark a submit button as sent: Deck.sent(button, 'Submitted') */
   function sent(btn, label) { btn.classList.add('sent'); if (label) { const t = btn.querySelector('span') || btn; t.textContent = label; } }
 

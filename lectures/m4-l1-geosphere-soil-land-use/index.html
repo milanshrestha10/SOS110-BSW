@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lecture 11 Geosphere, soil, and land use · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === LECTURE-ONLY STYLES === */
@@ -96,7 +96,7 @@
 .sector h3{font-size:36px;margin:6px 0 2px}
 .sector .tag{font:700 16px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
 .topic{display:block;width:100%;text-align:left;margin-top:14px;font:400 21px/1.35 var(--body);color:var(--ink);background:var(--paper);border:2px solid var(--paper-2);border-radius:12px;padding:12px 16px;cursor:pointer;transition:border-color .2s,background .2s}
-.topic b{display:block;font:400 28px var(--display)}
+.topic b{display:block;font:800 28px var(--display)}
 .topic small{display:block;font-size:18px;color:var(--mute);margin-top:2px}
 .topic:hover{border-color:var(--Sky)}
 .topic.on{border-color:var(--Blue);background:rgba(66,168,191,.16)}
@@ -108,7 +108,7 @@
 .my-pick input:focus{outline:3px solid var(--Blue);outline-offset:1px}
 .ans{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
 .ans label{display:block;font:700 21px/1.3 var(--body);margin-bottom:6px}
-.ans label i{font-style:normal;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--Blue);color:var(--paper);font:400 20px var(--display);margin-right:8px}
+.ans label i{font-style:normal;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--Blue);color:var(--paper);font:800 20px var(--display);margin-right:8px}
 .ans textarea,.ans input,.ans select{width:100%;font:400 21px/1.35 var(--body);color:var(--ink);background:var(--card);border:2px solid var(--paper-2);border-radius:12px;padding:10px 14px;resize:none}
 .ans textarea{height:150px}
 .ans textarea:focus,.ans input:focus,.ans select:focus{outline:3px solid var(--Sky);outline-offset:1px}
@@ -143,7 +143,7 @@
 /* spheres table */
 .spheres{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
 .sph{border-radius:14px;padding:14px 18px;background:var(--card);border:2px solid var(--paper-2)}
-.sph h4{font:400 28px var(--display);margin-bottom:6px}
+.sph h4{font:800 28px var(--display);margin-bottom:6px}
 .sph ul{list-style:none;font-size:19px;line-height:1.35}
 .sph li{margin:5px 0;padding-left:16px;position:relative}
 .sph li::before{content:'';position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--Green)}
@@ -156,7 +156,7 @@
 /* rock cycle stepper */
 .rc text{font-family:var(--body);fill:var(--ink)}
 .rc .node rect{fill:var(--card);stroke:var(--paper-2);stroke-width:3;transition:fill .3s,stroke .3s}
-.rc .node text{font:400 30px var(--display);text-anchor:middle}
+.rc .node text{font:800 30px var(--display);text-anchor:middle}
 .rc .node.on rect{fill:var(--Blue);stroke:var(--Blue)}
 .rc .node.on text{fill:var(--paper)}
 .rc .arr path{fill:none;stroke:#cdbf9f;stroke-width:7;transition:stroke .3s}
@@ -172,10 +172,10 @@
 .wrow.run i{background:#b3452c}
 .wrow.et i{background:var(--Green)}
 .wrow.deep i{background:var(--Blue)}
-.wrow b{font:400 32px var(--display);text-align:right;font-variant-numeric:tabular-nums}
+.wrow b{font:800 32px var(--display);text-align:right;font-variant-numeric:tabular-nums}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:26px}
 .stats div{border-left:6px solid var(--golden);padding:4px 0 4px 20px}
-.stats b{display:block;font:400 46px/1.05 var(--display);color:var(--Blue)}
+.stats b{display:block;font:800 46px/1.05 var(--display);color:var(--Blue)}
 .stats span{font-size:21px;line-height:1.35;color:var(--mute);display:block;margin-top:6px}
 .src{font-size:18px;color:var(--mute);margin-top:18px}
 /* keep the topsoil game */
@@ -211,13 +211,13 @@
 .cld .node.hum rect{stroke:#b3452c}
 .cld .node.act rect{stroke:var(--Green);stroke-width:4}
 .cld .node text{font:700 23px var(--body);fill:var(--ink);text-anchor:middle}
-.cld .lk path{fill:none;stroke:#5d7780;stroke-width:4}
+.cld .lk path{fill:none;stroke:#586869;stroke-width:4}
 .cld .sg circle{stroke:var(--paper);stroke-width:3}
 .cld .sg text{font:700 26px var(--body);fill:#fff;text-anchor:middle}
 .cld .sg.p circle{fill:var(--Blue)}.cld .sg.n circle{fill:#b3452c}
 .cld .sg.q circle{fill:var(--golden)}.cld .sg.q text{fill:var(--ink)}
 .cld .loop circle{fill:none;stroke-width:4}
-.cld .loop text{font:400 40px var(--display);text-anchor:middle}
+.cld .loop text{font:800 40px var(--display);text-anchor:middle}
 .cld .loop.R circle{stroke:#b3452c}.cld .loop.R text{fill:#b3452c}
 .cld .loop.B circle{stroke:var(--Green)}.cld .loop.B text{fill:#2e7d5b}
 .cld .loop .spin{transform-box:fill-box;transform-origin:center;animation:spin 6s linear infinite}
@@ -233,7 +233,7 @@
 /* exercise answers */
 .ex{display:grid;gap:14px}
 .ex label{display:block;font:700 22px/1.3 var(--body);margin-bottom:6px}
-.ex label i{font-style:normal;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--Blue);color:var(--paper);font:400 20px var(--display);margin-right:8px}
+.ex label i{font-style:normal;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--Blue);color:var(--paper);font:800 20px var(--display);margin-right:8px}
 .ex textarea,.ex select{width:100%;font:400 21px/1.35 var(--body);color:var(--ink);background:var(--card);border:2px solid var(--paper-2);border-radius:12px;padding:10px 14px;resize:none}
 .ex textarea{height:96px}
 .ex textarea:focus,.ex select:focus{outline:3px solid var(--Sky);outline-offset:1px}
@@ -249,7 +249,7 @@
 /* eutrophication steps */
 .esteps{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:22px}
 .estep{position:relative;background:var(--card);border:2px solid var(--paper-2);border-radius:14px;padding:14px 16px;font-size:20px;line-height:1.3}
-.estep i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--paper-2);font:400 22px var(--display);font-style:normal;margin-bottom:8px}
+.estep i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--paper-2);font:800 22px var(--display);font-style:normal;margin-bottom:8px}
 .slide.visible .estep{animation:lit 12s infinite}
 .slide.visible .estep i{animation:liti 12s infinite}
 .estep:nth-child(2),.estep:nth-child(2) i{animation-delay:2s!important}
@@ -971,7 +971,7 @@ function cld(svg, { nodes, links, loops = [] }, opts = {}) {
     return [n.x + dx * t, n.y + dy * t];
   };
   const id = svg.id;
-  let out = `<defs><marker id="${id}-ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5d7780"/></marker></defs>`;
+  let out = `<defs><marker id="${id}-ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#586869"/></marker></defs>`;
   links.forEach(([a, b, sign, bend = 40, step = 0], i) => {
     const A = N[a], B = N[b];
     const mx = (A.x + B.x) / 2, my = (A.y + B.y) / 2, len = Math.hypot(B.x - A.x, B.y - A.y);
@@ -1174,11 +1174,11 @@ function drawSoil() {
   soilNow = { practices: chosen.map(p => p.id), loss, sustainable: loss <= TOLERABLE, topsoilLeft: Math.round(left * 100) };
   $('#soil-v').textContent = loss;
   const cat = $('#soil-cat');
-  const [label, col] = loss <= 2 ? ['Regenerating', '#8cc68c'] : loss <= TOLERABLE ? ['Within tolerable loss', '#eccf72'] : ['Losing topsoil fast', '#d9604c'];
+  const [label, col] = loss <= 2 ? ['Regenerating', '#8cc68c'] : loss <= TOLERABLE ? ['Within tolerable loss', '#F6EADC'] : ['Losing topsoil fast', '#d9604c'];
   cat.textContent = label; cat.style.background = col;
   /* hillside: brown topsoil band thins as 50 years of loss add up */
   const top = 18 + 50 * left;
-  $('#soil-hill').innerHTML = `<path d="M0 60 L600 150 L600 170 L0 170Z" fill="#b99a74"/><path d="M0 ${60 - top} L600 ${150 - top} L600 150 L0 60Z" fill="#5b3a22"/><path d="M0 ${60 - top} L600 ${150 - top}" stroke="#75a29f" stroke-width="6"/><text x="10" y="164" style="fill:#fff">Subsoil</text><text x="250" y="164" style="fill:#fff">Topsoil left after 50 years: ${soilNow.topsoilLeft}%</text>`;
+  $('#soil-hill').innerHTML = `<path d="M0 60 L600 150 L600 170 L0 170Z" fill="#b99a74"/><path d="M0 ${60 - top} L600 ${150 - top} L600 150 L0 60Z" fill="#5b3a22"/><path d="M0 ${60 - top} L600 ${150 - top}" stroke="#5F8B8C" stroke-width="6"/><text x="10" y="164" style="fill:#fff">Subsoil</text><text x="250" y="164" style="fill:#fff">Topsoil left after 50 years: ${soilNow.topsoilLeft}%</text>`;
   const dud = chosen.find(p => p.dud);
   $('#soil-msg').textContent = dud ? dud.dud
     : !chosen.length ? 'The field is plowed bare every year. Spend your effort on practices that protect the soil.'

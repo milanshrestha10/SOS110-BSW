@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Lecture 10 Atmosphere, weather, and pollution · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-12-27">
 <style>
 /* === LECTURE-ONLY STYLES === */
@@ -31,22 +31,22 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
 .pl h3{font-size:46px}
 .pl dl{display:grid;grid-template-columns:170px 1fr;gap:10px 18px;font-size:24px;line-height:1.35}
 .pl dt{font-weight:700;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;font-size:18px;padding-top:4px}
-.vs{font:400 60px var(--display);color:var(--golden)}
+.vs{font:800 60px var(--display);color:var(--golden)}
 .take{margin-top:36px;background:var(--Blue);color:var(--paper);border-radius:18px;padding:26px 36px;font-size:30px;line-height:1.4}
 .take b{display:block;font:700 18px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--golden);margin-bottom:6px}
 /* chain: society, economy, environment */
 .chain{display:flex;align-items:stretch;gap:16px;margin:6px 0 34px}
 .chain div{flex:1;background:var(--card);border:2px solid var(--paper-2);border-radius:16px;padding:18px 22px;font-size:23px;line-height:1.35}
-.chain div b{display:block;font:400 30px var(--display);color:var(--Blue)}
-.chain i{font:400 40px var(--display);color:var(--golden);align-self:center;font-style:normal}
+.chain div b{display:block;font:800 30px var(--display);color:var(--Blue)}
+.chain i{font:800 40px var(--display);color:var(--golden);align-self:center;font-style:normal}
 /* good vs bad ozone table */
 .otab{width:100%;border-collapse:collapse;font-size:24px;line-height:1.35}
-.otab th{text-align:left;font:400 38px var(--display);padding:0 18px 14px}
+.otab th{text-align:left;font:800 38px var(--display);padding:0 18px 14px}
 .otab th.good{color:#2e7d5b}.otab th.bad{color:#b3452c}
 .otab td{padding:13px 18px;border-top:1px solid var(--paper-2);vertical-align:top}
 .otab td:first-child{width:220px;padding-left:0;font:700 18px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding-top:17px}
 /* layers diagram */
-.eq{display:flex;align-items:center;gap:22px;font:400 38px var(--display);margin:24px 0 34px}
+.eq{display:flex;align-items:center;gap:22px;font:800 38px var(--display);margin:24px 0 34px}
 .eq .p{background:var(--card);border:2px solid var(--paper-2);border-radius:16px;padding:18px 26px;text-align:center}
 .eq .p small{display:block;font:400 21px var(--body);color:var(--mute);margin-top:6px}
 .eq .o3{background:var(--Blue);color:var(--paper);border-color:var(--Blue)}
@@ -54,12 +54,12 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
 .timeline{display:grid;grid-template-columns:repeat(6,1fr);gap:0;margin-top:30px;border-top:6px solid var(--golden)}
 .timeline div{padding:26px 22px 0 0;position:relative}
 .timeline div::before{content:'';position:absolute;top:-17px;left:0;width:28px;height:28px;border-radius:50%;background:var(--Blue);border:5px solid var(--paper)}
-.timeline b{display:block;font:400 48px var(--display);color:var(--Blue)}
+.timeline b{display:block;font:800 48px var(--display);color:var(--Blue)}
 .timeline p{font-size:23px;line-height:1.4}
 /* stat blocks */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:34px}
 .stats div{border-left:6px solid var(--golden);padding:4px 0 4px 20px}
-.stats b{display:block;font:400 50px/1.05 var(--display);color:var(--Blue);font-variant-numeric:tabular-nums}
+.stats b{display:block;font:800 50px/1.05 var(--display);color:var(--Blue);font-variant-numeric:tabular-nums}
 .stats span{font-size:21px;line-height:1.35;color:var(--mute);display:block;margin-top:6px}
 .stats.col{grid-template-columns:1fr 1fr;margin-top:0;row-gap:34px}
 .src{font-size:18px;color:var(--mute);margin-top:22px}
@@ -76,7 +76,7 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
 .game{display:grid;grid-template-columns:1fr 1fr 470px;gap:30px;align-items:start}
 .side{background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:20px 22px 18px}
 .side.dem{border-top:8px solid var(--Green)}.side.sup{border-top:8px solid var(--Blue)}
-.side-h b{display:block;font:400 34px/1.1 var(--display)}
+.side-h b{display:block;font:800 34px/1.1 var(--display)}
 .side-h span{display:block;font-size:20px;color:var(--mute);margin:4px 0 12px}
 .slider.mini{margin:0 0 12px}.slider.mini label{font-size:20px;margin-bottom:4px}.slider.mini output{font-size:24px}
 .hand{display:grid;gap:8px}
@@ -101,7 +101,7 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
 .bar-sv .lim{stroke:#b3452c;stroke-width:3;stroke-dasharray:6 5}
 .readouts{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left}
 .readouts span{display:block;font-size:19px;color:var(--mute)}
-.readouts b{font:400 60px/1.05 var(--display);font-variant-numeric:tabular-nums}
+.readouts b{font:800 60px/1.05 var(--display);font-variant-numeric:tabular-nums}
 .pw{position:relative;height:30px;border-radius:15px;background:var(--paper-2);margin:8px 0;overflow:hidden}
 .pw i{position:absolute;left:0;top:0;bottom:0;background:var(--Sky);transition:width .3s var(--ease),background .3s}
 .pw em{position:absolute;left:83.3%;top:-4px;bottom:-4px;width:4px;background:var(--ink)}
@@ -113,7 +113,7 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
 /* where pollution comes from: 100% stacked bars, one row per pollutant */
 .src-bars{display:grid;gap:12px}
 .sb-row{display:grid;grid-template-columns:120px 1fr;align-items:center;gap:18px}
-.sb-row>b{font:400 32px var(--display);color:var(--ink)}
+.sb-row>b{font:800 32px var(--display);color:var(--ink)}
 .sb-bar{display:flex;height:58px;border-radius:10px;overflow:hidden;background:var(--paper-2)}
 .sb-bar i{display:flex;align-items:center;justify-content:center;font:700 20px var(--body);font-style:normal;color:#fff;font-variant-numeric:tabular-nums;border-right:2px solid var(--paper)}
 .sb-bar i:last-child{border-right:0}
@@ -697,7 +697,7 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
         <span class="tag">Your turn</span>
         <p>Each step down the pH scale is <b>10 times</b> more acidic. Compare two samples:</p>
         <div style="display:flex;gap:12px;align-items:center;margin:18px 0;flex-wrap:wrap"><select class="field" id="ph-a"></select><span>vs</span><select class="field" id="ph-b"></select></div>
-        <p id="ph-out" style="font:400 36px/1.25 var(--display)"></p>
+        <p id="ph-out" style="font:800 36px/1.25 var(--display)"></p>
       </div>
     </div>
   </div>
@@ -767,7 +767,7 @@ select.field{width:auto;font-size:28px;padding:10px 16px}
   <div class="band-num reveal">L<em>10</em></div>
   <div class="band-text reveal d2">Atmosphere, weather, and pollution<small>Questions? Ask in class or come to office hours.</small></div>
   <div class="title-k reveal">The takeaway</div>
-  <p class="reveal d2" style="position:absolute;left:740px;top:260px;width:1060px;font:400 50px/1.2 var(--display)">Our socio-economic factors disrupt natural cycles and processes, but we should also be responsible for the <em style="color:var(--Sky);font-style:normal">solutions</em>.</p>
+  <p class="reveal d2" style="position:absolute;left:740px;top:260px;width:1060px;font:800 50px/1.2 var(--display)">Our socio-economic factors disrupt natural cycles and processes, but we should also be responsible for the <em style="color:var(--Sky);font-style:normal">solutions</em>.</p>
   <ol class="num reveal d3" style="position:absolute;left:740px;top:540px;width:1060px;font-size:28px">
     <li>The atmosphere is Earth's life support; human activity changes its composition and heat.</li>
     <li>The Montreal Protocol shows global cooperation and innovation can repair the ozone layer.</li>
@@ -918,7 +918,7 @@ function ozone(demand, p, supply) {
   const v = Object.entries(VOC).reduce((s, [k, w]) => s + w * (1 - (cut['v' + k] || 0)), 0) / 100;
   return BG + LOCAL * n ** 1.1 * v ** 0.5;
 }
-const AQI = [[54, 'Good', '#8cc68c'], [70, 'Moderate', '#eccf72'], [85, 'Unhealthy for sensitive groups', '#f0a45a'], [105, 'Unhealthy', '#d9604c']];
+const AQI = [[54, 'Good', '#8cc68c'], [70, 'Moderate', '#F6EADC'], [85, 'Unhealthy for sensitive groups', '#f0a45a'], [105, 'Unhealthy', '#d9604c']];
 const ozP = $('#oz-p');
 const ozD = hand($('#oz-demand'), OZ_DEMAND, { limit: 3, onChange: drawOz, costLabel: () => '1 day' });
 const ozS = hand($('#oz-supply'), OZ_SUPPLY, { budget: 10, onChange: drawOz, costLabel: c => `$${c.cost}M` });

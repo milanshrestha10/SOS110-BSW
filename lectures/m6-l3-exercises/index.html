@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Class Exercise 19 · Environmental health and justice · SOS110</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Archivo+Narrow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-11-05a">
 <link rel="stylesheet" href="../m5-l2-fews-nexus-energy/lecture.css?v=2026-10-21c">
 <style>
@@ -39,21 +39,21 @@
 .three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:26px}
 .three .col{background:var(--card);border:2px solid var(--paper-2);border-top:8px solid var(--Sky);border-radius:16px;padding:18px 22px}
 .three .col.s{border-top-color:var(--golden)}.three .col.e{border-top-color:#2e7d5b}
-.three h3{font:400 34px var(--display);margin:0 0 6px}.three .d{font-size:20px;color:var(--mute);margin-bottom:10px}
+.three h3{font:800 34px var(--display);margin:0 0 6px}.three .d{font-size:20px;color:var(--mute);margin-bottom:10px}
 .three .chipsel{flex-direction:column;align-items:stretch}.three .chipsel button{text-align:left;font-size:21px;border-radius:14px;line-height:1.25}
 /* exercise 3, part 2: world map of the largest cities */
 .ref .mapyrs{position:absolute;left:74px;top:236px;display:flex;gap:12px}
-.ref .mapyrs button{font:700 28px var(--rbody);border:2px solid #2b2b2b;background:#fff;color:#2b2b2b;border-radius:999px;padding:6px 28px;cursor:pointer;transition:transform .16s var(--out),background-color .16s ease,color .16s ease}
+.ref .mapyrs button{font:700 28px var(--rbody);border:2px solid #1E2829;background:#fff;color:#1E2829;border-radius:999px;padding:6px 28px;cursor:pointer;transition:transform .16s var(--out),background-color .16s ease,color .16s ease}
 .ref .mapyrs button:active{transform:scale(.97)}
 .ref .mapyrs button.on{background:var(--red);border-color:var(--red);color:#fff}
 .ref .mapbox{position:absolute;left:74px;right:74px;top:304px}
 .ref .mapbox>svg{display:block;width:100%;height:auto;border-radius:14px}
 .ref .mkey{display:flex;gap:12px;align-items:center;font:400 24px var(--rbody);color:#555;margin-top:10px}
 .ref .mread{position:absolute;left:74px;right:74px;bottom:20px;margin:0;font:400 30px/1.25 var(--rbody)}
-#mdots circle{fill:#C4851C;fill-opacity:.6;stroke:#2b2b2b;stroke-width:1.6;transition:r .5s var(--out)}
-#mlab text{font:700 15px 'Archivo Narrow',Arial,sans-serif;fill:#2b2b2b;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
+#mdots circle{fill:#C88B4B;fill-opacity:.6;stroke:#1E2829;stroke-width:1.6;transition:r .5s var(--out)}
+#mlab text{font:700 15px 'Inter',sans-serif;fill:#1E2829;paint-order:stroke;stroke:#fff;stroke-width:3.5px;stroke-linejoin:round}
 #mlab text tspan.v{font-weight:400}
-#mlead line{stroke:#2b2b2b;stroke-width:1.2}
+#mlead line{stroke:#1E2829;stroke-width:1.2}
 @media (prefers-reduced-motion:reduce){#mdots circle{transition:none}}
 /* exercises 3 and 4: Our World in Data city chart */
 .cityframe{position:relative;width:100%;height:600px;border-radius:18px;overflow:hidden;background:var(--card);border:2px solid var(--paper-2)}
@@ -67,10 +67,10 @@
 /* sorting quiz (exercise 3) */
 .srt{display:grid;grid-template-columns:600px 1fr;gap:44px;flex:1;min-height:0;align-items:stretch}
 .srt-def{display:grid;gap:16px;align-content:start}.srt-def .sc{font-size:27px}
-.srt-score{font:400 48px var(--display);color:var(--Blue)}.srt-score span{color:var(--accent)}
+.srt-score{font:800 48px var(--display);color:var(--Blue)}.srt-score span{color:var(--accent)}
 .srt-card{background:var(--card);border:3px solid var(--paper-2);border-radius:20px;padding:34px 44px;display:flex;flex-direction:column;gap:22px}
 .srt-no{font:700 20px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
-.srt-q{font:400 52px/1.2 var(--display);min-height:200px}
+.srt-q{font:800 52px/1.2 var(--display);min-height:200px}
 .srt-btns{display:flex;gap:18px;flex-wrap:wrap}
 .srt-btns .btn{font-size:30px;padding:16px 36px}
 .srt-btns .btn.right{background:#2e7d5b;border-color:#2e7d5b;color:#fff}.srt-btns .btn.wrong{background:#b3452c;border-color:#b3452c;color:#fff}
@@ -97,27 +97,27 @@ p,li{text-wrap:pretty}
 .sp{display:grid;grid-template-columns:1120px 1fr;gap:36px;flex:1;min-height:0;align-items:stretch}
 .sp .rows{display:grid;gap:18px;align-content:start}
 .sp .nb{display:grid;grid-template-columns:270px 290px 1fr;gap:18px;align-items:center;background:var(--card);border:2px solid var(--paper-2);border-left:8px solid var(--Sky);border-radius:14px;padding:22px 20px}
-.sp .nb h3{font:400 38px var(--display);margin:0}.sp .nb small{display:block;font:400 20px var(--body);color:var(--mute)}
+.sp .nb h3{font:800 38px var(--display);margin:0}.sp .nb small{display:block;font:400 20px var(--body);color:var(--mute)}
 .sp .amt{display:flex;align-items:center;gap:12px}
 .sp .amt button{font:700 34px var(--body);width:56px;height:56px;border-radius:14px;border:2px solid var(--Blue);background:#fff;color:var(--Blue);cursor:pointer;line-height:1}
 .sp .amt button:disabled{opacity:.35;cursor:not-allowed}
-.sp .amt b{font:400 34px var(--display);min-width:130px;text-align:center}
+.sp .amt b{font:800 34px var(--display);min-width:130px;text-align:center}
 .sp .risk{display:grid;grid-template-columns:1fr 64px;gap:12px;align-items:center}
 .sp .bar2{height:38px;background:var(--paper-2);border-radius:8px;overflow:hidden}
 .sp .bar2 i{display:block;height:100%;background:#b3452c;border-radius:0 8px 8px 0;transition:width .3s var(--io)}
-.sp .risk b{font:400 38px var(--display);text-align:right}
+.sp .risk b{font:800 38px var(--display);text-align:right}
 .sp .tabs{display:flex;gap:12px;margin-bottom:6px}
 .sp .tabs button{font:700 26px var(--body);border:2px solid var(--Blue);background:#fff;color:var(--Blue);border-radius:999px;padding:10px 28px;cursor:pointer}
 .sp .tabs button.on{background:var(--Blue);color:#fff}
 .sp .side{display:grid;gap:14px;align-content:start}
 .sp .cmpt{width:100%;border-collapse:collapse;font-size:28px}
 .sp .cmpt th{font:700 17px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-align:left;padding:6px 8px}
-.sp .cmpt td{padding:8px;border-top:2px solid var(--paper-2)}.sp .cmpt td.n{font:400 32px var(--display)}
-.sp .left{font:400 40px var(--display)}.sp .left span{color:var(--accent)}
+.sp .cmpt td{padding:8px;border-top:2px solid var(--paper-2)}.sp .cmpt td.n{font:800 32px var(--display)}
+.sp .left{font:800 40px var(--display)}.sp .left span{color:var(--accent)}
 .role{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 10px}
 .role .btn{font-size:28px;padding:12px 28px}
-.rolebadge{font:400 46px var(--display);padding:6px 24px;border-radius:14px;color:#fff;background:#2e7d5b}.rolebadge.against{background:#b3452c}
-.claim{background:var(--Blue);color:#fff;border-radius:18px;padding:20px 30px;font:400 40px/1.2 var(--display)}
+.rolebadge{font:800 46px var(--display);padding:6px 24px;border-radius:14px;color:#fff;background:#2e7d5b}.rolebadge.against{background:#b3452c}
+.claim{background:var(--Blue);color:#fff;border-radius:18px;padding:20px 30px;font:800 40px/1.2 var(--display)}
 .claim b{display:block;font:700 18px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--golden);margin-bottom:6px}
 .arg{display:grid;grid-template-columns:1fr 1fr;gap:34px;flex:1;min-height:0}
 .arg .ex label{font-size:26px}.arg .ex textarea{height:150px;font-size:26px}
@@ -211,8 +211,8 @@ p,li{text-wrap:pretty}
     <div class="hi reveal d3">
       <figure class="fig plain" style="margin:0"><img src="img/phoenix-heat-island.jpg" alt="Climate Central map of urban heat island intensity in Phoenix, Arizona, by census block group, with an inset profile showing 5 pm and 5 am temperatures from desert through xeric residential, freeway, urban core, park, mesic residential and agriculture. Hottest areas are the dense urban core; parks and green areas are cooler."><figcaption style="position:static;color:#444;background:transparent;font-size:24px;padding:10px 4px 0">Source: Climate Central and the City of Phoenix.</figcaption></figure>
       <div class="hic">
-        <div class="card" style="border-top:8px solid #b3452c;padding:20px 28px"><span class="tag">1 · The “Equality” trap</span><h3 style="font:400 36px var(--display);margin:0 0 6px">Uniform allocation: the same dollars everywhere</h3><p style="font-size:24px;line-height:1.32;margin:0">Every neighborhood gets an equal share. It sounds fair, but Arcadia already has shade and South Phoenix has almost none, so the hottest block is still the hottest.</p></div>
-        <div class="card" style="border-top:8px solid #2e7d5b;padding:20px 28px"><span class="tag">2 · The “Equity” pivot</span><h3 style="font:400 36px var(--display);margin:0 0 6px">Needs-based allocation: more where the need is greatest</h3><p style="font-size:24px;line-height:1.32;margin:0">Put more of the money into the hottest, least-shaded blocks. The same budget lowers the heat where people are most at risk. You will test both in this exercise.</p></div>
+        <div class="card" style="border-top:8px solid #b3452c;padding:20px 28px"><span class="tag">1 · The “Equality” trap</span><h3 style="font:800 36px var(--display);margin:0 0 6px">Uniform allocation: the same dollars everywhere</h3><p style="font-size:24px;line-height:1.32;margin:0">Every neighborhood gets an equal share. It sounds fair, but Arcadia already has shade and South Phoenix has almost none, so the hottest block is still the hottest.</p></div>
+        <div class="card" style="border-top:8px solid #2e7d5b;padding:20px 28px"><span class="tag">2 · The “Equity” pivot</span><h3 style="font:800 36px var(--display);margin:0 0 6px">Needs-based allocation: more where the need is greatest</h3><p style="font-size:24px;line-height:1.32;margin:0">Put more of the money into the hottest, least-shaded blocks. The same budget lowers the heat where people are most at risk. You will test both in this exercise.</p></div>
       </div>
     </div>
     <p class="src reveal d4" style="margin-top:12px">Map shows urban heat island intensity (°F) by census block group. The tree cover, air conditioning and heat risk numbers used in the exercise are made-up teaching numbers, not real data for these neighborhoods.</p>
@@ -231,9 +231,9 @@ p,li{text-wrap:pretty}
       <button class="row mr" type="button" data-open="b-link" style="--i:3"><span class="n">3</span><span><b>Linkages</b><span class="d">How shade, heat, health, money and voice connect</span></span><span class="ic" data-ic="b-link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-route"/></svg></span></button>
       <button class="row mr" type="button" data-open="b-ans" style="--i:4"><span class="n">4</span><span><b>Your guess (submits)</b><span class="d">Before you spend, make a prediction</span></span><span class="ic" data-ic="b-ans"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-pencil"/></svg></span></button>
     </div>
-    <div class="photo" style="background:#f7f5ef">
-      <svg viewBox="0 0 700 900" role="img" aria-label="Four neighborhood strips from top to bottom: Arcadia with many trees, Garfield District with some trees, South Scottsdale with few trees, and South Phoenix with almost none and a factory." style="position:absolute;inset:0;width:100%;height:100%;display:block" font-family="'Archivo Narrow',Arial,sans-serif">
-        <rect width="700" height="900" fill="#f7f5ef"/>
+    <div class="photo" style="background:#F5F7F6">
+      <svg viewBox="0 0 700 900" role="img" aria-label="Four neighborhood strips from top to bottom: Arcadia with many trees, Garfield District with some trees, South Scottsdale with few trees, and South Phoenix with almost none and a factory." style="position:absolute;inset:0;width:100%;height:100%;display:block" font-family="'Inter',sans-serif">
+        <rect width="700" height="900" fill="#F5F7F6"/>
         <g id="bandsvg"></g>
       </svg>
     </div>
@@ -307,9 +307,9 @@ p,li{text-wrap:pretty}
     <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Debrief · type a sentence or two for each question, then submit</div>
     <h2 class="reveal d2" style="font-size:58px;margin-bottom:10px">What did we <em>learn</em>?</h2>
     <div class="dbf reveal d3">
-      <div><label><i style="font:400 28px var(--display);color:var(--accent);margin-right:8px">1</i>Which round gave the better result, and why? Think about the hottest block and the total heat risk.</label><textarea id="db1" maxlength="500" placeholder="Type here"></textarea></div>
-      <div><label><i style="font:400 28px var(--display);color:var(--accent);margin-right:8px">2</i>Who had no say in your plan? How could you give them a voice in the decision?</label><textarea id="db2" maxlength="500" placeholder="Type here"></textarea></div>
-      <div><label><i style="font:400 28px var(--display);color:var(--accent);margin-right:8px">3</i>Finish this sentence: "A business decision where equity beats equality is…"</label><textarea id="db3" maxlength="500" placeholder="Type here"></textarea></div>
+      <div><label><i style="font:800 28px var(--display);color:var(--accent);margin-right:8px">1</i>Which round gave the better result, and why? Think about the hottest block and the total heat risk.</label><textarea id="db1" maxlength="500" placeholder="Type here"></textarea></div>
+      <div><label><i style="font:800 28px var(--display);color:var(--accent);margin-right:8px">2</i>Who had no say in your plan? How could you give them a voice in the decision?</label><textarea id="db2" maxlength="500" placeholder="Type here"></textarea></div>
+      <div><label><i style="font:800 28px var(--display);color:var(--accent);margin-right:8px">3</i>Finish this sentence: "A business decision where equity beats equality is…"</label><textarea id="db3" maxlength="500" placeholder="Type here"></textarea></div>
       <div class="go-row"><button class="btn" type="button" id="db-save">Submit my debrief</button><span class="status" id="db-status"></span></div>
     </div>
   </div>
@@ -339,10 +339,10 @@ const EQ = [5, 5, 5, 5];
 
 /* === NEIGHBORHOOD PICTURE (slide 3) === */
 $('#bandsvg').innerHTML = NB.map((b, i) => {
-  const y = 24 + i * 218, houses = [0, 1, 2, 3, 4].map(k => `<rect x="${40 + k * 74}" y="${y + 100}" width="56" height="52" fill="#2b2b2b"/><path d="M${34 + k * 74} ${y + 102}L${68 + k * 74} ${y + 76}L${102 + k * 74} ${y + 102}Z" fill="#8a6a14"/>`).join('');
+  const y = 24 + i * 218, houses = [0, 1, 2, 3, 4].map(k => `<rect x="${40 + k * 74}" y="${y + 100}" width="56" height="52" fill="#1E2829"/><path d="M${34 + k * 74} ${y + 102}L${68 + k * 74} ${y + 76}L${102 + k * 74} ${y + 102}Z" fill="#8a6a14"/>`).join('');
   const trees = Array.from({ length: b.trees }, (_, k) => `<rect x="${62 + k * 40}" y="${y + 126}" width="8" height="30" fill="#1d5a40"/><circle cx="${66 + k * 40}" cy="${y + 116}" r="22" fill="#2e7d5b"/>`).join('');
   const heat = Math.round(b.base);
-  return `<rect x="14" y="${y}" width="672" height="200" rx="16" fill="#fff" stroke="#2b2b2b" stroke-width="4"/><text x="36" y="${y + 50}" font-size="38" font-weight="700" fill="#2b2b2b">${b.n}</text><text x="664" y="${y + 50}" text-anchor="end" font-size="30" font-weight="700" fill="#b3452c">Heat risk ${heat}</text>${houses}${trees}<rect x="14" y="${y + 160}" width="672" height="40" rx="0" fill="#e4d8bd"/><text x="36" y="${y + 188}" font-size="24" font-weight="700" fill="#2b2b2b">${b.note}</text>`;
+  return `<rect x="14" y="${y}" width="672" height="200" rx="16" fill="#fff" stroke="#1E2829" stroke-width="4"/><text x="36" y="${y + 50}" font-size="38" font-weight="700" fill="#1E2829">${b.n}</text><text x="664" y="${y + 50}" text-anchor="end" font-size="30" font-weight="700" fill="#b3452c">Heat risk ${heat}</text>${houses}${trees}<rect x="14" y="${y + 160}" width="672" height="40" rx="0" fill="#e4d8bd"/><text x="36" y="${y + 188}" font-size="24" font-weight="700" fill="#1E2829">${b.note}</text>`;
 }).join('');
 
 /* === ATTENDANCE === */
