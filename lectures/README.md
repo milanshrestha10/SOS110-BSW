@@ -123,3 +123,29 @@ Web preview: `lectures/design-system-reference-layouts/` (22 slides). Editable P
 
 ## Brand versions of reference layouts (design ideas only)
 `lectures/design-system-brand-layouts/` has 24 slides: the Pitch Deck (gold) and Gesture layouts redrawn in the Milan Brand colors and fonts (Alabaster, Slate/Deep Teal, Ochre CTA with Ink text; Inter Tight ExtraBold, Inter, Lora), plus two Magic Morph ideas (slanted panel with laptop, slanted card with slanted photo frames). PowerPoint versions: `SOS110-Brand-Pitch-Layouts.pptx`, `SOS110-Brand-Pattern-Layouts.pptx`, `SOS110-Brand-Slant-Layouts.pptx` in project files `templates/`.
+
+## Teaching layouts (20 slides)
+`lectures/design-system-teaching-layouts/` holds 20 layouts in Milan Brand colors and fonts, also shown in the brand book. Copy a `<section class="slide gref">` and its `.gref`/`.gi` styles into a deck. PowerPoint version: `SOS110-Teaching-Layouts.pptx` in project files `templates/`. Numbers and photos are samples: replace them.
+
+| # | Layout |
+|---|---|
+| 1 | Diagonal photo cover |
+| 2 | Roadmap over photo |
+| 3 | Mosaic: why it matters |
+| 4 | Instructor or expert statement |
+| 5 | Header band and four points |
+| 6 | Goals, photo and big number |
+| 7 | Diagonal corners, worked steps |
+| 8 | Bars with an explainer card |
+| 9 | Formula and three cases |
+| 10 | Photo with a key-terms panel |
+| 11 | Coordinate map: impact and effort |
+| 12 | Tall photo and stepped cards |
+| 13 | Section opener with corner cuts |
+| 14 | Budget table and formula |
+| 15 | Bar chart with split panels |
+| 16 | Trend line with a checkpoint |
+| 17 | Key sentence and four numbers |
+| 18 | Learning check with corner cuts |
+| 19 | Stepped homework cards |
+| 20 | Closing with a key-takeaway table |
