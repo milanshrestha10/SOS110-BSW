@@ -56,7 +56,7 @@ button:disabled{background:#c9c4b6;color:#fff;cursor:not-allowed;transform:none}
 <main class="wrap">
   <div class="kick">SOS110 · Review</div>
   <h1>Mid-term quizzes</h1>
-  <p class="lead">Each module has a bank of 40 questions that test whether you understand the ideas. Every attempt gives you 10 questions picked at random from the bank. You have 3 attempts per module, and your best score counts.</p>
+  <p class="lead">Each module has its own bank of questions that test whether you understand the ideas. Every attempt gives you 10 questions picked at random from the bank. You have 3 attempts per module, and your best score counts.</p>
 
   <section id="home">
     <div class="group">Mid-term 1 · Modules 1 to 3</div><div class="mods" id="g1"></div>
@@ -86,12 +86,12 @@ button:disabled{background:#c9c4b6;color:#fff;cursor:not-allowed;transform:none}
   </section>
 </main>
 
-<script src="q1.js"></script><script src="q2.js"></script><script src="q3.js"></script>
-<script src="q4.js"></script><script src="q5.js"></script><script src="q6.js"></script>
+<script src="q1.js?v=2026-12-30"></script><script src="q2.js?v=2026-12-30"></script><script src="q3.js?v=2026-12-30"></script>
+<script src="q4.js?v=2026-12-30"></script><script src="q5.js?v=2026-12-30"></script><script src="q6.js?v=2026-12-30"></script>
 <script>
 (function(){
 var TITLES={1:'Our Planet and Sustainability Thinking',2:'Human Impacts on Ecosystems and Ecosystem Services',3:'Healthy Life-Supporting Systems',4:'Earth Systems Dynamics and Biogeochemical Cycles',5:'Complex Sustainability Challenges - 1',6:'Complex Sustainability Challenges - 2'};
-var PICK=10,MAX=3,KEY='sos110-midterm-quiz-v1';
+var PICK=10,MAX=3,KEY='sos110-midterm-quiz-v2';
 var $=function(i){return document.getElementById(i)};
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
 function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
