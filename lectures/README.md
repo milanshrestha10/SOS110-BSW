@@ -91,3 +91,32 @@ Use it for an exercise where students tap icons to read short context panels bef
 ## Glossary rule for every deck (Dec 20, 2026 glossary)
 
 A deck's key terms are the glossary topics listed for its session in `course.json` (`modules[].sessions[].terms`), shown as flip cards that use the glossary definition and example. Don't hard-code old term names or write your own definitions; if a deck needs an extra word, add it to `supporting_terms` and list it in the session's `extra_terms`. Draw the cards with `renderTerms(el, d.keyTerms)` from `shared/course.js`; keep a slide to 8 cards or fewer, and split longer lists over two slides. The first lecture of a module shows the module slide before the key terms slide. Lecture 1 and Lecture 2 are the models.
+
+## Slide layout library (deck design)
+
+Eleven ready-made layouts live in `shared/layouts.css` and are shown in `lectures/design-system-layouts/`. Use them on a `<section class="slide lay lay-NAME">`. They follow the Milan Brand: 60% Alabaster, 30% Slate or Deep Teal, 10% Ochre. Dark slides use Deep Teal, never black.
+
+| Class | Use it for |
+|---|---|
+| `lay-circle` | Cover with a big circle and a wide photo |
+| `lay-road` | Roadmap or agenda with times |
+| `lay-intro` | Introduction with a side band and a circle photo |
+| `lay-state` | One big statement on Deep Teal |
+| `lay-stat` | Photo on the left, one big number on the right |
+| `lay-pills` | Four rounded stat pills |
+| `lay-chart` | Bar chart with a question panel |
+| `lay-steps` | Five numbered step cards |
+| `lay-people` | Photo cards on a slate band (cases or people) |
+| `lay-mv` | Two columns and a quote bar |
+| `lay-end` | Closing slide with the logo and an Ochre button |
+
+A PowerPoint copy (editable shapes) is kept in the project files at `templates/SOS110-Slide-Layouts.pptx` and `.potx`.
+
+### Reference series (exact reproductions)
+
+Two extra series reproduce reference decks exactly, with their own fonts and colors. They are separate from the Milan Brand layouts above, so use them only when you want that look.
+
+- **Gold series** (10 layouts): yellow #FDC500 with grays, Montserrat, Roboto and Merriweather.
+- **Gesture series** (12 layouts): teal, blue and green gradients, Open Sans and Josefin Sans.
+
+Web preview: `lectures/design-system-reference-layouts/` (22 slides). Editable PowerPoint files are in the project files under `templates/`: `SOS110-Gold-Series.pptx` and `SOS110-Gesture-Series.pptx`. The photos are stand-ins from the lectures. The generator spec is kept in the project files so layouts can be extended.

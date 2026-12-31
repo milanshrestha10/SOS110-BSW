@@ -1,0 +1,94 @@
+/* SOS110 slide layout library (Milan Brand). Inspired by two reference sets: a sage nonprofit brochure and a teal/dark teaching deck.
+   Rules: 60% Alabaster, 30% Slate/Deep Teal, 10% Ochre. Dark slides use Deep Teal, never black. CTA and highlights use Ochre with Ink text.
+   Use on a <section class="slide lay lay-NAME">. Slides are 1920x1080. */
+.lay{--al:#F5F7F6;--sl:#5F8B8C;--dp:#355354;--oc:#C88B4B;--ink:#1E2829;--qt:#586869;--tn:#F6EADC;background:var(--al);color:var(--ink);font-family:Inter,sans-serif;overflow:hidden}
+.lay h2{font:800 76px/1.04 'Inter Tight',sans-serif;letter-spacing:-.01em;margin:0}
+.lay h2 em{color:var(--oc);font-style:normal}
+.lay h3{font:800 38px/1.12 'Inter Tight',sans-serif;margin:0 0 10px}
+.lay p{font-size:31px;line-height:1.45;margin:0}
+.lay .kick{font:700 22px 'Inter Tight',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--oc);margin-bottom:18px}
+.lay .abs{position:absolute}
+.lay img{display:block;object-fit:cover}
+.lay .num{font:800 120px/1 'Inter Tight',sans-serif;letter-spacing:-.02em}
+.lay .dark{background:var(--dp);color:#fff}
+.lay .dark h2,.lay .dark h3{color:#fff}
+.lay .dark p{color:#DDE8E7}
+.lay .tag{display:inline-block;background:var(--oc);color:var(--ink);font:700 22px 'Inter Tight';letter-spacing:.08em;text-transform:uppercase;padding:8px 18px;border-radius:99px}
+.lay .quote{font:italic 500 40px/1.35 Lora,serif}
+/* 1 cover-circle: big slate circle bleeding off the left, photo inside it */
+.lay-circle .ring{left:-360px;top:380px;width:1100px;height:1100px;border-radius:50%;background:var(--sl)}
+.lay-circle .pic{left:300px;top:430px;right:0;bottom:0;border-radius:540px 0 0 0;overflow:hidden}
+.lay-circle .pic img{width:100%;height:100%}
+.lay-circle .ttl{left:140px;top:110px;width:1100px}
+.lay-circle h2{font-size:104px}
+/* 2 roadmap: dark left panel with numbered blocks, light right with ruled list */
+.lay-road .l{left:0;top:0;bottom:0;width:820px;padding:120px 80px}
+.lay-road .l .item{border-top:2px solid rgba(255,255,255,.35);padding:26px 0 40px}
+.lay-road .l .item b{font:800 64px 'Inter Tight';color:var(--oc);margin-right:20px}
+.lay-road .r{left:900px;top:120px;right:120px}
+.lay-road .r div{display:flex;justify-content:space-between;border-bottom:2px solid #cfd9d8;padding:26px 0;font:600 34px Inter}
+.lay-road .r span{color:var(--qt)}
+/* 3 intro: left band, circle photo on the right */
+.lay-intro .bnd{left:0;top:0;bottom:0;width:640px;background:var(--dp);padding:130px 70px;color:#fff}
+.lay-intro .bnd h2{color:#fff}
+.lay-intro .disc{left:760px;top:170px;width:700px;height:700px;border-radius:50%;overflow:hidden;border:14px solid #fff;box-shadow:0 10px 40px rgba(30,40,41,.18)}
+.lay-intro .disc img{width:100%;height:100%}
+.lay-intro .txt{left:1520px;top:170px;width:330px}
+.lay-intro .txt p{font-size:26px}
+/* 4 statement: Deep Teal, one big sentence, ochre highlight */
+.lay-state{background:var(--dp)!important;color:#fff}
+.lay-state .box{left:150px;top:190px;width:1250px}
+.lay-state .box p{font:800 78px/1.12 'Inter Tight';color:#fff}
+.lay-state .box em{color:var(--oc);font-style:normal}
+.lay-state .side{right:0;top:0;bottom:0;width:430px;background:var(--sl)}
+.lay-state .side img{width:100%;height:100%}
+/* 5 photo + stat panel */
+.lay-stat .ph{left:0;top:0;bottom:0;width:1180px}
+.lay-stat .ph img{width:100%;height:100%}
+.lay-stat .pn{left:1180px;top:0;right:0;bottom:0;background:var(--sl);color:#fff;padding:150px 80px}
+.lay-stat .pn .num{font-size:220px;color:#fff}
+.lay-stat .pn li{list-style:none;font:600 30px/1.3 Inter;margin:20px 0;padding-left:46px;position:relative}
+.lay-stat .pn li:before{content:"";position:absolute;left:0;top:10px;width:22px;height:22px;border-radius:50%;background:var(--oc)}
+.lay-stat .cap{left:100px;bottom:90px;width:900px;background:rgba(245,247,246,.94);padding:36px 44px;border-radius:0 24px 0 0}
+/* 6 pills: rounded stat pills like the brochure */
+.lay-pills .top{left:140px;top:110px;width:1500px}
+.lay-pills .row{left:140px;right:140px;top:380px;display:flex;gap:44px}
+.lay-pills .pill{flex:1;background:var(--sl);color:#fff;border-radius:200px;padding:130px 30px 120px;text-align:center}
+.lay-pills .pill.alt{background:var(--dp)}
+.lay-pills .pill .num{font-size:128px;color:#fff}
+.lay-pills .pill p{color:#fff;font-size:28px;margin-top:14px}
+.lay-pills .pill.hi{background:var(--oc);color:var(--ink)}
+.lay-pills .pill.hi .num,.lay-pills .pill.hi p{color:var(--ink)}
+/* 7 chart: bars with a teal side panel */
+.lay-chart .cl{left:120px;top:120px;width:1060px;bottom:110px}
+.lay-chart .bars{display:flex;align-items:flex-end;gap:50px;height:620px;border-bottom:3px solid var(--ink);margin-top:50px}
+.lay-chart .bars div{flex:1;background:var(--sl);color:#fff;font:800 70px 'Inter Tight';text-align:center;padding-top:16px;border-radius:12px 12px 0 0}
+.lay-chart .bars div.hi{background:var(--oc);color:var(--ink)}
+.lay-chart .lab{display:flex;gap:50px;font:600 26px Inter;color:var(--qt);margin-top:14px}.lay-chart .lab span{flex:1;text-align:center}
+.lay-chart .pn{left:1260px;top:0;right:0;bottom:0;background:var(--dp);padding:150px 70px;color:#fff}
+/* 8 steps: five numbered cards */
+.lay-steps .top{left:140px;top:110px;width:1500px}
+.lay-steps .row{left:140px;right:140px;top:330px;display:flex;gap:28px}
+.lay-steps .st{flex:1;background:#fff;border-top:10px solid var(--sl);border-radius:6px 6px 22px 22px;padding:44px 30px 56px;min-height:560px;box-shadow:0 2px 10px rgba(30,40,41,.08)}
+.lay-steps .st:nth-child(odd){border-top-color:var(--dp)}.lay-steps .st.hi{border-top-color:var(--oc)}
+.lay-steps .st b{display:grid;place-items:center;width:88px;height:88px;border-radius:50%;background:var(--dp);color:#fff;font:800 44px 'Inter Tight';margin-bottom:22px}
+.lay-steps .st h3{font-size:44px}.lay-steps .st p{font-size:30px;color:var(--qt)}
+/* 9 people: photo cards on a slate band */
+.lay-people .top{left:140px;top:100px;width:1500px}
+.lay-people .bnd{left:0;right:0;top:420px;bottom:0;background:var(--sl)}
+.lay-people .row{left:140px;right:140px;top:360px;display:flex;gap:34px}
+.lay-people .pc{flex:1;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 30px rgba(30,40,41,.15)}
+.lay-people .pc img{width:100%;height:440px}
+.lay-people .pc div{padding:24px 26px 30px}.lay-people .pc h3{font-size:40px;margin:0}.lay-people .pc p{font-size:28px;color:var(--qt)}
+/* 10 mission and vision: two columns and a quote bar on a teal band */
+.lay-mv .top{left:140px;top:100px}
+.lay-mv .cols{left:140px;right:140px;top:300px;display:grid;grid-template-columns:1fr 1fr;gap:80px}
+.lay-mv .bnd{left:0;right:0;bottom:0;height:380px;background:var(--sl)}
+.lay-mv .qb{left:140px;right:140px;bottom:90px;background:#fff;border-left:12px solid var(--oc);border-radius:10px;padding:36px 48px;box-shadow:0 8px 30px rgba(30,40,41,.15)}
+/* 11 closing: Deep Teal, logo left, call to action in Ochre */
+.lay-end{background:var(--dp)!important;color:#fff}
+.lay-end .lg{left:150px;top:140px;width:250px}
+.lay-end .tt{left:150px;top:470px;width:1300px}
+.lay-end h2{font-size:124px;color:#fff}
+.lay-end .btn{display:inline-block;margin-top:50px;background:var(--oc);color:var(--ink);font:800 36px 'Inter Tight';padding:26px 54px;border-radius:14px}
+.lay-end .gl{right:0;top:0;bottom:0;width:560px;background:repeating-linear-gradient(0deg,transparent 0 59px,rgba(255,255,255,.08) 59px 60px),repeating-linear-gradient(90deg,transparent 0 59px,rgba(255,255,255,.08) 59px 60px)}

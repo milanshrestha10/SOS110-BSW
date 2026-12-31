@@ -155,7 +155,17 @@
     const me = [...document.scripts].find(x => /shared\/deck\.js/.test(x.src));
     if (!me) return;
     const url = me.src.replace(/deck\.js.*$/, 'logo-color.png');
+    const logo = me.src.replace(/deck\.js.*$/, 'logo-color.png');
     document.querySelectorAll('.slide.hero').forEach(h => {
+      if (h.querySelector('.hero-lockup')) return;
+      const badge = h.querySelector('.hero-badge');
+      if (badge) {
+        const l = document.createElement('div');
+        l.className = 'hero-lockup sm';
+        l.innerHTML = '<img src="' + logo + '" alt="SOS110 logo: a bee on a flower"><div><b>SOS110</b><span>Building a Sustainable World</span></div>';
+        badge.parentNode.insertBefore(l, badge);
+        return;
+      }
       const i = new Image(); i.src = url; i.alt = 'SOS110 logo: a bee on a flower'; i.className = 'brand-mark';
       h.appendChild(i);
     });
