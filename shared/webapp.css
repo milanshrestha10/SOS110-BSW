@@ -6,7 +6,7 @@
    LT Pro 47 Light Condensed), gold #C88B4B accent, red #355354 for everything you tap, calm ease-out motion.
    Layout, behaviour and data hooks stay as authored; only colour, type, chrome and motion change.
    =========================================== */
-:root:has(.webapp){--stage-bg:#D4E2E2}
+:root:has(.webapp){--stage-bg:#E6E9E9}
 .webapp{
   --slide-bg:#F5F7F6;--paper:#F5F7F6;--paper-2:#e6e1d4;--card:#fff;
   --ink:#222;--mute:#555;

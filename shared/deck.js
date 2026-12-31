@@ -24,6 +24,11 @@
   addEventListener('resize', scale);
 
   /* === CHROME === progress bar, side flip buttons and a bottom pager, all outside the stage */
+  const home = document.createElement('a');
+  home.className = 'deck-home';
+  home.href = new URL('../../', location.href).href;
+  home.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>All lectures';
+  document.body.appendChild(home);
   const bar = document.createElement('div');
   bar.className = 'deck-progress';
   document.body.appendChild(bar);
