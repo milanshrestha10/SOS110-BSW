@@ -495,7 +495,7 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 @media (prefers-reduced-motion: reduce){.ref .fact,.ref .ic,.ref .rbtn{transition:none!important}}
 
 /* ANSWER ICON (Milan, 2026-10-30): the icon that opens a pop-up where students write an answer that submits is a BLACK
-   round pencil (gold pencil on black, ASU gold #C88B4B), unlike the learn-only icons. It is .note (corner button) or any
+   round pencil (gold pencil on black, Milan Brand Ochre #C88B4B), unlike the learn-only icons. It is .note (corner button) or any
    .ic that holds the #i-pencil / #i-doc symbol, so small inline copies and the panel tag match. Keep every
    answer-submitting pop-up on this icon in all new decks. */
 .ref .note,.ref .ic:has(use[href="#i-pencil"]),.ref .ic:has(use[href="#i-doc"]){background:#000;color:#C88B4B}

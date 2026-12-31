@@ -257,7 +257,7 @@
 "Policy and how leaders decide",
 "Waste and the circular economy"
 ],
-"Module 1 is Our Planet and Sustainability Thinking."
+"Module 1 is Sustainability and Our Planet."
 ],
 [
 "What does SETs stand for in the course?",
