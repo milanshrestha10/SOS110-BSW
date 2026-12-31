@@ -111,3 +111,12 @@ Eleven ready-made layouts live in `shared/layouts.css` and are shown in `lecture
 | `lay-end` | Closing slide with the logo and an Ochre button |
 
 A PowerPoint copy (editable shapes) is kept in the project files at `templates/SOS110-Slide-Layouts.pptx` and `.potx`.
+
+### Reference series (exact reproductions)
+
+Two extra series reproduce reference decks exactly, with their own fonts and colors. They are separate from the Milan Brand layouts above, so use them only when you want that look.
+
+- **Gold series** (10 layouts): yellow #FDC500 with grays, Montserrat, Roboto and Merriweather.
+- **Gesture series** (12 layouts): teal, blue and green gradients, Open Sans and Josefin Sans.
+
+Web preview: `lectures/design-system-reference-layouts/` (22 slides). Editable PowerPoint files are in the project files under `templates/`: `SOS110-Gold-Series.pptx` and `SOS110-Gesture-Series.pptx`. The photos are stand-ins from the lectures. The generator spec is kept in the project files so layouts can be extended.
