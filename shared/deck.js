@@ -156,7 +156,7 @@
     if (!me) return;
     const url = me.src.replace(/deck\.js.*$/, 'logo-teal.png');
     document.querySelectorAll('.slide.hero').forEach(h => {
-      const i = new Image(); i.src = url; i.alt = 'Milan Shrestha logo'; i.className = 'brand-mark';
+      const i = new Image(); i.src = url; i.alt = 'SOS110 logo: a bee on a flower'; i.className = 'brand-mark';
       h.appendChild(i);
     });
   })();
