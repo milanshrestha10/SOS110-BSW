@@ -281,13 +281,14 @@
   .ps-legend .pos::before{height:0;border-width:2px 0 0;border-color:#355354;border-radius:0}
   .ps-legend .neg::before{height:0;border-width:2px 0 0;border-color:#C88B4B;border-radius:0}
   .ps-legend .human::before{background:#F6EADC;border-color:#C88B4B}
-  .ps-legend .cloud::before{border-color:#586869;border-radius:8px;background:#F5F7F6}
+  .ps-legend .cloud::before{border-color:#586869;border-radius:8px;background:var(--tl-tile,#F5F7F6)}
   .ps-summary{display:grid;grid-template-columns:1.2fr 1fr;gap:.25in;border-top:2px solid #F6EADC;padding-top:.08in;font-size:10pt;line-height:1.38}
   .ps-summary h2{font:700 9pt 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#355354;margin:.02in 0 .03in}
   .ps-summary ol{padding-left:.2in}
 }
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -320,21 +321,25 @@
 </section>
 
 <!-- KEY TERMS -->
-<section class="slide" id="terms">
+<section class="slide tl tl-terms" id="terms">
   <div class="rail"><b>4.4</b><span>Key terms</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
-    <h2 class="reveal d2">Key <em>terms</em> for today</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
+    <h2 class="reveal d2">Key <em>terms</em> for today</h2></div>
+    <div class="tl-b">
     <div class="vocab reveal d3" data-vocab></div>
+    </div>
   </div>
 </section>
 
 <!-- 2. ATTENDANCE -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="img/cover.jpg" alt="">
   <div class="rail"><b>4.4</b><span>Attendance</span></div>
   <div class="content center">
-    <div class="k reveal">Check in</div>
-    <h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+    <h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
     <div class="reveal d3">
       <div class="signin">
@@ -348,15 +353,17 @@
       <div class="status" id="checkin-status"></div>
       <p class="small mute" data-mode-note></p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 3. THE ASSIGNMENT (one prompt page, laid out like the reference review assignment) -->
-<section class="slide">
+<section class="slide tl tl-band  tl-dense tl-tight">
   <div class="rail"><b>4.4</b><span>The assignment</span></div>
   <div class="content ap" style="top:40px;bottom:34px">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Module 4 · Review Exercise 2</div>
-    <h2 class="reveal d2">Mapping a <em>Biogeochemical Cycle</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Module 4 · Review Exercise 2</div>
+    <h2 class="reveal d2">Mapping a <em>Biogeochemical Cycle</em></h2></div>
+    <div class="tl-b">
     <dl class="ap-meta reveal d2">
       <div><dt>Duration</dt><dd>30–45 minutes</dd></div>
       <div><dt>Group size</dt><dd>Up to 5 students</dd></div>
@@ -396,15 +403,17 @@
       <div class="ap-lbl">Submission</div>
       <p><b>Collaboration:</b> work actively with your teammates to draw and populate your diagram. <b>Individual submission:</b> take a high-resolution screenshot or export your final work as an image or PDF. <b>Every student must upload their own copy</b> to Canvas to receive credit. <b>Academic integrity:</b> contribution must be equitable; if a team member does not take part, leave their name off the graphic and notify the professor.</p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 4. WORKED EXAMPLE: TEAM 6 SULFUR -->
-<section class="slide" id="example">
+<section class="slide tl tl-corner" id="example">
   <div class="rail"><b>4.4</b><span>Worked example</span></div>
   <div class="content fill" style="top:60px;bottom:50px">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-volcano"/></svg></span>Worked example · Team 6</div>
-    <h2 class="reveal d2" style="font-size:60px">What a finished diagram <em>looks like</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-volcano"/></svg></span>Worked example · Team 6</div>
+    <h2 class="reveal d2" style="font-size:60px">What a finished diagram <em>looks like</em></h2></div>
+    <div class="tl-b">
     <div class="wx reveal d3">
       <div class="wx-fig"><svg id="wx-svg" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Worked example diagram of the sulfur cycle in a temperate forest"></svg></div>
       <div class="wx-side">
@@ -417,15 +426,17 @@
         <button class="btn" type="button" id="wx-open">Open it in the builder</button>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 5. BEFORE YOU UPLOAD (self-check and drawing conventions, laid out like the reference review assignment) -->
-<section class="slide">
+<section class="slide tl tl-corner  tl-dense tl-tight">
   <div class="rail"><b>4.4</b><span>Before you upload</span></div>
   <div class="content ap" style="top:44px;bottom:70px">
-    <div class="k reveal ih"><span class="ico sm good"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Module 4 · Review Exercise 2</div>
-    <h2 class="reveal d2">Before You <em>Upload</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm good"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Module 4 · Review Exercise 2</div>
+    <h2 class="reveal d2">Before You <em>Upload</em></h2></div>
+    <div class="tl-b">
     <p class="ap-obj reveal d2"><b>Student self-assessment checklist.</b> Before uploading your file, check that you can answer <b>Yes</b> to all of the following. Tap each one as you check it.</p>
     <div class="ckb reveal d3">
       <div class="ck-list"><button class="ck" type="button"><i></i><span><b>Did you map and clearly label all major stocks, pools, or reservoirs?</b><small>The builder ticks this at three or more stocks, every one named.</small></span></button><button class="ck" type="button"><i></i><span><b>Did you explicitly show the directional processes and flows using clear arrows?</b><small>Every flow runs from one piece to another and is named after its process.</small></span></button><button class="ck" type="button"><i></i><span><b>Did you illustrate and explain at least two concrete human impacts or disruptions?</b><small>Two or three human-caused flows, each with a sentence on how it disrupts the cycle.</small></span></button><button class="ck" type="button"><i></i><span><b>Is your diagram grounded in an appropriate, clearly identified ecosystem context?</b><small>Your title names the cycle and the ecosystem.</small></span></button><button class="ck" type="button"><i></i><span><b>Did you write a synthesis statement in your own words?</b><small>Two to four sentences on how the cycle works in your ecosystem and how people change it.</small></span></button><button class="ck" type="button"><i></i><span><b>Did you list the full names of everyone who took part?</b><small>Only teammates who actively took part.</small></span></button></div>
@@ -446,11 +457,12 @@
       <div class="ap-lbl">Then</div>
       <p>Every student uploads <b>their own copy</b> on Canvas: a high-resolution screenshot or a PDF. In the builder, <b>Print / Save as PDF</b> makes that file. Your draft also saves in your browser every 2 minutes.</p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 6. CYCLE SYSTEMS BUILDER -->
-<section class="slide" id="builder">
+<section class="slide tl tl-old  tl-dense" id="builder">
   <div class="rail"><b>4.4</b><span>Cycle builder</span></div>
   <div class="cy" id="cy">
     <div class="cy-main">

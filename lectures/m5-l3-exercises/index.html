@@ -64,6 +64,7 @@
 .dc-btns{display:flex;align-items:center;gap:14px;margin-top:10px}.dc-btns .btn{font-size:21px;padding:8px 20px}.dc-btns .status{font-size:19px;margin:0}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -106,11 +107,13 @@
 </section>
 
 <!-- CHECK IN -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="../m5-l3-alternative-energy-equity/img/installers-hero.jpg" alt="">
   <div class="rail"><b>16</b><span>Check in</span></div>
   <div class="content center">
-    <div class="k reveal">Check in</div>
-    <h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+    <h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
     <div class="reveal d3">
       <div class="signin">
@@ -124,15 +127,17 @@
       <div class="status" id="checkin-status"></div>
       <p class="small mute" data-mode-note></p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- D1. VIDEO: DATA CENTER BACKLASH -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>16</b><span>Class exercise</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>Watch · 60 Minutes</div>
-    <h2 class="reveal d2" style="font-size:70px">Data centers and <em>community</em> backlash</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>Watch · 60 Minutes</div>
+    <h2 class="reveal d2" style="font-size:70px">Data centers and <em>community</em> backlash</h2></div>
+    <div class="tl-b">
     <div class="vid reveal d3" style="grid-template-columns:1000px 1fr;gap:40px">
       <div class="video" style="width:1000px" id="dc-video" data-title="60 Minutes: Data center opposition a rare issue uniting Americans across the political divide"><div class="ph"><b>Loading video…</b><span>It needs an internet connection.</span></div></div>
       <div class="vid-side">
@@ -141,15 +146,17 @@
         <p class="small"><a href="https://www.youtube.com/watch?v=FX1H_rGvoes" target="_blank" rel="noopener" style="color:var(--Blue)">Open the video on YouTube</a></p>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- D2. CASE: DATA CENTERS IN THE SOUTHWEST -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>16</b><span>Class exercise</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>Case · a new kind of energy demand</div>
-    <h2 class="reveal d2" style="font-size:70px"><em>Data centers</em> in the Southwest</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>Case · a new kind of energy demand</div>
+    <h2 class="reveal d2" style="font-size:70px"><em>Data centers</em> in the Southwest</h2></div>
+    <div class="tl-b">
     <div class="dc reveal d3">
       <div class="card accent"><span class="tag">Phoenix area · power</span><span class="num">~140</span><p>data centers operate in the Phoenix area, with dozens more waiting to open. They use about 350 megawatts from APS.</p></div>
       <div class="card gold"><span class="tag">The grid · APS</span><span class="num">19,000 MW</span><p>of demand if every data center that wants to locate in APS territory could. APS's record peak so far is 8,200 MW.</p></div>
@@ -165,14 +172,15 @@
       </div>
     </div>
     <p class="src reveal d4">Sources: AZFamily, "Data centers pushing Phoenix area's power grid to the limit" (Jul 2025; APS's Patrick Bogle). AZFamily (Feb 2026), water figures from Andy Masley, an estimate that others dispute. Not checked against APS or county records.</p>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE 1. SOLAR AT HOME: PROS AND CONS -->
-<section class="slide ref" id="plan">
+<section class="slide ref tl tl-rp  tl-dense" id="plan">
   <div class="top">SOS110 · Lecture 16 · Class Exercise 1 of 3 · Work with a neighbor · About 12 minutes</div>
   <div class="card">
-    <h2>Should your home go <em>solar</em>?</h2>
+    <h2 class="tl-m">Should your home go <em>solar</em>?</h2>
     <p class="lead">Arizona gets about <i>350 sunny days</i> a year. That is a big <i>pro</i> for solar. But there are <i>cons</i> too. <b>Tap each red icon</b> to read it, then add it to your pros or cons.</p>
     <div id="cols"></div>
     <div class="ask">When you have read them, tap the <span class="ic" style="margin:0"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg></span> pencil icon to answer two questions.</div>
@@ -190,11 +198,12 @@
 </section>
 
 <!-- EXERCISE 2. ENERGY JUSTICE: WHO GETS IT -->
-<section class="slide" id="rule">
+<section class="slide tl tl-band  tl-dense tl-tight" id="rule">
   <div class="rail"><b>16</b><span>Exercise 2 of 3 · Energy justice</span></div>
   <div class="content fill" style="top:80px;bottom:40px">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Class exercise · work with a neighbor · about 12 minutes</div>
-    <h2 class="reveal d2" style="font-size:54px;margin-bottom:10px">Who gets the <em>benefits</em>?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Class exercise · work with a neighbor · about 12 minutes</div>
+    <h2 class="reveal d2" style="font-size:54px;margin-bottom:10px">Who gets the <em>benefits</em>?</h2></div>
+    <div class="tl-b">
     <p class="steps reveal d2"><b>Tap each rule to compare how it treats two neighborhoods.</b> Then choose one and answer the two questions. <b>Energy justice</b> means benefits and burdens are shared fairly, and everyone has a voice.</p>
     <div class="ngh reveal d3">
       <div class="nb"><h3><span class="ico sm green"><svg aria-hidden="true"><use href="#i-home"/></svg></span>Maple Court</h3><p>Mostly homeowners with higher incomes, big sunny roofs and newer buildings. Far from the old power plant.</p>
@@ -213,36 +222,41 @@
       <div><button class="btn" type="button" id="ru-save" style="width:100%">Submit</button><span class="status" id="ru-status" style="display:block;margin:8px 0 0;font-size:19px"></span></div>
     </div>
     <p class="credit reveal d4" style="font-size:18px;margin-top:6px">The neighborhoods and every score are made-up teaching numbers (0 to 10). Look at the pattern, not the numbers.</p>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE 3. JUSTICE CHECK -->
-<section class="slide" id="check">
+<section class="slide tl tl-band" id="check">
   <div class="rail"><b>16</b><span>Exercise 3 of 3 · Justice check</span></div>
   <div class="content fill" style="top:80px;bottom:40px">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Class exercise · work with a neighbor · about 8 minutes</div>
-    <h2 class="reveal d2" style="font-size:54px;margin-bottom:10px">Is going solar <em>fair</em>?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Class exercise · work with a neighbor · about 8 minutes</div>
+    <h2 class="reveal d2" style="font-size:54px;margin-bottom:10px">Is going solar <em>fair</em>?</h2></div>
+    <div class="tl-b">
     <p class="steps reveal d2"><b>Look back at your solar choice in Exercise 1.</b> Rate it on each question, then write one change that would make it fairer.</p>
     <div class="jc reveal d3" id="jc"></div>
     <div class="ex reveal d3" style="margin-top:14px"><label for="jc-fix"><i>4</i>Write one change that would make solar fairer.</label>
       <textarea id="jc-fix" maxlength="600" placeholder="To make solar fairer, I would …"></textarea>
       <div class="go-row"><button class="btn" type="button" id="jc-save">Submit</button><span class="status" id="jc-status"></span></div></div>
+    </div>
   </div>
 </section>
 
 <!-- EXIT TICKET -->
-<section class="slide">
+<section class="slide tl tl-poll tl-exit">
   <div class="rail"><b>16</b><span>Exit ticket</span></div>
   <div class="content center">
-    <div class="k reveal">Exit ticket · counts for participation</div>
-    <h2 class="reveal d2" style="font-size:58px;max-width:1560px">A city closes an old gas power plant and builds a solar farm across town. Which follow-up question is about <em>energy justice</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Exit ticket · counts for participation</div>
+    <h2 class="reveal d2 long" style="font-size:58px;max-width:1560px">A city closes an old gas power plant and builds a solar farm across town. Which follow-up question is about <em>energy justice</em>?</h2></div>
+    <div class="tl-b">
     <div class="poll reveal d3" data-poll="exitex" data-correct="1">
-      <button class="opt" type="button"><b>A</b>How many kilowatt-hours will the farm make each year?</button>
-      <button class="opt" type="button"><b>B</b>Who breathed the old plant's pollution, and do those residents and the plant's workers share in the new benefits?</button>
-      <button class="opt" type="button"><b>C</b>How many panels fit on one acre?</button>
-      <button class="opt" type="button"><b>D</b>Which panel brand is the cheapest?</button>
+      <button class="opt" type="button"><b>A</b><span class="tl-t">How many kilowatt-hours will the farm make each year?</span></button>
+      <button class="opt" type="button"><b>B</b><span class="tl-t">Who breathed the old plant's pollution, and do those residents and the plant's workers share in the new benefits?</span></button>
+      <button class="opt" type="button"><b>C</b><span class="tl-t">How many panels fit on one acre?</span></button>
+      <button class="opt" type="button"><b>D</b><span class="tl-t">Which panel brand is the cheapest?</span></button>
     </div>
     <div style="display:flex;gap:20px;align-items:center;margin-top:20px"><button class="btn ghost" type="button" data-reveal="exitex">Show answer</button><span class="status" data-poll-status="exitex" style="margin:0"></span></div>
+    </div>
   </div>
 </section>
 

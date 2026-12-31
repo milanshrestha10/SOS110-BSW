@@ -23,7 +23,7 @@
 .pk button.on{background:var(--red);border-color:var(--red);color:#fff}.pk button.on b{color:#fff}
 .wh{cursor:pointer;opacity:.55;transition:opacity .2s}.wh.on{opacity:1}.wh.on circle{stroke-width:9}
 .ref .pop .abc .box .v{font-size:36px}
-.selfchk{background:#F5F7F6;border-radius:10px;padding:10px 18px;margin:0 0 12px;font:400 26px/1.4 var(--rbody)}
+.selfchk{background:var(--tl-tile,#F5F7F6);border-radius:10px;padding:10px 18px;margin:0 0 12px;font:400 26px/1.4 var(--rbody)}
 .selfchk span{display:block;font-weight:700}.selfchk label{display:block}.selfchk input{width:22px;height:22px;margin-right:10px;accent-color:#355354}
 .ref .pop textarea.fld{font-size:30px;line-height:1.35}
 .signin{display:flex;gap:16px;align-items:center;margin:20px 0}
@@ -40,6 +40,7 @@
 .pairrow .field{width:100%;font-size:28px}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -89,11 +90,13 @@
 </section>
 
 <!-- CHECK IN -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="../m7-l1-indigenous-sustainability/img/hero.jpg" alt="">
   <div class="rail"><b>20</b><span>Check in</span></div>
   <div class="content center">
-    <div class="k reveal">Check in</div>
-    <h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+    <h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
     <div class="reveal d3">
       <div class="signin">
@@ -107,28 +110,31 @@
       <div class="status" id="checkin-status"></div>
       <p class="small mute" data-mode-note></p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- HOW IT WORKS -->
-<section class="slide" id="intro">
+<section class="slide tl tl-band" id="intro">
   <div class="rail"><b>20</b><span>How this works</span></div>
   <div class="content center">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Before you start · two exercises</div>
-    <h2 class="reveal d2" style="font-size:66px">Learn from the practices, then <em>test</em> an idea</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Before you start · two exercises</div>
+    <h2 class="reveal d2" style="font-size:66px">Learn from the practices, then <em>test</em> an idea</h2></div>
+    <div class="tl-b">
     <div class="grid reveal d3" style="grid-template-columns:1fr 1fr">
       <div class="card green"><span class="tag">Exercise 1 · On your own · self-check</span><h3>Nine practices</h3><p>Pick a practice. Tap to read the case, the facts and the linkages from the Washington Post article. Then write 3 or 4 sentences on how it supports sustainability.</p></div>
       <div class="card gold"><span class="tag">Exercise 2 · In pairs · about 20 minutes</span><h3>The Eighth Fire stress test</h3><p>A made-up Patagonia pledge for Indigenous youth. Work through four steps with a partner, then vote in a class poll.</p></div>
     </div>
     <p class="src reveal d4" style="margin-top:20px">Source for Exercise 1: Samuel Gilbert, “Nine practices from Native America culture that could help the environment,” The Washington Post, April 22, 2024.</p>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE 1: SELF-CHECK -->
-<section class="slide ref" id="meet">
+<section class="slide ref tl tl-rp  tl-dense" id="meet">
   <div class="top">SOS110 · Class Exercise 20 · Exercise 1 · Self-check on nine practices</div>
   <div class="card">
-    <h2>Nine <em>practices</em>, one self-check</h2>
+    <h2 class="tl-m">Nine <em>practices</em>, one self-check</h2>
     <p class="lead">Pick a practice. <b>Tap the three icons</b> to read the case, the facts and the linkages. Then tap the pencil.</p>
     <div class="body" style="top:268px;bottom:14px;width:1000px">
       <div class="pk" id="pk"><button type="button" data-v="zuni"><b>1</b>Zuni waffle gardens</button><button type="button" data-v="fire"><b>2</b>Good fire (cultural burns)</button><button type="button" data-v="acequia"><b>3</b>New Mexico acequias</button><button type="button" data-v="forest"><b>4</b>Tribal forestry</button><button type="button" data-v="hopi"><b>5</b>Hopi dryland farming</button><button type="button" data-v="salmon"><b>6</b>Restoring salmon runs</button><button type="button" data-v="seeds"><b>7</b>Resilient seeds</button><button type="button" data-v="clam"><b>8</b>Swinomish clam gardens</button><button type="button" data-v="design"><b>9</b>Climate-smart Indigenous design</button></div>
@@ -137,7 +143,7 @@
       <button class="row mr" type="button" data-open="link" style="--i:3"><span class="n">3</span><span><b>Linkages</b><span class="d">How nature, people and fairness connect</span></span><span class="ic" data-ic="link"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-route"/></svg></span></button>
       <button class="row mr" type="button" data-open="ans" style="--i:4"><span class="n">4</span><span><b>Your answer (submits)</b><span class="d">3 or 4 sentences on the sustainability application</span></span><span class="ic" data-ic="ans"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-pencil"/></svg></span></button>
     </div>
-    <div class="photo" style="background:#F5F7F6">
+    <div class="photo" style="background:var(--tl-tile,#F5F7F6)">
       <svg viewBox="0 0 700 900" role="img" aria-label="A wheel of nine numbered circles around a center, one for each practice" style="position:absolute;inset:0;width:100%;height:100%;display:block" font-family="'Inter',sans-serif">
         <defs><marker id="arX" markerUnits="userSpaceOnUse" markerWidth="26" markerHeight="26" refX="20" refY="13" orient="auto"><path d="M3 3L23 13L3 23z" fill="#1E2829"/></marker></defs>
         <rect width="700" height="900" fill="#F5F7F6"/>
@@ -162,11 +168,12 @@
 </section>
 
 <!-- EXERCISE 2: CONTEXT -->
-<section class="slide" id="ctx">
+<section class="slide tl tl-band  tl-dense" id="ctx">
   <div class="rail"><b>20</b><span>Exercise 2 · The scenario</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-briefcase"/></svg></span>Exercise 2 · the Eighth Fire stress test · Patagonia case study · 20 minutes</div>
-    <h2 class="reveal d2" style="font-size:62px">A pledge, a company and a <em>test</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-briefcase"/></svg></span>Exercise 2 · the Eighth Fire stress test · Patagonia case study · 20 minutes</div>
+    <h2 class="reveal d2" style="font-size:62px">A pledge, a company and a <em>test</em></h2></div>
+    <div class="tl-b">
     <div class="grid reveal d3" style="grid-template-columns:1fr 1fr;gap:26px">
       <div class="card green"><span class="tag">How Patagonia works today</span>
         <ul class="clean" style="font-size:30px;line-height:1.3"><li>Gives <b>1% of total sales</b> to grassroots environmental groups.</li><li>Transferred <b>98% of its nonvoting stock</b> to the Holdfast Collective, which directs profits to climate and conservation work.</li><li>That work includes Indigenous-led efforts such as the Home Planet Fund.</li></ul></div>
@@ -178,15 +185,17 @@
       <div class="card"><span class="tag">The Eighth Fire, in this exercise</span><p style="font-size:29px">In Nelson’s chapter, it means going back to pick up the relational wisdom we left behind. “Seventh Fire” here means the usual way: helpful giving that leaves the system as it was.</p></div>
     </div>
     <p class="src reveal d4">Company facts as supplied by your instructor. The 10% initiative is a made-up scenario for this exercise, not a real Patagonia plan.</p>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE 2, STEP 1 -->
-<section class="slide" id="st1">
+<section class="slide tl tl-corner" id="st1">
   <div class="rail"><b>20</b><span>Exercise 2 · Step 1 of 4</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 · step 1 of 4 · about 3 minutes · work in pairs</div>
-    <h2 class="reveal d2" style="font-size:60px">1. Spot the <em>linear</em> default</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 · step 1 of 4 · about 3 minutes · work in pairs</div>
+    <h2 class="reveal d2" style="font-size:60px">1. Spot the <em>linear</em> default</h2></div>
+    <div class="tl-b">
     <div class="st reveal d3">
       <div class="st-l">
         <div class="card accent"><span class="tag">Talk about this</span><p style="font-size:31px">In standard corporate social responsibility (CSR), how do companies usually treat a 10% profit pledge? Think of tax write-offs, brand marketing or top-down reporting.</p></div>
@@ -199,15 +208,17 @@
         <div class="go-row"><button class="btn" type="button" id="st1-save">Submit step 1</button><span class="status" id="st1-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE 2, STEP 2 -->
-<section class="slide" id="st2">
+<section class="slide tl tl-corner" id="st2">
   <div class="rail"><b>20</b><span>Exercise 2 · Step 2 of 4</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 · step 2 of 4 · about 3 minutes · work in pairs</div>
-    <h2 class="reveal d2" style="font-size:60px">2. Pick up what was <em>left behind</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 · step 2 of 4 · about 3 minutes · work in pairs</div>
+    <h2 class="reveal d2" style="font-size:60px">2. Pick up what was <em>left behind</em></h2></div>
+    <div class="tl-b">
     <div class="st reveal d3">
       <div class="st-l">
         <div class="card accent"><span class="tag">Talk about this</span><p style="font-size:31px">In Nelson’s chapter, the Eighth Fire means retracing our steps to recover relational wisdom that was left behind. What traditional ways of governing or caring for land are missing from standard corporate giving?</p></div>
@@ -220,15 +231,17 @@
         <div class="go-row"><button class="btn" type="button" id="st2-save">Submit step 2</button><span class="status" id="st2-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE 2, STEP 3 -->
-<section class="slide" id="st3">
+<section class="slide tl tl-band" id="st3">
   <div class="rail"><b>20</b><span>Exercise 2 · Step 3 of 4</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 · step 3 of 4 · about 4 minutes · work in pairs</div>
-    <h2 class="reveal d2" style="font-size:60px">3. <em>Redesign</em> the governance</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 · step 3 of 4 · about 4 minutes · work in pairs</div>
+    <h2 class="reveal d2" style="font-size:60px">3. <em>Redesign</em> the governance</h2></div>
+    <div class="tl-b">
     <div class="st reveal d3">
       <div class="st-l">
         <div class="card accent"><span class="tag">Talk about this</span><p style="font-size:31px">If Patagonia’s board picks which youth groups get the money and uses Western money KPIs, is that the Eighth Fire or still the Seventh Fire?</p></div>
@@ -241,15 +254,17 @@
         <div class="go-row"><button class="btn" type="button" id="st3-save">Submit step 3</button><span class="status" id="st3-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE 2, STEP 4 -->
-<section class="slide" id="st4">
+<section class="slide tl tl-corner" id="st4">
   <div class="rail"><b>20</b><span>Exercise 2 · Step 4 of 4</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 · step 4 of 4 · about 2 minutes · work in pairs</div>
-    <h2 class="reveal d2" style="font-size:60px">4. Spot the core business <em>tension</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 2 · step 4 of 4 · about 2 minutes · work in pairs</div>
+    <h2 class="reveal d2" style="font-size:60px">4. Spot the core business <em>tension</em></h2></div>
+    <div class="tl-b">
     <div class="st reveal d3">
       <div class="st-l">
         <div class="card accent"><span class="tag">Talk about this</span><p style="font-size:31px">Can a company light the Eighth Fire with 10% of its profits if the other 90% of its work still depends on global apparel manufacturing, synthetic fibers and constant buying?</p></div>
@@ -262,26 +277,29 @@
         <div class="go-row"><button class="btn" type="button" id="st4-save">Submit step 4</button><span class="status" id="st4-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- POLL -->
-<section class="slide" id="poll">
+<section class="slide tl tl-poll" id="poll">
   <div class="rail"><b>20</b><span>Debrief poll</span></div>
   <div class="content center">
-    <div class="k reveal">Class poll · one answer</div>
-    <h2 class="reveal d2" style="font-size:54px;max-width:1640px">Patagonia’s 10% Indigenous youth profit pledge is best understood as…</h2>
+    <div class="tl-a"><div class="k reveal">Class poll · one answer</div>
+    <h2 class="reveal d2" style="font-size:54px;max-width:1640px">Patagonia’s 10% Indigenous youth profit pledge is best understood as…</h2></div>
+    <div class="tl-b">
     <div class="poll reveal d3" data-poll="patagonia">
-      <button class="opt" type="button"><b>A</b>A genuine Eighth Fire bridge that shifts money and decision-making power back to future stewards</button>
-      <button class="opt" type="button"><b>B</b>“Enlightened Seventh Fire” capitalism: helpful giving that still leaves extractive supply chains and growth assumptions in place</button>
-      <button class="opt" type="button"><b>C</b>Only transformative if paired with changes to how the other 90% of the company makes and sells clothes</button>
+      <button class="opt" type="button"><b>A</b><span class="tl-t">A genuine Eighth Fire bridge that shifts money and decision-making power back to future stewards</span></button>
+      <button class="opt" type="button"><b>B</b><span class="tl-t">“Enlightened Seventh Fire” capitalism: helpful giving that still leaves extractive supply chains and growth assumptions in place</span></button>
+      <button class="opt" type="button"><b>C</b><span class="tl-t">Only transformative if paired with changes to how the other 90% of the company makes and sells clothes</span></button>
     </div>
     <div class="status" data-poll-status="patagonia"></div>
+    </div>
   </div>
 </section>
 
 <!-- CLOSE -->
-<section class="slide" id="close">
+<section class="slide tl tl-plain" id="close">
   <div class="rail"><b>20</b><span>Takeaway</span></div>
   <div class="content center">
     <div class="k reveal">Closing takeaway</div>

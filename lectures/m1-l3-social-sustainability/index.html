@@ -61,6 +61,7 @@
 .signin{display:flex;gap:16px;align-items:center;margin:20px 0}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <div class="deck-viewport"><main class="deck-stage webapp" id="deckStage">
@@ -79,26 +80,30 @@
 </section>
 
 <!-- 2. OBJECTIVES -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>1.3</b><span>Objectives</span></div>
   <div class="content">
-    <div class="k reveal">By the end of class you can</div>
-    <h2 class="reveal d2">Learning <em>objectives</em></h2>
+    <div class="tl-a"><div class="k reveal">By the end of class you can</div>
+    <h2 class="reveal d2">Learning <em>objectives</em></h2></div>
+    <div class="tl-b">
     <ol class="num reveal d3" style="font-size:36px;max-width:1450px">
         <li>Explain what social sustainability means and name a trade-off between goals.</li>
         <li>Tell positive externalities apart from negative ones.</li>
         <li>Explain the Tragedy of the Commons and how collective action can protect a shared resource.</li>
         <li>Use environmental justice to ask who carries the costs and who gets the benefits.</li>
       </ol>
+    </div>
   </div>
 </section>
 
 <!-- 3. ATTENDANCE -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="../m5-final-project-topic/img/outline-puzzle.jpg" alt="">
   <div class="rail"><b>1.3</b><span>Attendance</span></div>
   <div class="content">
-    <div class="k reveal">Check in</div>
-    <h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+    <h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
     <div class="reveal d3">
       <div class="signin">
@@ -112,41 +117,47 @@
       <div class="status" id="checkin-status"></div>
       <p class="small mute" data-mode-note></p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 4. WARM-UP POLL -->
-<section class="slide">
+<section class="slide tl tl-poll">
   <div class="rail"><b>1.3</b><span>Warm-up poll</span></div>
   <div class="content">
-    <div class="k reveal">Warm-up · no wrong answers</div>
-    <h2 class="reveal d2" style="font-size:66px;max-width:1450px">A factory upstream pollutes a river that a town downstream drinks from. <em>Who should pay</em> for the cleanup?</h2>
+    <div class="tl-a"><div class="k reveal">Warm-up · no wrong answers</div>
+    <h2 class="reveal d2 long" style="font-size:66px;max-width:1450px">A factory upstream pollutes a river that a town downstream drinks from. <em>Who should pay</em> for the cleanup?</h2></div>
+    <div class="tl-b">
     <div class="poll reveal d3" data-poll="warmup">
-      <button class="opt" type="button"><b>A</b>The factory that caused the pollution</button>
-      <button class="opt" type="button"><b>B</b>The town that uses the water</button>
-      <button class="opt" type="button"><b>C</b>All taxpayers, through the government</button>
-      <button class="opt" type="button"><b>D</b>Nobody: the river will clean itself over time</button>
+      <button class="opt" type="button"><b>A</b><span class="tl-t">The factory that caused the pollution</span></button>
+      <button class="opt" type="button"><b>B</b><span class="tl-t">The town that uses the water</span></button>
+      <button class="opt" type="button"><b>C</b><span class="tl-t">All taxpayers, through the government</span></button>
+      <button class="opt" type="button"><b>D</b><span class="tl-t">Nobody: the river will clean itself over time</span></button>
     </div>
     <div class="status" data-poll-status="warmup"></div>
+    </div>
   </div>
 </section>
 
 <!-- 5. VOCABULARY -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>1.3</b><span>Key vocabulary</span></div>
   <div class="content fill">
-    <div class="k reveal">Glossary · Module 1 · tap a card for its example</div>
-    <h2 class="reveal d2" style="margin-bottom:26px">Key <em>vocabulary</em></h2>
+    <div class="tl-a"><div class="k reveal">Glossary · Module 1 · tap a card for its example</div>
+    <h2 class="reveal d2" style="margin-bottom:26px">Key <em>vocabulary</em></h2></div>
+    <div class="tl-b">
     <div class="vocab reveal d3" data-fill="vocab"></div>
+    </div>
   </div>
 </section>
 
 <!-- 6. PEOPLE PILLAR AND TRADE-OFFS -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>1.3</b><span>The people pillar</span></div>
   <div class="content">
-    <div class="k reveal">Triple bottom line · people</div>
-    <h2 class="reveal d2">What makes a society <em>sustainable</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Triple bottom line · people</div>
+    <h2 class="reveal d2">What makes a society <em>sustainable</em>?</h2></div>
+    <div class="tl-b">
     <div class="grid g3 reveal d3">
       <div class="card accent"><span class="tag">Needs</span><h3>Basic needs met</h3><p>Clean water, food, shelter, health care and safe places to live and work.</p></div>
       <div class="card green"><span class="tag">Fairness</span><h3>Equity</h3><p>Benefits and burdens are shared fairly, now and for future generations.</p></div>
@@ -156,15 +167,17 @@
       <div><span class="tag">Trade-off</span><h3 style="margin:0">Goals can clash</h3></div>
       <p style="font-size:28px">A new copper mine brings jobs and materials for solar panels, but it may use scarce water and damage land that a community values. Choosing one goal often means giving up part of another.</p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 7. EXTERNALITIES -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>1.3</b><span>Externalities</span></div>
   <div class="content">
-    <div class="k reveal">Costs and benefits that spill over</div>
-    <h2 class="reveal d2">Who is left out of the <em>deal</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Costs and benefits that spill over</div>
+    <h2 class="reveal d2">Who is left out of the <em>deal</em>?</h2></div>
+    <div class="tl-b">
     <div class="flow reveal d3">
       <div class="p">Seller<small>a factory makes and sells a product</small></div>
       <div class="arrow">⇄</div>
@@ -175,15 +188,17 @@
       <div class="card gold"><span class="tag">Negative externality</span><p>A cost pushed onto others. Example: runoff from farm fertilizer feeds algae blooms in a lake downstream.</p></div>
       <div class="card green"><span class="tag">Positive externality</span><p>A benefit others get for free. Example: a neighbour's beehives pollinate your garden.</p></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 8. SORTING GAME -->
-<section class="slide" id="sorter">
+<section class="slide tl tl-corner" id="sorter">
   <div class="rail"><b>1.3</b><span>Sorting game</span></div>
   <div class="content">
-    <div class="k reveal">Game · positive or negative?</div>
-    <h2 class="reveal d2" style="margin-bottom:20px">Sort the <em>externalities</em></h2>
+    <div class="tl-a"><div class="k reveal">Game · positive or negative?</div>
+    <h2 class="reveal d2" style="margin-bottom:20px">Sort the <em>externalities</em></h2></div>
+    <div class="tl-b">
     <p class="small mute reveal d2" style="margin-bottom:12px"><b>Positive</b>: a free benefit to people outside the deal. <b>Negative</b>: an unpaid cost to people outside the deal.</p>
     <div class="grid reveal d3" style="grid-template-columns:1fr 1fr;gap:0 60px" data-sort>
       <div class="sort-row" data-answer="n"><span>Smoke from a factory causes asthma in a nearby town</span><button type="button" data-pick="p">Positive</button><button type="button" data-pick="n">Negative</button></div>
@@ -196,30 +211,34 @@
       <div class="sort-row" data-answer="n"><span>Carbon dioxide from burning gasoline warms the climate for everyone</span><button type="button" data-pick="p">Positive</button><button type="button" data-pick="n">Negative</button></div>
     </div>
     <div class="reveal d4" style="margin-top:24px;display:flex;gap:20px;align-items:center"><button class="btn" type="button" data-sort-check>Check my answers</button><span class="status" data-sort-score style="margin:0"></span></div>
+    </div>
   </div>
 </section>
 
 <!-- 9. TRAGEDY OF THE COMMONS -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>1.3</b><span>The commons</span></div>
   <div class="content">
-    <div class="k reveal">Garrett Hardin, 1968</div>
-    <h2 class="reveal d2">The Tragedy of the <em>Commons</em></h2>
+    <div class="tl-a"><div class="k reveal">Garrett Hardin, 1968</div>
+    <h2 class="reveal d2">The Tragedy of the <em>Commons</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">A commons is a resource that many people can use and no one person controls: a shared pasture, a fishery, groundwater, the air. Picture herders sharing one pasture. Should I add one more cow?</p>
     <div class="split reveal d4">
       <div class="card green"><span class="tag">My gain</span><div class="big-n">+1</div><p>I get the whole benefit of the extra cow: more milk, more money.</p></div>
       <div class="card gold"><span class="tag">The cost of overgrazing</span><div class="big-n">÷ all</div><p>The damage to the grass is shared by every herder. My share of the cost is small.</p></div>
     </div>
     <p class="lead reveal d4" style="margin-top:28px">When everyone makes the same "smart" choice, the pasture is ruined for all.</p>
+    </div>
   </div>
 </section>
 
 <!-- 10. FISHERY SIMULATION -->
-<section class="slide" id="fishery-sim">
+<section class="slide tl tl-band" id="fishery-sim">
   <div class="rail"><b>1.3</b><span>Simulation</span></div>
   <div class="content">
-    <div class="k reveal">Simulation · 20 fishing seasons on a shared stock</div>
-    <h2 class="reveal d2" style="margin-bottom:26px">Can the fishery <em>last</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Simulation · 20 fishing seasons on a shared stock</div>
+    <h2 class="reveal d2" style="margin-bottom:26px">Can the fishery <em>last</em>?</h2></div>
+    <div class="tl-b">
     <div class="fish-sim reveal d3">
       <div>
         <div class="slider"><label for="s-boats">Boats in the fleet <output data-out="boats"></output></label><input type="range" id="s-boats" min="0" max="30" value="20"></div>
@@ -239,15 +258,17 @@
         </div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 11. COD DATA -->
-<section class="slide" id="cod-data">
+<section class="slide tl tl-corner" id="cod-data">
   <div class="rail"><b>1.3</b><span>Data analysis</span></div>
   <div class="content">
-    <div class="k reveal">Data · a real Tragedy of the Commons</div>
-    <h2 class="reveal d2" style="margin-bottom:26px">The collapse of Newfoundland's <em>cod</em></h2>
+    <div class="tl-a"><div class="k reveal">Data · a real Tragedy of the Commons</div>
+    <h2 class="reveal d2" style="margin-bottom:26px">The collapse of Newfoundland's <em>cod</em></h2></div>
+    <div class="tl-b">
     <div class="grid" style="grid-template-columns:1fr 600px;gap:60px;align-items:start">
       <div class="reveal d3">
         <p class="small mute" style="margin-bottom:18px">Northern cod catch off Newfoundland, Canada (tonnes per year)</p>
@@ -264,15 +285,17 @@
         <p class="reveal-a" id="cod-a2"></p>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 12. COLLECTIVE ACTION -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>1.3</b><span>Collective action</span></div>
   <div class="content">
-    <div class="k reveal">Is the tragedy unavoidable?</div>
-    <h2 class="reveal d2">Communities can protect a <em>commons</em></h2>
+    <div class="tl-a"><div class="k reveal">Is the tragedy unavoidable?</div>
+    <h2 class="reveal d2">Communities can protect a <em>commons</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Elinor Ostrom studied fisheries, forests and water systems around the world that people had managed well for generations. In 2009 she became the first woman to win the Nobel Prize in economics.</p>
     <div class="grid g2 reveal d4" style="margin-top:30px;gap:36px">
       <div class="card green"><span class="tag">What successful groups do</span>
@@ -292,15 +315,17 @@
         </ul>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 13. ENVIRONMENTAL JUSTICE -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>1.3</b><span>Environmental justice</span></div>
   <div class="content">
-    <div class="k reveal">Discussion · think, pair, share</div>
-    <h2 class="reveal d2">Who carries the <em>burden</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Discussion · think, pair, share</div>
+    <h2 class="reveal d2">Who carries the <em>burden</em>?</h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Scenario: the city needs a new waste transfer station. The cheapest land is next to a low-income neighbourhood that already has a freeway and two factories.</p>
     <div class="grid g3 reveal d4" style="margin-top:30px">
       <div class="card gold lens"><span class="tag">Burdens</span><b>Who pays the costs?</b><p>Who gets the truck traffic, smell and noise? Is it the same group every time?</p></div>
@@ -308,31 +333,35 @@
       <div class="card blue lens"><span class="tag">Voice</span><b>Who decides?</b><p>Were the neighbours asked? How could the city make the process fairer?</p></div>
     </div>
     <p class="small mute reveal d4" style="margin-top:26px">Background: in 1982, residents of Warren County, North Carolina, a mostly Black community, protested a toxic waste landfill. Their protest helped start the environmental justice movement.</p>
+    </div>
   </div>
 </section>
 
 <!-- 14. EXIT TICKET -->
-<section class="slide">
+<section class="slide tl tl-poll tl-exit">
   <div class="rail"><b>1.3</b><span>Exit ticket</span></div>
   <div class="content">
-    <div class="k reveal">Exit ticket · counts for participation</div>
-    <h2 class="reveal d2" style="font-size:66px;max-width:1450px">Smoke from a power plant gives nearby residents asthma, and the plant pays them nothing. This is an example of…</h2>
+    <div class="tl-a"><div class="k reveal">Exit ticket · counts for participation</div>
+    <h2 class="reveal d2 long" style="font-size:66px;max-width:1450px">Smoke from a power plant gives nearby residents asthma, and the plant pays them nothing. This is an example of…</h2></div>
+    <div class="tl-b">
     <div class="poll reveal d3" data-poll="exit" data-correct="1">
-      <button class="opt" type="button"><b>A</b>A positive externality</button>
-      <button class="opt" type="button"><b>B</b>A negative externality</button>
-      <button class="opt" type="button"><b>C</b>Collective action</button>
-      <button class="opt" type="button"><b>D</b>A Tragedy of the Commons solved by the market</button>
+      <button class="opt" type="button"><b>A</b><span class="tl-t">A positive externality</span></button>
+      <button class="opt" type="button"><b>B</b><span class="tl-t">A negative externality</span></button>
+      <button class="opt" type="button"><b>C</b><span class="tl-t">Collective action</span></button>
+      <button class="opt" type="button"><b>D</b><span class="tl-t">A Tragedy of the Commons solved by the market</span></button>
     </div>
     <div style="display:flex;gap:20px;align-items:center;margin-top:20px"><button class="btn ghost" type="button" data-reveal="exit">Show answer</button><span class="status" data-poll-status="exit" style="margin:0"></span></div>
+    </div>
   </div>
 </section>
 
 <!-- 15. ASSIGNMENTS -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>1.3</b><span>Assignments</span></div>
   <div class="content">
-    <div class="k reveal">Module 1 · what's due</div>
-    <h2 class="reveal d2">Assignments and <em>next class</em></h2>
+    <div class="tl-a"><div class="k reveal">Module 1 · what's due</div>
+    <h2 class="reveal d2">Assignments and <em>next class</em></h2></div>
+    <div class="tl-b">
     <div class="grid g2 reveal d3" style="gap:40px">
       <div class="card blue"><span class="tag">Module 1 assessments</span><ul class="clean" data-fill="assessments" style="font-size:27px"></ul></div>
       <div class="card gold"><span class="tag">Before next class</span>
@@ -341,11 +370,12 @@
         <p>Next class is a TA-led review on socio-ecological-technological systems (SETs). Bring today's terms: they are the social links in a SETs diagram.</p>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 16. TAKEAWAYS -->
-<section class="slide">
+<section class="slide tl tl-old">
   <div class="band"></div>
   <div class="band-num reveal">1<em>.3</em></div>
   <div class="band-text reveal d2">Social sustainability<small>Questions? Ask in class or come to office hours.</small></div>

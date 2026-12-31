@@ -229,6 +229,7 @@
 .go-row .status{margin:0;font-size:20px}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -268,27 +269,31 @@
 </section>
 
 <!-- EXERCISE. WARM-UP POLL -->
-<section class="slide">
+<section class="slide tl tl-poll">
   <div class="rail"><b>11</b><span>Exercise 1 of 8 · Warm-up poll</span></div>
   <div class="content center">
-    <div class="k reveal">Warm-up · no wrong answers</div>
-    <h2 class="reveal d2" style="font-size:68px;max-width:1450px">Think about the land around where you grew up. What has changed <em>the most</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Warm-up · no wrong answers</div>
+    <h2 class="reveal d2" style="font-size:68px;max-width:1450px">Think about the land around where you grew up. What has changed <em>the most</em>?</h2></div>
+    <div class="tl-b">
     <div class="poll reveal d3" data-poll="warmup">
-      <button class="opt" type="button"><b>A</b>Desert or open land turned into new neighborhoods</button>
-      <button class="opt" type="button"><b>B</b>Farmland turned into shopping centers and suburbs</button>
-      <button class="opt" type="button"><b>C</b>More roads, parking lots and paved surfaces</button>
-      <button class="opt" type="button"><b>D</b>Not much has changed where I live</button>
+      <button class="opt" type="button"><b>A</b><span class="tl-t">Desert or open land turned into new neighborhoods</span></button>
+      <button class="opt" type="button"><b>B</b><span class="tl-t">Farmland turned into shopping centers and suburbs</span></button>
+      <button class="opt" type="button"><b>C</b><span class="tl-t">More roads, parking lots and paved surfaces</span></button>
+      <button class="opt" type="button"><b>D</b><span class="tl-t">Not much has changed where I live</span></button>
     </div>
     <div class="status" data-poll-status="warmup"></div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. CHECK IN -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="../m4-l1-geosphere-soil-land-use/img/phoenix-edge.jpg" alt="">
   <div class="rail"><b>11</b><span>Exercise 2 of 8 · Check in</span></div>
   <div class="content center">
-    <div class="k reveal">Check in</div>
-    <h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+    <h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
     <div class="reveal d3">
       <div class="signin">
@@ -302,15 +307,17 @@
       <div class="status" id="checkin-status"></div>
       <p class="small mute" data-mode-note></p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. TIMELAPSE · PICK -->
-<section class="slide" id="explore">
+<section class="slide tl tl-band  tl-snug" id="explore">
   <div class="rail"><b>11</b><span>Exercise 3 of 8 · Timelapse · pick</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-search"/></svg></span>Exploration · Google Earth Timelapse, 1984 to 2022</div>
-    <h2 class="reveal d2" style="font-size:70px">Human impacts show up in <em>every</em> biome</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-search"/></svg></span>Exploration · Google Earth Timelapse, 1984 to 2022</div>
+    <h2 class="reveal d2" style="font-size:70px">Human impacts show up in <em>every</em> biome</h2></div>
+    <div class="tl-b">
     <p class="steps reveal d2"><b>Pick ONE sector and ONE topic.</b> Type your choice in the box below, then open Timelapse.</p>
     <div class="sectors reveal d3" data-sectors></div>
     <div class="go-tl reveal d4">
@@ -318,15 +325,17 @@
       <a class="btn" id="tl-open" href="https://earthengine.google.com/timelapse#v=44.99729,59.79043,5.508,latLng&amp;t=2.14&amp;ps=50&amp;bt=19840101&amp;et=20221231" target="_blank" rel="noopener">Open Timelapse <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-out"/></svg></a>
     </div>
     <span class="status" id="sector-status" style="margin:14px 0 0"></span>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. TIMELAPSE · ANSWER -->
-<section class="slide" id="explore-answers">
+<section class="slide tl tl-band" id="explore-answers">
   <div class="rail"><b>11</b><span>Exercise 4 of 8 · Timelapse · answer</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-search"/></svg></span>Exploration · what did you find?</div>
-    <h2 class="reveal d2" style="font-size:64px">Read the land like a <em>geographer</em> <span class="picked-sector" id="picked" style="vertical-align:middle;margin-left:16px"></span></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-search"/></svg></span>Exploration · what did you find?</div>
+    <h2 class="reveal d2" style="font-size:64px">Read the land like a <em>geographer</em> <span class="picked-sector" id="picked" style="vertical-align:middle;margin-left:16px"></span></h2></div>
+    <div class="tl-b">
     <p class="steps reveal d2">Play your timelapse from the first year to the last. Then answer each question in one or two sentences.</p>
     <div class="ans six reveal d3">
       <div><label for="tl-place"><i>1</i>Where is it?</label>
@@ -343,15 +352,17 @@
         <textarea id="tl-geo" maxlength="500" placeholder="Think about the geosphere: rock, soil, landforms, erosion and sediment."></textarea></div>
     </div>
     <div class="save reveal d4" style="margin-top:22px"><button class="btn" type="button" id="tl-save">Submit my answers</button><span class="status" id="tl-status"></span></div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. CLASS EXERCISE: EUTROPHICATION IN THE GULF -->
-<section class="slide" id="cld-ex">
+<section class="slide tl tl-band" id="cld-ex">
   <div class="rail"><b>11</b><span>Exercise 5 of 8 · Causal loop</span></div>
   <div class="content" style="top:80px;bottom:60px">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Class exercise · work with a neighbor</div>
-    <h2 class="reveal d2" style="font-size:56px;margin-bottom:16px">Eutrophication in the <em>Gulf of America</em> (previously the Gulf of Mexico)</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Class exercise · work with a neighbor</div>
+    <h2 class="reveal d2" style="font-size:56px;margin-bottom:16px">Eutrophication in the <em>Gulf of America</em> (previously the Gulf of Mexico)</h2></div>
+    <div class="tl-b">
     <p class="steps reveal d2"><b>Complete the causal loop diagram.</b> Tap each yellow ? to choose + or −, then answer the two questions and submit.</p>
     <div class="reveal d3">
       <svg class="cld" id="cld-ex-svg" viewBox="0 30 1410 400" role="img" aria-label="Causal loop diagram with six links whose signs students choose"></svg>
@@ -364,15 +375,17 @@
         <span class="status" id="ex-status" style="margin:6px 0 0;display:block;font-size:19px"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. RUNOFF -->
-<section class="slide" id="pave">
+<section class="slide tl tl-band" id="pave">
   <div class="rail"><b>11</b><span>Exercise 6 of 8 · Runoff</span></div>
   <div class="content center">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-rain"/></svg></span>Try it · where does the rain go?</div>
-    <h2 class="reveal d2" style="font-size:74px">Pave the <em>watershed</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-rain"/></svg></span>Try it · where does the rain go?</div>
+    <h2 class="reveal d2" style="font-size:74px">Pave the <em>watershed</em></h2></div>
+    <div class="tl-b">
     <div class="grid" style="grid-template-columns:1fr 520px;gap:60px;align-items:start">
       <div class="reveal d3">
         <div class="slider"><label for="imp">Land covered by roofs, roads and parking <output id="imp-out"></output></label><input type="range" id="imp" min="0" max="100" step="5" value="0"></div>
@@ -386,15 +399,17 @@
         <p style="font-size:22px"><b>Solutions:</b> permeable pavement, retention basins, green roofs and street trees let water soak back in.</p>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. GAME -->
-<section class="slide" id="soil-game">
+<section class="slide tl tl-band" id="soil-game">
   <div class="rail"><b>11</b><span>Exercise 7 of 8 · Game</span></div>
   <div class="content center" style="top:90px">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-sprout"/></svg></span>Game · a sloped farm field, 50 years ahead</div>
-    <h2 class="reveal d2" style="font-size:66px">Keep the <em>topsoil</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-sprout"/></svg></span>Game · a sloped farm field, 50 years ahead</div>
+    <h2 class="reveal d2" style="font-size:66px">Keep the <em>topsoil</em></h2></div>
+    <div class="tl-b">
     <div class="game reveal d3">
       <div>
         <p class="small mute" style="margin-bottom:12px">You manage the farm. You have <b>3 seasons of effort</b> to spend. Each card shows how much it takes.</p>
@@ -411,22 +426,25 @@
         <div class="save"><button class="btn" type="button" id="soil-save">Submit my plan</button><span class="status" id="soil-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. EXIT TICKET -->
-<section class="slide">
+<section class="slide tl tl-poll tl-exit">
   <div class="rail"><b>11</b><span>Exercise 8 of 8 · Exit ticket</span></div>
   <div class="content center">
-    <div class="k reveal">Exit ticket · counts for participation</div>
-    <h2 class="reveal d2" style="font-size:72px">Which practice keeps soil covered <em>between harvests</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Exit ticket · counts for participation</div>
+    <h2 class="reveal d2" style="font-size:72px">Which practice keeps soil covered <em>between harvests</em>?</h2></div>
+    <div class="tl-b">
     <div class="poll reveal d3" data-poll="exit" data-correct="2">
-      <button class="opt" type="button"><b>A</b>Plowing the field more often</button>
-      <button class="opt" type="button"><b>B</b>Planting the same crop every year</button>
-      <button class="opt" type="button"><b>C</b>Planting cover crops</button>
-      <button class="opt" type="button"><b>D</b>Paving farm roads</button>
+      <button class="opt" type="button"><b>A</b><span class="tl-t">Plowing the field more often</span></button>
+      <button class="opt" type="button"><b>B</b><span class="tl-t">Planting the same crop every year</span></button>
+      <button class="opt" type="button"><b>C</b><span class="tl-t">Planting cover crops</span></button>
+      <button class="opt" type="button"><b>D</b><span class="tl-t">Paving farm roads</span></button>
     </div>
     <div style="display:flex;gap:20px;align-items:center;margin-top:20px"><button class="btn ghost" type="button" data-reveal="exit">Show answer</button><span class="status" data-poll-status="exit" style="margin:0"></span></div>
+    </div>
   </div>
 </section>
 

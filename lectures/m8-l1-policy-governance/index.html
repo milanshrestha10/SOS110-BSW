@@ -195,7 +195,7 @@ p,li{text-wrap:pretty}
 .fg-fields{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .fg-f{background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:14px 18px}
 .fg-f h3{font:800 32px var(--display);margin:0 0 6px}
-.fg-f svg{width:100%;height:auto;display:block;background:#F5F7F6;border-radius:12px}
+.fg-f svg{width:100%;height:auto;display:block;background:var(--tl-tile,#F5F7F6);border-radius:12px}
 .fg-t{font:700 28px var(--body);margin-top:8px}
 .fg-side{display:grid;gap:14px;align-content:start}
 .fg-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -258,7 +258,7 @@ p,li{text-wrap:pretty}
 .m7-hi a{color:var(--golden);font-weight:700}
 .m7-hi.prep{background:#1E2829}
 /* reference deck layouts (Milan's Lecture 22 PDF) */
-.card.bad{border-top:8px solid #8c1d40}
+.card.bad{border-top:8px solid #C88B4B}
 .wu{display:grid;grid-template-columns:1fr 480px;gap:40px;flex:1;min-height:0;align-items:stretch}
 .wu .poll{grid-template-columns:1fr 1fr}
 .wu .fig img{width:100%;height:100%;max-height:600px;object-fit:cover;border-radius:14px}
@@ -273,7 +273,7 @@ p,li{text-wrap:pretty}
 .big3 p{font-size:32px;line-height:1.4;color:var(--mute)}
 .chain{list-style:none;margin:0;padding:0;display:grid;gap:10px;flex:1;min-height:0;align-content:space-evenly}
 .chain li{display:grid;grid-template-columns:110px 1fr;align-items:center;border-bottom:2px solid var(--paper-2);padding:10px 0}
-.chain li b{font:800 54px var(--display);color:#8c1d40}
+.chain li b{font:800 54px var(--display);color:#C88B4B}
 .chain h3{font:700 40px/1.2 var(--body);margin:0 0 6px}.chain p{font-size:30px;margin:0;color:var(--mute)}
 .story{display:grid;grid-template-columns:1fr 640px;gap:44px;flex:1;min-height:0}
 .story .lead-p{font-size:34px;line-height:1.4;margin:0 0 26px}.story .lead-p em{color:var(--accent);font-style:normal}
@@ -305,7 +305,7 @@ p,li{text-wrap:pretty}
 .push.two-col li b{grid-row:1/3}.push.two-col p{grid-column:2}
 .ag{display:grid;grid-template-columns:1fr 640px;gap:40px;flex:1;min-height:0}
 .oer{display:grid;grid-template-columns:200px 1fr;gap:20px 20px;margin:30px 0 0;align-items:baseline}
-.oer dt{font:700 40px var(--body);color:#8c1d40}.oer dd{margin:0;font-size:31px;line-height:1.35}
+.oer dt{font:700 40px var(--body);color:#C88B4B}.oer dd{margin:0;font-size:31px;line-height:1.35}
 .ag-r{display:grid;grid-template-rows:auto 1fr;gap:20px;min-height:0}
 .ag-r .card h3{font:800 38px var(--display);margin:4px 0 8px}
 .ag-r img{width:100%;height:100%;min-height:0;object-fit:contain}
@@ -326,6 +326,7 @@ p,li{text-wrap:pretty}
 .ex2 .tm{display:flex;gap:12px;margin:4px 0 8px}.ex2 .tm .btn{font-size:26px;padding:10px 24px}.ex2 .tm .btn.on{background:var(--Blue);border-color:var(--Blue);color:#fff}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -379,11 +380,12 @@ p,li{text-wrap:pretty}
 </section>
 
 <!-- 2 -->
-<section class="slide">
+<section class="slide tl tl-band">
 <div class="rail"><b>22</b><span>Module 7</span></div>
 <div class="content fill">
-<div class="k reveal">Module <span data-fill="module-num">7</span> · <span data-fill="module-title">Institutional Change and Leadership for Sustainability</span></div>
-<h2 class="reveal d2">Upcoming <em>assignments</em></h2>
+    <div class="tl-a"><div class="k reveal">Module <span data-fill="module-num">7</span> · <span data-fill="module-title">Institutional Change and Leadership for Sustainability</span></div>
+<h2 class="reveal d2">Upcoming <em>assignments</em></h2></div>
+    <div class="tl-b">
 <div class="m7">
 <div class="card accent reveal d3"><span class="tag">Lecture topics in this module</span>
 <ol class="m7-topics">
@@ -398,25 +400,29 @@ p,li{text-wrap:pretty}
 <div class="m7-hi prep"><b>Course evaluation</b><span>Due with Lecture 23. You will have about 10 minutes to complete it in class.</span></div>
 </div>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 3 -->
-<section class="slide">
+<section class="slide tl tl-terms  tl-snug">
 <div class="rail"><b>22</b><span>Key terms</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
-<h2 class="reveal d2">Vocabulary for this <em>week</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
+<h2 class="reveal d2">Vocabulary for this <em>week</em></h2></div>
+    <div class="tl-b">
 <div class="vocab reveal d3" data-vocab></div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 4 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Warm-up poll</span></div>
 <div class="content fill">
-<div class="k reveal">Warm-up · make your best guess, we will check it soon</div>
-<h2 class="reveal d2" style="font-size:60px;max-width:1600px">Which can do more to shrink a large university's <em>footprint</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Warm-up · make your best guess, we will check it soon</div>
+<h2 class="reveal d2" style="font-size:60px;max-width:1600px">Which can do more to shrink a large university's <em>footprint</em>?</h2></div>
+    <div class="tl-b">
 <div class="wu reveal d3">
 <div>
 <div class="poll" data-poll="warmup"><button class="opt" type="button"><b>A</b>One student who recycles carefully</button><button class="opt" type="button"><b>B</b>The university changing its buying and building rules</button><button class="opt" type="button"><b>C</b>Ten students who turn off their lights</button><button class="opt" type="button"><b>D</b>Neither, a footprint cannot change</button></div>
@@ -424,15 +430,17 @@ p,li{text-wrap:pretty}
 </div>
 <figure class="fig pic"><img src="img/warmup-campus-solar.jpg" alt="A solar panel canopy over a parking area on a university campus"></figure>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 5 -->
-<section class="slide">
+<section class="slide tl tl-ideas">
 <div class="rail"><b>22</b><span>Big ideas</span></div>
 <div class="content center">
-<div class="k reveal">Theme · three big ideas</div>
-<h2 class="reveal d2" style="font-size:62px;max-width:1650px">Sustainability needs <em>good policy</em>, and good policy needs <em>everyone</em> at the table</h2>
+    <div class="tl-a"><div class="k reveal">Theme · three big ideas</div>
+<h2 class="reveal d2" style="font-size:62px;max-width:1650px">Sustainability needs <em>good policy</em>, and good policy needs <em>everyone</em> at the table</h2></div>
+    <div class="tl-b">
 <div class="flow3 reveal d3">
 <div class="card accent"><span class="ico"><svg aria-hidden="true"><use href="#i-scale"/></svg></span><span class="tag">1 · Policy tools</span><h3>How do governments steer choices?</h3><p>Rules, payments, penalties and persuasion each move people in a different way.</p></div>
 <span class="arr" aria-hidden="true">→</span>
@@ -441,15 +449,18 @@ p,li{text-wrap:pretty}
 <div class="card gold"><span class="ico gold"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span><span class="tag">3 · Adaptive governance</span><h3>How do rules keep up?</h3><p>Good governance watches the data and updates the rules when conditions change.</p></div>
 </div>
 <div class="take reveal d4"><b>Takeaway</b>Good policy is made with people and updated as the world changes.</div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 6 -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="img/capitol.jpg" alt="">
 <div class="rail"><b>22</b><span>Attendance</span></div>
 <div class="content center">
-<div class="k reveal">Check in</div>
-<h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+<h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
 <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
 <div class="reveal d3">
 <div class="signin">
@@ -463,26 +474,30 @@ p,li{text-wrap:pretty}
 <div class="status" id="checkin-status"></div>
 <p class="small mute" data-mode-note></p>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 7 -->
-<section class="slide" id="review">
+<section class="slide tl tl-poll" id="review">
 <div class="rail"><b>22</b><span>Review quiz</span></div>
 <div class="content center">
-<div class="k reveal">Review question · from the last lecture · pick one answer</div>
-<h2 class="reveal d2" style="font-size:60px;max-width:1600px">A city offers a <em>tax rebate</em> to people who install solar panels. Which government tool is that?</h2>
-<div class="poll reveal d3" data-poll="review" data-correct="1"><button class="opt" type="button"><b>A</b>Prescriptive regulation</button><button class="opt" type="button"><b>B</b>Payments</button><button class="opt" type="button"><b>C</b>Penalties</button><button class="opt" type="button"><b>D</b>Persuasion</button></div>
+    <div class="tl-a"><div class="k reveal">Review question · from the last lecture · pick one answer</div>
+<h2 class="reveal d2" style="font-size:60px;max-width:1600px">A city offers a <em>tax rebate</em> to people who install solar panels. Which government tool is that?</h2></div>
+    <div class="tl-b">
+<div class="poll reveal d3" data-poll="review" data-correct="1"><button class="opt" type="button"><b>A</b><span class="tl-t">Prescriptive regulation</span></button><button class="opt" type="button"><b>B</b><span class="tl-t">Payments</span></button><button class="opt" type="button"><b>C</b><span class="tl-t">Penalties</span></button><button class="opt" type="button"><b>D</b><span class="tl-t">Persuasion</span></button></div>
 <div class="status" data-poll-status="review"></div><div class="reveal d4" style="margin-top:20px"><button class="btn ghost" type="button" data-reveal="review">Show the answer</button></div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 8 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Stakeholders</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 2 · stakeholders</div>
-<h2 class="reveal d2" style="font-size:68px">Who is a <em>stakeholder</em>?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 2 · stakeholders</div>
+<h2 class="reveal d2" style="font-size:68px">Who is a <em>stakeholder</em>?</h2></div>
+    <div class="tl-b">
 <div class="two l reveal d3" style="grid-template-columns:960px 1fr">
 <div class="dia" style="padding:10px"><svg viewBox="0 0 1000 640" role="img" aria-label="A policy decision in the center linked to residents, businesses, government agencies and community groups"><defs><marker id="ar8" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1E2829"/></marker></defs>
 <rect width="1000" height="640" fill="#F5F7F6"/>
@@ -498,30 +513,34 @@ p,li{text-wrap:pretty}
 <div class="sc"><b>Community groups</b>Nonprofits, tribes and neighborhood groups that speak for those with less power.</div>
 </div></div>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 9 -->
-<section class="slide">
+<section class="slide tl tl-ideas">
 <div class="rail"><b>22</b><span>Today's big ideas</span></div>
 <div class="content fill">
-<div class="k reveal">The institutional approach to sustainability</div>
-<h2 class="reveal d2">Today's big <em>ideas</em></h2>
+    <div class="tl-a"><div class="k reveal">The institutional approach to sustainability</div>
+<h2 class="reveal d2">Today's big <em>ideas</em></h2></div>
+    <div class="tl-b">
 <div class="big3 reveal d3">
 <div><b class="n">01</b><h3>Organizations</h3><p>Groups pool resources and make decisions that affect many people.</p></div>
 <div><b class="n">02</b><h3>Inside and outside</h3><p>Employees can change an organization. Stakeholders can press it to act.</p></div>
 <div><b class="n">03</b><h3>Adaptive rules</h3><p>Institutions can learn and revise rules as conditions change.</p></div>
 </div>
 <div class="take reveal d4"><b>Takeaway</b>You do not need to be the boss to help change an organization, but rules do matter.</div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 10 -->
-<section class="slide">
+<section class="slide tl tl-band">
 <div class="rail"><b>22</b><span>Logic chain</span></div>
 <div class="content fill">
-<div class="k reveal">Logic chain · five steps we will follow today</div>
-<h2 class="reveal d2" style="font-size:64px"><em>Logic chain</em> of how institutional change can last</h2>
+    <div class="tl-a"><div class="k reveal">Logic chain · five steps we will follow today</div>
+<h2 class="reveal d2" style="font-size:64px"><em>Logic chain</em> of how institutional change can last</h2></div>
+    <div class="tl-b">
 <ol class="chain reveal d3">
 <li><b>01</b><div><h3>Rules shape individual choices</h3><p>Available infrastructure and routine decisions limit what one person can do.</p></div></li>
 <li><b>02</b><div><h3>Organizations can change conditions</h3><p>Shared budgets and purchasing power make larger changes possible.</p></div></li>
@@ -529,15 +548,17 @@ p,li{text-wrap:pretty}
 <li><b>04</b><div><h3>Evidence and pressure support action</h3><p>A funded pilot provides evidence. Stakeholders can demand a response.</p></div></li>
 <li><b>05</b><div><h3>Learning keeps rules effective</h3><p>People monitor results and revise rules as conditions change.</p></div></li>
 </ol>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 11 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Anchor story</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-sun"/></svg></span>Anchor story · a made-up case we will return to</div>
-<h2 class="reveal d2" style="font-size:66px">A delivery on a <em>115°F</em> day</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-sun"/></svg></span>Anchor story · a made-up case we will return to</div>
+<h2 class="reveal d2" style="font-size:66px">A delivery on a <em>115°F</em> day</h2></div>
+    <div class="tl-b">
 <div class="story reveal d3">
 <div>
 <p class="lead-p">A worker crosses exposed asphalt and notices delivery vehicles around the loading area. The worker cares about health and emissions but <em>cannot authorize shade structures or rewrite delivery contracts</em>.</p>
@@ -549,15 +570,17 @@ p,li{text-wrap:pretty}
 </div>
 <figure class="fig pic"><img src="img/delivery-site.jpg" alt="An illustrated desert workplace with a hot, unshaded parking lot, a delivery truck at the loading door and a worker walking across the asphalt"></figure>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 12 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Structural ceiling</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Logic 1 of 5 · rules shape individual choices, which hit a limit</div>
-<h2 class="reveal d2" style="font-size:66px">Why individual choices hit a <em>structural ceiling</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Logic 1 of 5 · rules shape individual choices, which hit a limit</div>
+<h2 class="reveal d2" style="font-size:66px">Why individual choices hit a <em>structural ceiling</em></h2></div>
+    <div class="tl-b">
 <div class="two l reveal d3" style="grid-template-columns:620px 1fr">
 <div class="side"><div class="mini">
 <div class="sc"><b>Takeaway</b>Last lecture: habits, defaults and nudges shape personal choices.</div>
@@ -566,15 +589,17 @@ p,li{text-wrap:pretty}
 </div></div>
 <figure class="fig pic"><img src="img/transit-street.jpg" alt="An illustrated desert street with light rail, a bus stop, bike lanes, shade trees and solar-roofed buildings" style="width:100%;height:100%;max-height:640px;object-fit:contain;background:#fff"></figure>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 13 -->
-<section class="slide">
+<section class="slide tl tl-band">
 <div class="rail"><b>22</b><span>Who decides</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-map"/></svg></span>Big idea 1 · governance happens at many levels</div>
-<h2 class="reveal d2" style="font-size:68px">Who <em>decides</em>?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-map"/></svg></span>Big idea 1 · governance happens at many levels</div>
+<h2 class="reveal d2" style="font-size:68px">Who <em>decides</em>?</h2></div>
+    <div class="tl-b">
 <div class="sc reveal d3" style="font-size:30px;margin-bottom:20px"><b>Governance</b>The whole system of decision-making and rules that communities and organizations use to direct public affairs.</div>
 <div class="lv4 reveal d3">
 <div class="card accent"><span class="tag">1 · Local</span><h3>City and county</h3><p>Zoning, shade, transit, trash pickup and local water rules. Phoenix and Tempe decide here.</p></div>
@@ -582,15 +607,17 @@ p,li{text-wrap:pretty}
 <div class="card gold"><span class="tag">3 · National</span><h3>Federal agencies</h3><p>Clean air and clean water standards, public land and national energy policy.</p></div>
 <div class="card sky"><span class="tag">4 · International</span><h3>Agreements</h3><p>Treaties and agreements on shared problems, like climate change and the Colorado River.</p></div>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 14 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Organizations</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Logic 2 of 5 · organizations can change conditions</div>
-<h2 class="reveal d2" style="font-size:66px">Organizations <em>multiply</em> the effect</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Logic 2 of 5 · organizations can change conditions</div>
+<h2 class="reveal d2" style="font-size:66px">Organizations <em>multiply</em> the effect</h2></div>
+    <div class="tl-b">
 <div class="two l reveal d3" style="grid-template-columns:620px 1fr">
 <figure class="fig pic"><img src="img/shared-standards.jpg" alt="A large field of solar panels on a campus" style="width:100%;height:100%;max-height:600px;object-fit:cover"><figcaption>Shared standards</figcaption></figure>
 <div class="rows4">
@@ -602,15 +629,17 @@ p,li{text-wrap:pretty}
 </div>
 </div>
 <p class="src reveal d4">Buying power example: U.S. universities, school districts, hospitals and city governments together spend more than $1.5 trillion a year, according to the instructor's slides.</p>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 15 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Social capital</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Logic 3 of 5 · S&amp;M 19.1 · how are we connected?</div>
-<h2 class="reveal d2" style="font-size:68px"><em>Social capital</em> lets groups act together</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Logic 3 of 5 · S&amp;M 19.1 · how are we connected?</div>
+<h2 class="reveal d2" style="font-size:68px"><em>Social capital</em> lets groups act together</h2></div>
+    <div class="tl-b">
 <div class="sq reveal d3">
 <div class="c4 sm">
 <div class="card accent"><span class="tag">Inside a group</span><h3>Bonding capital</h3><p>Tight trust among similar people, like your dorm floor or a club. It builds loyalty.</p></div>
@@ -620,15 +649,17 @@ p,li{text-wrap:pretty}
 </div>
 <div class="qq rq" data-def><h3>Quick question: why does <em>bridging</em> matter on campus?</h3><p class="think">Tap to check.</p><p class="ans-text">A nursing student flags heat risk, an engineer designs a shaded bus stop, and a business student models the cost. Each sees only part of the answer.</p></div>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 16 -->
-<section class="slide">
+<section class="slide tl tl-band">
 <div class="rail"><b>22</b><span>Four sectors</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>Logic 3 of 5 · organizations change conditions in different sectors and levels</div>
-<h2 class="reveal d2" style="font-size:66px">Four <em>sectors</em> in a sustainable transition</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>Logic 3 of 5 · organizations change conditions in different sectors and levels</div>
+<h2 class="reveal d2" style="font-size:66px">Four <em>sectors</em> in a sustainable transition</h2></div>
+    <div class="tl-b">
 <div class="two l reveal d3" style="grid-template-columns:1000px 1fr">
 <figure class="fig pic"><img src="img/four-sectors.jpg" alt="An illustrated desert town with a university, hospital, shops, a community garden and a market" style="width:100%;height:100%;max-height:620px;object-fit:contain;background:#fff"></figure>
 <div class="side"><div class="mini">
@@ -638,15 +669,17 @@ p,li{text-wrap:pretty}
 <div class="sc green"><b>Peer and civic groups</b>Professional, labor and faith groups mobilize people.</div>
 </div></div>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 17 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Change from inside</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Logic 3 of 5 · cooperation makes change possible</div>
-<h2 class="reveal d2" style="font-size:68px">You do not need to be the <em>CEO</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Logic 3 of 5 · cooperation makes change possible</div>
+<h2 class="reveal d2" style="font-size:68px">You do not need to be the <em>CEO</em></h2></div>
+    <div class="tl-b">
 <div class="lv4 reveal d3">
 <div class="card sky"><span class="tag">Step 1</span><h3>Build a green team</h3><p>A team across facilities, finance, HR and frontline staff earns trust and shares the work.</p></div>
 <div class="card sky"><span class="tag">Step 2</span><h3>Speak their language</h3><p>Frame it as cost savings, risk reduction, keeping talent or patient and student health.</p></div>
@@ -654,15 +687,17 @@ p,li{text-wrap:pretty}
 <div class="card sky"><span class="tag">Step 4</span><h3>Make it the default</h3><p>Double-sided printing, plant-forward catering and green buying checklists work without asking.</p></div>
 </div>
 <div class="sc sky reveal d4" style="font-size:30px;margin-top:22px"><b>Definition</b>Intrapreneurs: employees, nurses, engineers, teachers and students who drive change from within.</div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 18 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Triple bottom line</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-trend"/></svg></span>Organizational strategy and accountability · S&amp;M 19.3</div>
-<h2 class="reveal d2" style="font-size:66px">From compliance to the <em>triple bottom line</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-trend"/></svg></span>Organizational strategy and accountability · S&amp;M 19.3</div>
+<h2 class="reveal d2" style="font-size:66px">From compliance to the <em>triple bottom line</em></h2></div>
+    <div class="tl-b">
 <div class="tbl3 reveal d3"><span>People</span><span>Planet</span><span>Prosperity</span></div>
 <div class="steps4 reveal d3">
 <div><h3><b>1</b> Audit</h3><p>Measure carbon, water and waste</p></div>
@@ -674,15 +709,17 @@ p,li{text-wrap:pretty}
 <div class="take"><b>Key insight</b>Scope 3 includes value-chain emissions, such as suppliers, travel and product use. Accountability extends beyond on-site operations.</div>
 <img src="img/tbl-strategy.jpg" alt="A hand drawing icons of wind turbines, solar panels, gears and a light bulb on a green background">
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 19 -->
-<section class="slide">
+<section class="slide tl tl-band">
 <div class="rail"><b>22</b><span>Greenwashing</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-alert"/></svg></span>A claim needs a clear scope and evidence</div>
-<h2 class="reveal d2" style="font-size:66px"><em>Greenwashing</em> or real change?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-alert"/></svg></span>A claim needs a clear scope and evidence</div>
+<h2 class="reveal d2" style="font-size:66px"><em>Greenwashing</em> or real change?</h2></div>
+    <div class="tl-b">
 <div class="sq reveal d3">
 <table class="tbl"><thead><tr><th style="width:50%">✕ Red flags</th><th>✓ Signs of the real thing</th></tr></thead><tbody>
 <tr><td><b>Vague buzzwords.</b> Labels like "all-natural" with no numbers.</td><td><b>Third-party checks.</b> Independent audits such as B Corp, LEED, Energy Star or Fair Trade.</td></tr>
@@ -691,26 +728,30 @@ p,li{text-wrap:pretty}
 </tbody></table>
 <div class="qq rq" data-def><h3>Quick question: what is a certified <em>B Corporation</em>?</h3><p class="think">Tap to check.</p><p class="ans-text">A company that changes its legal charter to balance profit with purpose, and is scored on workers, community, customers and the environment.</p></div>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 20 -->
-<section class="slide">
+<section class="slide tl tl-band">
 <div class="rail"><b>22</b><span>Exercise 2</span></div>
 <div class="content center">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Class Exercise 22 · Exercise 2 · about 5 minutes</div>
-<h2 class="reveal d2" style="font-size:66px">Audit an <em>organization</em> in your field</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Class Exercise 22 · Exercise 2 · about 5 minutes</div>
+<h2 class="reveal d2" style="font-size:66px">Audit an <em>organization</em> in your field</h2></div>
+    <div class="tl-b">
 <p class="lead reveal d3" style="max-width:1400px">Pick an organization tied to your major or career. Find one rule that locks in an unsustainable result, then propose one change.</p>
 <div class="reveal d4" style="margin-top:36px"><a class="btn" style="text-decoration:none;display:inline-block" href="../m8-l1-exercises/#4" target="_blank" rel="noopener">Open Class Exercise 22</a></div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 21 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Case: a university</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Logic 4 of 5 · evidence and pressure support action · a university as an example</div>
-<h2 class="reveal d2" style="font-size:66px">A university as an <em>institutional</em> laboratory</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Logic 4 of 5 · evidence and pressure support action · a university as an example</div>
+<h2 class="reveal d2" style="font-size:66px">A university as an <em>institutional</em> laboratory</h2></div>
+    <div class="tl-b">
 <div class="c4 sm reveal d3">
 <div class="card accent"><span class="tag">Charter</span><h3>Responsibility to the community</h3><p>A public university's charter can commit it to take fundamental responsibility for the economic, social, cultural and overall health of the communities it serves.</p></div>
 <div class="card accent"><span class="tag">Operations</span><h3>Energy, waste and buildings</h3><p>Large solar arrays, campus zero waste sorting, green building standards and sustainable food buying.</p></div>
@@ -718,41 +759,47 @@ p,li{text-wrap:pretty}
 <div class="card accent"><span class="tag">Milestone</span><h3>Carbon neutral buildings</h3><p>Some universities report carbon neutrality for Scope 1 and 2 building emissions, ahead of their original goals.</p></div>
 </div>
 <p class="src reveal d4">Facts from the instructor's slides. Check the numbers against the university's own reports.</p>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 22 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Change from outside</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-volume"/></svg></span>Logic 4 of 5 · evidence and pressure support action</div>
-<h2 class="reveal d2" style="font-size:66px">When reform is <em>resisted</em>, stakeholders push</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-volume"/></svg></span>Logic 4 of 5 · evidence and pressure support action</div>
+<h2 class="reveal d2" style="font-size:66px">When reform is <em>resisted</em>, stakeholders push</h2></div>
+    <div class="tl-b">
 <ol class="push reveal d3">
 <li><b>1</b><h3>Investors and divestment</h3><p>Pension funds and endowments file resolutions demanding climate disclosure or sell fossil fuel holdings.</p></li>
 <li><b class="g">2</b><h3>Boycotts and buycotts</h3><p>Boycotts withhold spending from harmful brands. Buycotts reward verified sustainable ones.</p></li>
 <li><b class="o">3</b><h3>Watchdogs and scorecards</h3><p>Independent groups publish public rankings that expose deforestation or labor abuse.</p></li>
 <li><b class="r">4</b><h3>Coalitions and lawsuits</h3><p>Neighborhoods organize hearings, media campaigns and justice lawsuits to block polluting facilities.</p></li>
 </ol>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 23 -->
-<section class="slide">
+<section class="slide tl tl-band">
 <div class="rail"><b>22</b><span>Exercise 3</span></div>
 <div class="content center">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Class Exercise 22 · Exercise 3 · about 6 minutes · teams</div>
-<h2 class="reveal d2" style="font-size:66px">Inside or outside: a <em>Phoenix employer</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Class Exercise 22 · Exercise 3 · about 6 minutes · teams</div>
+<h2 class="reveal d2" style="font-size:66px">Inside or outside: a <em>Phoenix employer</em></h2></div>
+    <div class="tl-b">
 <p class="lead reveal d3" style="max-width:1400px">Back to our anchor story. Team A pitches from inside the company. Team B builds a campaign from outside.</p>
 <div class="reveal d4" style="margin-top:36px"><a class="btn" style="text-decoration:none;display:inline-block" href="../m8-l1-exercises/#5" target="_blank" rel="noopener">Open Class Exercise 22</a></div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 24 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Adaptive governance</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Logic 5 of 5 · learning keeps rules effective</div>
-<h2 class="reveal d2" style="font-size:66px"><em>Adaptive governance</em> and leadership</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-cycle"/></svg></span>Logic 5 of 5 · learning keeps rules effective</div>
+<h2 class="reveal d2" style="font-size:66px"><em>Adaptive governance</em> and leadership</h2></div>
+    <div class="tl-b">
 <div class="ag reveal d3">
 <div>
 <div class="sc" style="font:800 36px/1.3 var(--display);border-left-width:10px">A flexible, learning-focused way of governing that updates rules and plans as new environmental data arrives.</div>
@@ -767,15 +814,17 @@ p,li{text-wrap:pretty}
 <img src="img/reservoir-valley.jpg" alt="An illustrated desert valley with a reservoir held behind a dam and a river flowing out below">
 </div>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 25 -->
-<section class="slide">
+<section class="slide tl tl-corner">
 <div class="rail"><b>22</b><span>Case: Phoenix heat</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-flame"/></svg></span>Anchor story revisited · a city responds to extreme heat</div>
-<h2 class="reveal d2" style="font-size:66px">Phoenix treats heat as a <em>public policy</em> issue</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-flame"/></svg></span>Anchor story revisited · a city responds to extreme heat</div>
+<h2 class="reveal d2" style="font-size:66px">Phoenix treats heat as a <em>public policy</em> issue</h2></div>
+    <div class="tl-b">
 <div class="c4 sm reveal d3">
 <div class="card gold"><span class="tag">Organize</span><h3>A heat office</h3><p>In 2021 Phoenix created an Office of Heat Response and Mitigation to plan for extreme heat.</p></div>
 <div class="card gold"><span class="tag">Protect</span><h3>Cooling and shade</h3><p>Cooling centers, shade structures and cool pavement pilots reach the places people wait and walk.</p></div>
@@ -783,37 +832,42 @@ p,li{text-wrap:pretty}
 <div class="card gold"><span class="tag">Stakeholders</span><h3>Who bears the risk?</h3><p>Outdoor workers, older adults, unhoused neighbors and renters without air conditioning face the most danger.</p></div>
 </div>
 <p class="src reveal d4">City details are from public City of Phoenix information. Check them against current city sources.</p>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 26 -->
-<section class="slide">
+<section class="slide tl tl-band">
 <div class="rail"><b>22</b><span>What can I do?</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-check"/></svg></span>S&amp;M 19.6 · from personal to institutional action</div>
-<h2 class="reveal d2" style="font-size:68px">What can <em>I</em> do?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-check"/></svg></span>S&amp;M 19.6 · from personal to institutional action</div>
+<h2 class="reveal d2" style="font-size:68px">What can <em>I</em> do?</h2></div>
+    <div class="tl-b">
 <ol class="push two-col reveal d3">
 <li><b>1</b><h3>Shape groups you already join</h3><p>Bring sustainability into engineering societies, business clubs, pre-health groups, teams and hall councils.</p></li>
 <li><b class="g">2</b><h3>Ask in interviews</h3><p>Ask employers about sustainability measures, heat safety and community commitments.</p></li>
 <li><b class="o">3</b><h3>Align money and voice</h3><p>Choose banks that avoid fossil expansion, back local businesses and speak at public comment sessions.</p></li>
 <li><b class="r">4</b><h3>Link to public policy</h3><p>Organizations do best when government sets fair ground rules for everyone.</p></li>
 </ol>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 27 -->
-<section class="slide">
+<section class="slide tl tl-poll tl-exit">
 <div class="rail"><b>22</b><span>Exit poll</span></div>
 <div class="content center">
-<div class="k reveal">Exit poll · one answer</div>
-<h2 class="reveal d2" style="font-size:56px;max-width:1600px">A company calls a product "eco-friendly" with no numbers or certification. Which <em>red flag</em> is this?</h2>
-<div class="poll reveal d3" data-poll="exit" data-correct="1"><button class="opt" type="button"><b>A</b>A third-party certification</button><button class="opt" type="button"><b>B</b>A vague buzzword</button><button class="opt" type="button"><b>C</b>Full life-cycle data</button><button class="opt" type="button"><b>D</b>A near-term science-based target</button></div>
+    <div class="tl-a"><div class="k reveal">Exit poll · one answer</div>
+<h2 class="reveal d2 long" style="font-size:56px;max-width:1600px">A company calls a product "eco-friendly" with no numbers or certification. Which <em>red flag</em> is this?</h2></div>
+    <div class="tl-b">
+<div class="poll reveal d3" data-poll="exit" data-correct="1"><button class="opt" type="button"><b>A</b><span class="tl-t">A third-party certification</span></button><button class="opt" type="button"><b>B</b><span class="tl-t">A vague buzzword</span></button><button class="opt" type="button"><b>C</b><span class="tl-t">Full life-cycle data</span></button><button class="opt" type="button"><b>D</b><span class="tl-t">A near-term science-based target</span></button></div>
 <div class="status" data-poll-status="exit"></div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- 28 -->
-<section class="slide hero">
+<section class="slide hero tl tl-end">
 <img class="hero-img" style="object-position:center 30%" src="img/solar-installer.jpg" alt="A worker in orange safety gear kneels on a roof to install solar panels" aria-hidden="true">
 <div class="hero-scrim"></div>
 <div class="hero-text" style="width:1140px">

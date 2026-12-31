@@ -111,7 +111,7 @@
 .ref .nfig>svg{width:100%;height:100%;display:block}
 .ref .hs b{font:800 32px/1 var(--display)}
 .cs-slots{position:absolute;left:74px;top:270px;width:1660px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.cs-slot{height:136px;border:3px dashed #cfc8b6;border-radius:8px;position:relative;background:#F5F7F6;transition:background .25s var(--out),border-color .25s var(--out)}
+.cs-slot{height:136px;border:3px dashed #cfc8b6;border-radius:8px;position:relative;background:var(--tl-tile,#F5F7F6);transition:background .25s var(--out),border-color .25s var(--out)}
 .cs-slot::before{content:attr(data-n);position:absolute;left:20px;top:50%;transform:translateY(-50%);font:800 56px var(--display);color:var(--accent)}
 .cs-slot.over{background:#F6EADC;border-color:var(--accent)}
 .cs-slot.ok{border:3px solid var(--rg);background:#eef6f0}
@@ -131,6 +131,7 @@
 .cs-acts{position:absolute;left:74px;top:800px;display:flex;gap:16px;align-items:center}
 @media (prefers-reduced-motion:reduce){.cs-card,.cs-slot{transition:none}}
 </style>
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -193,7 +194,7 @@
 </section>
 
 <!-- EXPLAINER. CASCADING RISK: NEPAL FLOODS -->
-<section class="slide ref" id="nepal">
+<section class="slide ref tl tl-rb  tl-dense" id="nepal">
   <div class="top">SOS110 · M5 Lecture 4 · What is a cascading risk?</div>
   <div class="card">
     <h2>Nepal: a cascade of <em>hazards</em></h2>
@@ -240,7 +241,7 @@
 </section>
 
 <!-- KEY TERMS -->
-<section class="slide ref" id="terms">
+<section class="slide ref tl tl-rb  tl-dense" id="terms">
   <div class="top">SOS110 · M5 Lecture 4 · Key terms</div>
   <div class="card">
     <h2>Key <em>terms</em> for today</h2>
@@ -251,7 +252,7 @@
 </section>
 
 <!-- CHECK IN -->
-<section class="slide ref" id="attendance">
+<section class="slide ref tl tl-rp  tl-dense" id="attendance">
   <div class="top">SOS110 · M5 Lecture 4 · Check in</div>
   <div class="card">
     <h2>Enter today's <em>code</em></h2>
@@ -267,7 +268,7 @@
 </section>
 
 <!-- GROUP EXERCISE. FRACKING: VIDEO -->
-<section class="slide ref" id="gas-video">
+<section class="slide ref tl tl-rb  tl-dense" id="gas-video">
   <div class="top">SOS110 · M5 Lecture 4 · Watch</div>
   <div class="card">
     <h2>How does <em>fracking</em> work?</h2>
@@ -282,7 +283,7 @@
 </section>
 
 <!-- WORKED EXAMPLE. FRACKING CASCADE: BUILD THE FLOW -->
-<section class="slide ref" id="cascade">
+<section class="slide ref tl tl-rb  tl-dense" id="cascade">
   <div class="top">SOS110 · M5 Lecture 4 · Build the flow</div>
   <div class="card">
     <h2>Put the <em>cascade</em> in order</h2>
@@ -303,10 +304,10 @@
 </section>
 
 <!-- GROUP EXERCISE. NATURAL GAS: A WICKED PROBLEM -->
-<section class="slide ref" id="gas-wicked">
+<section class="slide ref tl tl-rp  tl-dense" id="gas-wicked">
   <div class="top">SOS110 · M5 Lecture 4 · Group exercise · Part 1 of 2 · Groups of 3 to 5</div>
   <div class="card">
-    <h2>Natural gas: a <em>wicked</em> problem</h2>
+    <h2 class="tl-m">Natural gas: a <em>wicked</em> problem</h2>
     <p class="lead">You followed fracking from the well to water and health. Now talk it over as a group. <b>Tap each red icon</b> to read it, then answer the questions.</p>
     <div class="body" style="top:330px">
       <button class="row mr" type="button" data-open="g-ben" style="--i:1"><span class="n">1</span><span><b>Benefits</b><span class="d">Why some people call gas a bridge fuel</span></span><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-data"/></svg></span></button>
@@ -326,10 +327,10 @@
 </section>
 
 <!-- GROUP EXERCISE. NATURAL GAS: BUILD A CAUSAL LOOP DIAGRAM -->
-<section class="slide ref" id="gas-cld">
+<section class="slide ref tl tl-rp  tl-dense" id="gas-cld">
   <div class="top">SOS110 · M5 Lecture 4 · Group exercise · Part 2 of 2 · Groups of 3 to 5</div>
   <div class="card">
-    <h2>Draw the <em>causal loop</em> diagram</h2>
+    <h2 class="tl-m">Draw the <em>causal loop</em> diagram</h2>
     <p class="lead">Show how natural gas production, water and health fit together. <b>Tap each red icon</b> for help, then build it.</p>
     <div class="body" style="top:330px">
       <button class="row mr" type="button" data-open="c-tool" style="--i:1"><span class="n">1</span><span><b>Pick a tool</b><span class="d">Canva, Google Slides, InsightMaker or Zoom Mindmap</span></span><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span></button>

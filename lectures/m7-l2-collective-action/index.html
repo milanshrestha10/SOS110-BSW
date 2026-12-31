@@ -193,7 +193,7 @@ p,li{text-wrap:pretty}
 .fg-fields{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .fg-f{background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:14px 18px}
 .fg-f h3{font:800 32px var(--display);margin:0 0 6px}
-.fg-f svg{width:100%;height:auto;display:block;background:#F5F7F6;border-radius:12px}
+.fg-f svg{width:100%;height:auto;display:block;background:var(--tl-tile,#F5F7F6);border-radius:12px}
 .fg-t{font:700 28px var(--body);margin-top:8px}
 .fg-side{display:grid;gap:14px;align-content:start}
 .fg-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -242,6 +242,7 @@ p,li{text-wrap:pretty}
 .ie .i{background:#ECF2F2;border:3px solid #355354}.ie .c{background:#F6EADC;border:3px solid var(--accent)}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -294,47 +295,55 @@ p,li{text-wrap:pretty}
 </section>
 
 <!-- 2 -->
-<section class="slide">
+<section class="slide tl tl-terms">
   <div class="rail"><b>21</b><span>Key terms</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
-    <h2 class="reveal d2">Key <em>terms</em> for today</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
+    <h2 class="reveal d2">Key <em>terms</em> for today</h2></div>
+    <div class="tl-b">
     <div class="vocab reveal d3" data-vocab></div>
+    </div>
   </div>
 </section>
 
 <!-- 3 -->
-<section class="slide">
+<section class="slide tl tl-poll">
   <div class="rail"><b>21</b><span>Warm-up poll</span></div>
   <div class="content center">
-    <div class="k reveal">Warm-up · make your best guess, we will check it soon</div>
-    <h2 class="reveal d2" style="font-size:62px;max-width:1600px">In the NBA draft lottery, which team gets the <em>best chance</em> at the top pick?</h2>
-    <div class="poll reveal d3" data-poll="warmup"><button class="opt" type="button"><b>A</b>The team with the best record</button><button class="opt" type="button"><b>B</b>The team with the worst record</button><button class="opt" type="button"><b>C</b>Every team has the same chance</button><button class="opt" type="button"><b>D</b>The team from the biggest city</button></div>
+    <div class="tl-a"><div class="k reveal">Warm-up · make your best guess, we will check it soon</div>
+    <h2 class="reveal d2" style="font-size:62px;max-width:1600px">In the NBA draft lottery, which team gets the <em>best chance</em> at the top pick?</h2></div>
+    <div class="tl-b">
+    <div class="poll reveal d3" data-poll="warmup"><button class="opt" type="button"><b>A</b><span class="tl-t">The team with the best record</span></button><button class="opt" type="button"><b>B</b><span class="tl-t">The team with the worst record</span></button><button class="opt" type="button"><b>C</b><span class="tl-t">Every team has the same chance</span></button><button class="opt" type="button"><b>D</b><span class="tl-t">The team from the biggest city</span></button></div>
     <div class="status" data-poll-status="warmup"></div>
+    </div>
   </div>
 </section>
 
 <!-- 4 -->
-<section class="slide">
+<section class="slide tl tl-ideas  tl-snug">
   <div class="rail"><b>21</b><span>Big ideas</span></div>
   <div class="content center">
-    <div class="k reveal">Big ideas · when what is best for me is not best for us</div>
-    <h2 class="reveal d2">Today's big <em>ideas</em></h2>
+    <div class="tl-a"><div class="k reveal">Big ideas · when what is best for me is not best for us</div>
+    <h2 class="reveal d2">Today's big <em>ideas</em></h2></div>
+    <div class="tl-b">
     <div class="grid g3 bigs reveal d3">
       <div class="card accent"><img class="bigph" src="img/fridge.jpg" style="object-position:center 40%" alt="A crowded shared fridge"><span class="tag">1 · Collective action problems</span><h3>Why do people fail to cooperate even when everyone would gain?</h3><p>Free riding, the tragedy of the commons and the prisoner's dilemma.</p></div>
       <div class="card green"><img class="bigph con" src="img/ownership.jpg" alt="Privately held and publicly held firms"><span class="tag">2 · Three solutions</span><h3>Who can fix a shared problem?</h3><p>Markets, governments and civil society, each with strengths and limits.</p></div>
       <div class="card gold"><img class="bigph con" src="img/thermostat.jpg" alt="A smart thermostat showing 75 degrees"><span class="tag">3 · Changing behavior</span><h3>How do we get people to choose differently?</h3><p>Incentives and constraints, persuasion, bargaining, coercion and nudges.</p></div>
     </div>
     <div class="take reveal d4"><b>Takeaway</b>Good rules make the choice that is good for everyone the easy choice for each person.</div>
+    </div>
   </div>
 </section>
 
 <!-- 5 -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="img/decision-network.jpg" alt="">
   <div class="rail"><b>21</b><span>Attendance</span></div>
   <div class="content center">
-    <div class="k reveal">Check in</div>
-    <h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+    <h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
     <div class="reveal d3">
       <div class="signin">
@@ -348,26 +357,30 @@ p,li{text-wrap:pretty}
       <div class="status" id="checkin-status"></div>
       <p class="small mute" data-mode-note></p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 6 -->
-<section class="slide" id="review">
+<section class="slide tl tl-poll" id="review">
   <div class="rail"><b>21</b><span>Review quiz</span></div>
   <div class="content center">
-    <div class="k reveal">Review question · from the last lecture · pick one answer</div>
-    <h2 class="reveal d2" style="font-size:60px;max-width:1600px">About what share of the world's <em>biodiversity</em> do Indigenous Peoples help protect on their lands?</h2>
-    <div class="poll reveal d3" data-poll="review" data-correct="3"><button class="opt" type="button"><b>A</b>About 10%</button><button class="opt" type="button"><b>B</b>About 30%</button><button class="opt" type="button"><b>C</b>About 50%</button><button class="opt" type="button"><b>D</b>About 80%</button></div>
+    <div class="tl-a"><div class="k reveal">Review question · from the last lecture · pick one answer</div>
+    <h2 class="reveal d2" style="font-size:60px;max-width:1600px">About what share of the world's <em>biodiversity</em> do Indigenous Peoples help protect on their lands?</h2></div>
+    <div class="tl-b">
+    <div class="poll reveal d3" data-poll="review" data-correct="3"><button class="opt" type="button"><b>A</b><span class="tl-t">About 10%</span></button><button class="opt" type="button"><b>B</b><span class="tl-t">About 30%</span></button><button class="opt" type="button"><b>C</b><span class="tl-t">About 50%</span></button><button class="opt" type="button"><b>D</b><span class="tl-t">About 80%</span></button></div>
     <div class="status" data-poll-status="review"></div><div class="reveal d4" style="margin-top:20px"><button class="btn ghost" type="button" data-reveal="review">Show the answer</button></div>
+    </div>
   </div>
 </section>
 
 <!-- 7 -->
-<section class="slide">
+<section class="slide tl tl-band  tl-snug">
   <div class="rail"><b>21</b><span>Where today fits</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>Setting the scene · three kinds of systems</div>
-    <h2 class="reveal d2" style="font-size:68px">Today we look at <em>social</em> systems</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-globe"/></svg></span>Setting the scene · three kinds of systems</div>
+    <h2 class="reveal d2" style="font-size:68px">Today we look at <em>social</em> systems</h2></div>
+    <div class="tl-b">
     <div class="two l reveal d3" style="grid-template-columns:900px 1fr">
       <div class="dia" style="padding:10px"><svg viewBox="0 0 800 640" role="img" aria-label="Three overlapping circles: ecological, social and technological systems, with social highlighted"><g stroke="#1E2829" stroke-width="4"><circle cx="400" cy="230" r="190" fill="#ECF2F2" fill-opacity=".9"/><circle cx="270" cy="430" r="190" fill="#f6e3b0" fill-opacity=".85"/><circle cx="530" cy="430" r="190" fill="#d6ecf2" fill-opacity=".85"/></g><g font-family="inherit" text-anchor="middle" fill="#1E2829" font-weight="700"><text x="400" y="130" font-size="34">Ecological</text><text x="400" y="168" font-size="23" font-weight="400">Earth and life systems</text><text x="195" y="470" font-size="34" fill="#8a5a0a">Social</text><text x="195" y="506" font-size="23" font-weight="400">Decisions, ethics</text><text x="195" y="534" font-size="23" font-weight="400">and values</text><text x="605" y="470" font-size="34">Technological</text><text x="605" y="506" font-size="23" font-weight="400">Engineering, matter</text><text x="605" y="534" font-size="23" font-weight="400">and energy</text></g></svg></div>
       <div class="side"><div class="mini">
@@ -377,15 +390,17 @@ p,li{text-wrap:pretty}
         <p class="src">We call this the SET frame: social, ecological and technological. You will use it in today's exercise.</p>
       </div></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 8 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Human decision making</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 1 · how people decide</div>
-    <h2 class="reveal d2" style="font-size:68px">What shapes a <em>behavioral decision</em>?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 1 · how people decide</div>
+    <h2 class="reveal d2" style="font-size:68px">What shapes a <em>behavioral decision</em>?</h2></div>
+    <div class="tl-b">
     <div class="two l reveal d3" style="grid-template-columns:1000px 1fr">
       <div class="dia" style="padding:10px"><svg viewBox="0 0 1000 640" role="img" aria-label="Beliefs, cultural values, rules and norms all feed into behavioral decisions"><defs><marker id="ard" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1E2829"/></marker></defs><path d="M246 175L384 254" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#ard)"/><path d="M754 175L616 254" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#ard)"/><path d="M246 465L384 386" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#ard)"/><path d="M754 465L616 386" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#ard)"/><circle cx="150" cy="120" r="105" fill="#84A7A8" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="26"><text x="150" y="114">Belief</text><text x="150" y="146">systems</text></g><circle cx="850" cy="120" r="105" fill="#355354" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="26"><text x="850" y="114">Cultural values</text><text x="850" y="146">and ethics</text></g><circle cx="150" cy="520" r="105" fill="#C88B4B" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="26"><text x="150" y="514">Rules</text><text x="150" y="546">(formal)</text></g><circle cx="850" cy="520" r="105" fill="#8C5F75" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="26"><text x="850" y="514">Norms</text><text x="850" y="546">(informal)</text></g><circle cx="500" cy="320" r="120" fill="#C88B4B" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="30"><text x="500" y="314">Behavioral</text><text x="500" y="350">decisions</text></g></svg></div>
       <div class="side"><div class="mini">
@@ -395,30 +410,34 @@ p,li{text-wrap:pretty}
         <div class="rq" data-def><h3>Quick question: why do you recycle, or not?</h3><p class="think">Tap to check.</p><p class="ans-text">Most answers mix all four: what you believe, what you value, what your neighbors do, and what the rules and bins make easy.</p></div>
       </div></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 9 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Collective action problem</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 1 · when cooperation fails</div>
-    <h2 class="reveal d2" style="font-size:68px">The <em>collective action</em> problem</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 1 · when cooperation fails</div>
+    <h2 class="reveal d2" style="font-size:68px">The <em>collective action</em> problem</h2></div>
+    <div class="tl-b">
     <div class="claim reveal d3" style="background:var(--Blue);color:#fff;border-radius:18px;padding:22px 34px;font:800 40px/1.25 var(--display);margin-bottom:22px">A situation where individuals fail to cooperate even though they would all gain from it.</div>
     <div class="lg3 reveal d3">
       <div class="card accent"><span class="tag">1</span><h3>Free riding</h3><p>Enjoying the benefit without paying your share, like leaving others to clean the shared fridge.</p></div>
       <div class="card green"><span class="tag">2</span><h3>Tragedy of the commons</h3><p>Everyone takes a little too much from a shared resource, until it is gone.</p></div>
       <div class="card gold"><span class="tag">3</span><h3>Prisoner's dilemma</h3><p>Each side does better by acting alone, so both end up worse off than if they had cooperated.</p></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 10 -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>21</b><span>Collective action problem</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-home"/></svg></span>Setting the scene · a shared fridge</div>
-    <h2 class="reveal d2" style="font-size:68px">Whose job is it to <em>clean the fridge</em>?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-home"/></svg></span>Setting the scene · a shared fridge</div>
+    <h2 class="reveal d2" style="font-size:68px">Whose job is it to <em>clean the fridge</em>?</h2></div>
+    <div class="tl-b">
     <div class="two l reveal d3" style="grid-template-columns:900px 1fr">
       <figure class="fig pic"><img src="img/fridge.jpg" alt="A crowded shared fridge with notes asking people to remove their food" style="width:100%;height:100%;max-height:680px;object-fit:cover;object-position:center 40%"><figcaption>Photo: Ross Anania / Getty Images, from the instructor's slides</figcaption></figure>
       <div class="side"><div class="mini">
@@ -428,29 +447,33 @@ p,li{text-wrap:pretty}
         <div class="rq" data-def><h3>Quick question: how could an office fix it?</h3><p class="think">Tap to check.</p><p class="ans-text">A rule and a rotation (government-style), a cleaning fee that hires someone (market), or a team agreement everyone keeps (civil society).</p></div>
       </div></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 11 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Collective interest</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 1 · the shared resource</div>
-    <h2 class="reveal d2" style="font-size:68px">Collective <em>interest</em> matters</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 1 · the shared resource</div>
+    <h2 class="reveal d2" style="font-size:68px">Collective <em>interest</em> matters</h2></div>
+    <div class="tl-b">
     <div class="lg2 reveal d3">
       <div class="card accent"><span class="tag">Individual preferences</span><h3>What is best for me</h3><p>Each person, company or team wants to win, save money or keep its own stuff safe.</p></div>
       <div class="card green"><span class="tag">Collective interests</span><h3>What is best for all of us</h3><p>Clean air, a healthy forest, a fair league, a stable climate. Nobody owns them alone, and everybody needs them.</p></div>
     </div>
     <div class="take reveal d4" style="margin-top:22px"><b>Shared resources</b>A shared fridge, a river, the air, and even a sports league are all resources that many people depend on.</div>
+    </div>
   </div>
 </section>
 
 <!-- 12 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Three solutions</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 2 · who can fix a shared problem?</div>
-    <h2 class="reveal d2" style="font-size:68px">Three <em>solutions</em>, working together</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 2 · who can fix a shared problem?</div>
+    <h2 class="reveal d2" style="font-size:68px">Three <em>solutions</em>, working together</h2></div>
+    <div class="tl-b">
     <div class="two l reveal d3" style="grid-template-columns:760px 1fr">
       <div class="dia" style="padding:10px"><svg viewBox="0 0 820 700" role="img" aria-label="Market, government and civil society, each connected to the other two"><defs><marker id="art" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1E2829"/></marker></defs><path d="M343 231L211 432" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#art)" marker-start="url(#art)"/><path d="M261 540L551 540" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#art)" marker-start="url(#art)"/><path d="M613 439L481 238" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#art)" marker-start="url(#art)"/><circle cx="410" cy="130" r="115" fill="#84A7A8" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="32"><text x="410" y="141">Market</text></g><circle cx="140" cy="540" r="115" fill="#355354" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="32"><text x="140" y="551">Government</text></g><circle cx="680" cy="540" r="115" fill="#C88B4B" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="32"><text x="680" y="551">Civil society</text></g></svg></div>
       <div class="side"><div class="grid" style="gap:16px">
@@ -459,15 +482,17 @@ p,li{text-wrap:pretty}
         <div class="sc gold"><b>Civil society</b>Community engagement, volunteerism, advocacy and awareness. Builds <b style="display:inline">equity and engagement</b>.</div>
       </div></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 13 -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>21</b><span>Collective action in sports</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-coins"/></svg></span>Setting the scene · the NBA as a shared resource</div>
-    <h2 class="reveal d2" style="font-size:66px">Thirty rivals who <em>agree on rules</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-coins"/></svg></span>Setting the scene · the NBA as a shared resource</div>
+    <h2 class="reveal d2" style="font-size:66px">Thirty rivals who <em>agree on rules</em></h2></div>
+    <div class="tl-b">
     <div class="two l reveal d3" style="grid-template-columns:1000px 1fr">
       <div class="dia" style="padding:10px"><svg viewBox="0 0 1100 560" role="img" aria-label="A loop: private teams compete, league rules share the load, competitive balance keeps fans interested, and team value stays high"><defs><marker id="arl" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1E2829"/></marker></defs><path d="M296 140L796 140" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#arl)"/><path d="M910 246L910 316" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#arl)"/><path d="M804 430L304 430" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#arl)"/><path d="M190 324L190 254" stroke="#1E2829" stroke-width="6" stroke-linecap="round" fill="none" marker-end="url(#arl)"/><circle cx="190" cy="140" r="100" fill="#84A7A8" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="26"><text x="190" y="134">30 private</text><text x="190" y="166">teams compete</text></g><circle cx="910" cy="140" r="100" fill="#C88B4B" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="26"><text x="910" y="134">League rules</text><text x="910" y="166">draft and cap</text></g><circle cx="910" cy="430" r="100" fill="#355354" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="26"><text x="910" y="424">Any team can</text><text x="910" y="456">win someday</text></g><circle cx="190" cy="430" r="100" fill="#8C5F75" stroke="#1E2829" stroke-width="4"/><g font-weight="700" fill="#fff" text-anchor="middle" font-size="26"><text x="190" y="424">Fans, TV deals</text><text x="190" y="456">and team value</text></g></svg></div>
       <div class="side"><div class="mini">
@@ -477,15 +502,17 @@ p,li{text-wrap:pretty}
         <p class="src">Rules as described in public NBA materials and may change. Check the current NBA rules before class.</p>
       </div></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 14 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Private ownership</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Setting the scene · who owns the firm?</div>
-    <h2 class="reveal d2" style="font-size:68px">Private <em>ownership</em> and public ownership</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Setting the scene · who owns the firm?</div>
+    <h2 class="reveal d2" style="font-size:68px">Private <em>ownership</em> and public ownership</h2></div>
+    <div class="tl-b">
     <div class="two l reveal d3" style="grid-template-columns:1020px 1fr">
       <figure class="fig pic" style="background:#fff"><img src="img/ownership.jpg" alt="Privately held firms are run by a founder, managers and investors. Publicly held firms have a board and CEO, managers and employees, and many stockholders." style="width:100%;height:100%;max-height:660px;object-fit:contain"><figcaption>From the instructor's slides</figcaption></figure>
       <div class="side"><div class="mini">
@@ -494,15 +521,17 @@ p,li{text-wrap:pretty}
         <div class="sc green"><b>In a market system</b>Firms compete for profit. They still choose to follow shared rules, because the rules make the whole market work.</div>
       </div></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 15 -->
-<section class="slide" id="thinkpair">
+<section class="slide tl tl-corner" id="thinkpair">
   <div class="rail"><b>21</b><span>Think and pair</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Think and pair · about 6 minutes · submit one answer each</div>
-    <h2 class="reveal d2" style="font-size:60px">Suppose the Suns finish <em>last</em> in 2028</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Think and pair · about 6 minutes · submit one answer each</div>
+    <h2 class="reveal d2" style="font-size:60px">Suppose the Suns finish <em>last</em> in 2028</h2></div>
+    <div class="tl-b">
     <div class="stp reveal d3">
       <div class="mini">
         <div class="card accent"><span class="tag">The scene</span><p style="font-size:29px">In the 2028 season, the Phoenix Suns end with the worst record in the league. Under the draft rules, that gives them the best odds of a top pick. This is a made-up case.</p></div>
@@ -518,26 +547,30 @@ p,li{text-wrap:pretty}
         <div class="go-row"><button class="btn" type="button" id="tp-save">Submit</button><span class="status" id="tp-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 16 -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>21</b><span>Government tools</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Big idea 2 · how can government regulate?</div>
-    <h2 class="reveal d2" style="font-size:68px">Five <em>tools</em> government can use</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-building"/></svg></span>Big idea 2 · how can government regulate?</div>
+    <h2 class="reveal d2" style="font-size:68px">Five <em>tools</em> government can use</h2></div>
+    <div class="tl-b">
     <img class="wide-img reveal d3" src="img/gov-tools.jpg" alt="Five tools: prescriptive regulations, payments, penalties, property rights and persuasion" style="max-height:480px">
     <div class="take reveal d4" style="margin-top:22px"><b>Takeaway</b>Government has great power and resources that can reward or penalize choices, in a legitimate and responsive way.</div>
+    </div>
   </div>
 </section>
 
 <!-- 17 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Governments</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 2 · what makes governance work?</div>
-    <h2 class="reveal d2" style="font-size:68px">Four <em>qualities</em> of good governance</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 2 · what makes governance work?</div>
+    <h2 class="reveal d2" style="font-size:68px">Four <em>qualities</em> of good governance</h2></div>
+    <div class="tl-b">
     <div class="lg4 reveal d3">
       <div class="card accent"><span class="tag">1</span><h3>Legitimacy</h3><p>People accept that the government has the right to make the rules.</p></div>
       <div class="card gold"><span class="tag">2</span><h3>Coercion</h3><p>It can enforce the rules with fines or force when people break them.</p></div>
@@ -545,26 +578,30 @@ p,li{text-wrap:pretty}
       <div class="card sky"><span class="tag">4</span><h3>Responsiveness</h3><p>It listens to people and adjusts when conditions change.</p></div>
     </div>
     <div class="take reveal d4" style="margin-top:22px"><b>Polycentric governments</b>Many decision centers, such as federal, state, regional and local, tend to have more legitimacy and responsiveness.</div>
+    </div>
   </div>
 </section>
 
 <!-- 18 -->
-<section class="slide" id="rq1">
+<section class="slide tl tl-poll" id="rq1">
   <div class="rail"><b>21</b><span>Review question 21.1</span></div>
   <div class="content center">
-    <div class="k reveal">Review question 21.1 · pick one answer</div>
-    <h2 class="reveal d2" style="font-size:60px;max-width:1600px">A city offers a <em>tax rebate</em> to people who install solar panels. Which government tool is that?</h2>
-    <div class="poll reveal d3" data-poll="rq1" data-correct="1"><button class="opt" type="button"><b>A</b>Prescriptive regulation</button><button class="opt" type="button"><b>B</b>Payments</button><button class="opt" type="button"><b>C</b>Penalties</button><button class="opt" type="button"><b>D</b>Persuasion</button></div>
+    <div class="tl-a"><div class="k reveal">Review question 21.1 · pick one answer</div>
+    <h2 class="reveal d2" style="font-size:60px;max-width:1600px">A city offers a <em>tax rebate</em> to people who install solar panels. Which government tool is that?</h2></div>
+    <div class="tl-b">
+    <div class="poll reveal d3" data-poll="rq1" data-correct="1"><button class="opt" type="button"><b>A</b><span class="tl-t">Prescriptive regulation</span></button><button class="opt" type="button"><b>B</b><span class="tl-t">Payments</span></button><button class="opt" type="button"><b>C</b><span class="tl-t">Penalties</span></button><button class="opt" type="button"><b>D</b><span class="tl-t">Persuasion</span></button></div>
     <div class="status" data-poll-status="rq1"></div><div class="reveal d4" style="margin-top:20px"><button class="btn ghost" type="button" data-reveal="rq1">Show the answer</button></div>
+    </div>
   </div>
 </section>
 
 <!-- 19 -->
-<section class="slide" id="sort">
+<section class="slide tl tl-corner" id="sort">
   <div class="rail"><b>21</b><span>Check your understanding</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Sorting game · tap a button for each card</div>
-    <h2 class="reveal d2" style="font-size:62px">Which <em>collective action problem</em> is it?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Sorting game · tap a button for each card</div>
+    <h2 class="reveal d2" style="font-size:62px">Which <em>collective action problem</em> is it?</h2></div>
+    <div class="tl-b">
     <div class="srt reveal d3">
       <div class="srt-def">
         <div class="sc"><b>Free riding</b>Getting the benefit without paying your share.</div>
@@ -582,43 +619,49 @@ p,li{text-wrap:pretty}
       </div>
     </div>
     <p class="src reveal d4">Teaching examples made up for this lecture. Your answers are checked in your browser and are not recorded.</p>
+    </div>
   </div>
 </section>
 
 <!-- 20 -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>21</b><span>Human behavioral decisions</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 3 · some assumptions</div>
-    <h2 class="reveal d2" style="font-size:68px">How we think about <em>behavioral decisions</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Big idea 3 · some assumptions</div>
+    <h2 class="reveal d2" style="font-size:68px">How we think about <em>behavioral decisions</em></h2></div>
+    <div class="tl-b">
     <div class="lg3 reveal d3">
       <div class="card accent"><span class="tag">Assumption 1</span><h3>Structured by incentives and constraints</h3><p>People respond to rewards and limits in their surroundings.</p></div>
       <div class="card green"><span class="tag">Assumption 2</span><h3>People act to achieve goals</h3><p>Choices are purposeful, even when they look odd from outside.</p></div>
       <div class="card gold"><span class="tag">Assumption 3</span><h3>People can create rules</h3><p>We are not only shaped by rules. We can write, change and break them.</p></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- bias 1 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Biases in decisions 1</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>Big idea 3 · mental shortcuts</div>
-    <h2 class="reveal d2" style="font-size:66px"><em>Automatic thinking</em> and confirmation bias</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>Big idea 3 · mental shortcuts</div>
+    <h2 class="reveal d2" style="font-size:66px"><em>Automatic thinking</em> and confirmation bias</h2></div>
+    <div class="tl-b">
     <div class="lg2 reveal d3">
       <div class="card accent"><span class="tag">1 · Automatic thinking</span><h3>Fast, easy and usually right</h3><p>Our brain jumps to a first answer without effort. It saves time, but it can be wrong when a question looks easy and is not.</p></div>
       <div class="card gold"><span class="tag">2 · Confirmation bias</span><h3>We look for proof that we are right</h3><p>We notice facts that fit what we already believe and skip facts that do not. A first guess then feels more certain than it should.</p></div>
     </div>
     <div class="rq reveal d4" data-def style="margin-top:22px"><h3>Quick question: how can this hurt a group decision?</h3><p class="think">Tap to check.</p><p class="ans-text">If everyone grabs the first answer and then only reads news that agrees with it, a group can keep a weak rule for years. Slowing down and asking "what would show me I am wrong?" helps.</p></div>
+    </div>
   </div>
 </section>
 
 <!-- bias 2 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Biases in decisions 2</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-apple"/></svg></span>Big idea 3 · one good trait spreads</div>
-    <h2 class="reveal d2" style="font-size:66px">The <em>halo effect</em>: the protein fad</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-apple"/></svg></span>Big idea 3 · one good trait spreads</div>
+    <h2 class="reveal d2" style="font-size:66px">The <em>halo effect</em>: the protein fad</h2></div>
+    <div class="tl-b">
     <div class="two reveal d3" style="grid-template-columns:1fr 1fr;gap:28px">
       <div class="mini">
         <div class="sc"><b>What it is</b>One good trait makes us think everything about a thing is good. A "high protein" label becomes "healthy".</div>
@@ -631,80 +674,91 @@ p,li{text-wrap:pretty}
     </div>
     <div class="rq reveal d4" data-def style="margin-top:22px"><h3>Quick question: what could you check before you trust the label?</h3><p class="think">Tap to check.</p><p class="ans-text">Turn the package over. Read the full nutrition label and the ingredient list, not just the front claim.</p></div>
     <p class="src reveal d4">Teaching examples. Check current product labels and nutrition guidance before class.</p>
+    </div>
   </div>
 </section>
 
 <!-- 21 -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>21</b><span>Factors in behavioral change 1</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 3 · three ways to move people</div>
-    <h2 class="reveal d2" style="font-size:68px">Persuasion, bargaining or <em>coercion</em>?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-scale"/></svg></span>Big idea 3 · three ways to move people</div>
+    <h2 class="reveal d2" style="font-size:68px">Persuasion, bargaining or <em>coercion</em>?</h2></div>
+    <div class="tl-b">
     <div class="lg3 reveal d3">
       <div class="card sky"><span class="tag">Short-term goals</span><h3>Persuasion</h3><p>Appeal to quality, convenience or time. "This is easier and cheaper."</p></div>
       <div class="card gold"><span class="tag">In between</span><h3>Bargaining</h3><p>Trade favors or exchange something. "I'll do this if you do that."</p></div>
       <div class="card accent"><span class="tag">Long-term goals</span><h3>Coercion</h3><p>Enforcement or a ban. "You may not do this, and you will be fined."</p></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 22 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Strategies to influence behavior</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>Big idea 3 · four strategies</div>
-    <h2 class="reveal d2" style="font-size:68px">Educate, give feedback, ask for commitment, <em>nudge</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-bolt"/></svg></span>Big idea 3 · four strategies</div>
+    <h2 class="reveal d2" style="font-size:68px">Educate, give feedback, ask for commitment, <em>nudge</em></h2></div>
+    <div class="tl-b">
     <div class="nudge reveal d3">
       <div class="card accent"><img src="img/energy-label.jpg" alt="A fuel economy label on a new car"><h3>Educate</h3><p>Give clear information, like a fuel economy label on a new car.</p></div>
       <div class="card green"><img src="img/thermostat.jpg" alt="A smart thermostat"><h3>Feedback</h3><p>Show people their own use, like a smart thermostat that reports energy.</p></div>
       <div class="card sky"><h3 style="margin-top:40px">Commitment</h3><p>Ask people to pledge in public, such as promising to cut energy use this month. People tend to keep promises they have said out loud.</p></div>
       <div class="card gold"><img src="img/lights-sign.jpg" alt="A sign that says please turn off lights when leaving room"><h3>Nudge</h3><p>Make the better choice the easy one, like a sign by the switch.</p></div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- 23 -->
-<section class="slide">
+<section class="slide tl tl-corner">
   <div class="rail"><b>21</b><span>Factors in behavioral change 2</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-coins"/></svg></span>Big idea 3 · incentives and constraints</div>
-    <h2 class="reveal d2" style="font-size:68px"><em>Incentives</em> and constraints</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-coins"/></svg></span>Big idea 3 · incentives and constraints</div>
+    <h2 class="reveal d2" style="font-size:68px"><em>Incentives</em> and constraints</h2></div>
+    <div class="tl-b">
     <div class="ie reveal d3">
       <div class="i"><h3>Incentives</h3><ul><li>Fuel-efficient cars</li><li>Tax rebates</li><li>Research grants</li></ul></div>
       <div class="c"><h3>Constraints</h3><ul><li>Rules and regulations</li><li>Enforcement</li><li>Product bans</li></ul></div>
     </div>
     <div class="take reveal d4" style="margin-top:22px"><b>Think about it</b>The market makes cars, not the government. Producers make fuel-efficient cars if there is a profit in it, and consumers buy them at a competitive price.</div>
+    </div>
   </div>
 </section>
 
 <!-- 24 -->
-<section class="slide">
+<section class="slide tl tl-band">
   <div class="rail"><b>21</b><span>Factors in behavioral change 3</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-alert"/></svg></span>Big idea 3 · people are strategic</div>
-    <h2 class="reveal d2" style="font-size:68px">People know the rules and <em>respond creatively</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-alert"/></svg></span>Big idea 3 · people are strategic</div>
+    <h2 class="reveal d2" style="font-size:68px">People know the rules and <em>respond creatively</em></h2></div>
+    <div class="tl-b">
     <div class="lg2 reveal d3">
       <div class="card green"><span class="tag">1 · Adaptive learning</span><h3>People learn and adapt</h3><p>They can create rules and new ways of doing things.</p></div>
       <div class="card accent"><span class="tag">2 · Perverse behaviors</span><h3>Short-term interest wins</h3><p>The result when individuals chase short-term interest and deviate from the rules or norms in society.</p></div>
     </div>
     <div class="rq reveal d4" data-def style="margin-top:22px"><h3>Quick question: what is a perverse result of a rule?</h3><p class="think">Tap to check.</p><p class="ans-text">A rule built to cut waste that people dodge by dumping at night. Good rule design expects people to respond, and watches for it.</p></div>
+    </div>
   </div>
 </section>
 
 <!-- 25 -->
-<section class="slide">
+<section class="slide tl tl-poll tl-exit">
   <div class="rail"><b>21</b><span>Exit poll</span></div>
   <div class="content center">
-    <div class="k reveal">Exit poll · one answer</div>
-    <h2 class="reveal d2" style="font-size:58px;max-width:1600px">Why do people often fail to <em>cooperate</em> even when everyone would gain?</h2>
-    <div class="poll reveal d3" data-poll="exit" data-correct="1"><button class="opt" type="button"><b>A</b>They do not care about the group</button><button class="opt" type="button"><b>B</b>Each person's best private choice is not the best choice for the group</button><button class="opt" type="button"><b>C</b>The government forbids cooperation</button><button class="opt" type="button"><b>D</b>Cooperation is never worth it</button></div>
+    <div class="tl-a"><div class="k reveal">Exit poll · one answer</div>
+    <h2 class="reveal d2" style="font-size:58px;max-width:1600px">Why do people often fail to <em>cooperate</em> even when everyone would gain?</h2></div>
+    <div class="tl-b">
+    <div class="poll reveal d3" data-poll="exit" data-correct="1"><button class="opt" type="button"><b>A</b><span class="tl-t">They do not care about the group</span></button><button class="opt" type="button"><b>B</b><span class="tl-t">Each person's best private choice is not the best choice for the group</span></button><button class="opt" type="button"><b>C</b><span class="tl-t">The government forbids cooperation</span></button><button class="opt" type="button"><b>D</b><span class="tl-t">Cooperation is never worth it</span></button></div>
     <div class="status" data-poll-status="exit"></div>
+    </div>
   </div>
 </section>
 
 <!-- 26 -->
-<section class="slide hero">
-  <img class="hero-img" style="object-position:center 70%" src="img/fridge.jpg" alt="A crowded shared fridge" aria-hidden="true">
+<section class="slide hero tl tl-end">
+  <img class="hero-img tl-wide" style="object-position:center 70%" src="img/fridge.jpg" alt="A crowded shared fridge" aria-hidden="true">
   <div class="hero-scrim"></div>
   <div class="hero-text" style="width:1140px">
     <div class="hero-badge reveal"><b>L<em>21</em></b><span>Human Behavior and Decision Making</span></div>

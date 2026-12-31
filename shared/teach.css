@@ -1,0 +1,186 @@
+/* ===========================================
+   SOS110 TEACHING LAYOUTS FOR LECTURE AND EXERCISE DECKS
+   The layouts of the SOS110 PowerPoint template, on the web decks. Load LAST (after deck.css, webapp.css and
+   the page's own style). Add "tl" plus one layout class to a <section class="slide">:
+     tl-module  module opener: dark slide, big module number, objectives, white "what's due" card
+     tl-terms   key terms: white cards with a colored top rule
+     tl-poll    warm-up poll: question on a dark panel, lettered answers on the right (tl-exit adds a slate corner)
+     tl-ideas   header band and cards
+     tl-check   check-in: cover photo on the left with a cut corner, form on the right
+     tl-band    content slide with a dark header band
+     tl-corner  content slide with a slate corner
+     tl-side    picture column on a dark side panel (tl-pic on the grid cell that holds the picture)
+     tl-end     closing slide: dark, photo cut on a slant
+     tl-rp / tl-rb  reference-guide slides (.ref) with a dark picture panel / a dark header band
+   Heading and body are wrapped in .tl-a (kicker and title) and .tl-b (the rest).
+   60% Alabaster, 30% Slate or Deep Teal, 10% Ochre.
+   =========================================== */
+.deck-stage .slide.tl{
+  --D:#355354;--S:#5F8B8C;--O:#C88B4B;--OL:#D9A264;--INK:#1E2829;--tl-tile:#fff;
+  --Blue:#355354;--deep:#355354;--Green:#5F8B8C;--red:#355354;--paper-2:#DCE7E7;--mute:#586869;
+  --grid:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='116' height='116'%3E%3Cpath d='M58 0V116M0 58H116' stroke='%235F8B8C' stroke-opacity='.16'/%3E%3Cpath d='M58 51V65M51 58H65' stroke='%23F5F7F6' stroke-opacity='.3'/%3E%3C/svg%3E");
+  background:#F5F7F6;isolation:isolate}
+.deck-stage .slide.tl:not(.hero):not(.ref)::before{content:none}
+.deck-stage .slide.tl .rail{z-index:2}
+.deck-stage .slide.tl .rail b{color:var(--D)}
+.deck-stage .slide.tl:not(.ref) .k{color:var(--D)}
+.deck-stage .slide.tl:not(.ref) h2 em,.deck-stage .slide.tl.ref .card>h2 em{color:var(--S)}
+/* kicker icons use the deck palette */
+.webapp .slide.tl:not(.ref) .ico:not(.sky):not(.gold):not(.green):not(.good):not(.mars):not(.bad){background:var(--D)}
+/* tiles that were light grey on a white card are white on Alabaster */
+.webapp .slide.tl:not(.ref) .card{background:#fff;box-shadow:inset 0 0 0 1px #DCE7E7;border-top-color:var(--D)}
+.webapp .slide.tl:not(.ref) .card.gold{border-top-color:var(--O)}
+.webapp .slide.tl:not(.ref) .card.green{border-top-color:var(--S)}
+.webapp .slide.tl:not(.ref) .fig,.webapp .slide.tl:not(.ref) .chart-box,.webapp .slide.tl:not(.ref) .gauge,.webapp .slide.tl:not(.ref) .fig figcaption{background:#fff}
+.webapp .slide.tl:not(.ref) .opt b{background:var(--D);color:#fff}
+.webapp .slide.tl:not(.ref) .vcard .f{background:#fff}
+
+/* dark ink on dark panels */
+.deck-stage .slide.tl .tl-a,.deck-stage .slide.tl .tl-b{position:relative}
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas,.tl-poll,.tl-module) .tl-a :is(h2,.lead,p),
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas,.tl-poll,.tl-module) .tl-a{color:#fff}
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas,.tl-poll,.tl-module) .tl-a h2 em{color:var(--OL)}
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas,.tl-poll,.tl-module) .tl-a .k{color:#F6EADC}
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas,.tl-poll,.tl-module) .tl-a .ico{background:var(--OL)!important;color:var(--INK)!important}
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas,.tl-poll,.tl-module) .rail b{color:var(--OL)}
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas,.tl-poll,.tl-module) .rail span{color:#DCE7E7}
+
+/* === wrapped content: title on top, the rest keeps the old fill/center behaviour === */
+.deck-stage .slide.tl:is(.tl-band,.tl-corner,.tl-ideas,.tl-terms) .content{display:flex;flex-direction:column;justify-content:flex-start}
+.deck-stage .slide.tl:is(.tl-band,.tl-corner,.tl-ideas,.tl-terms) .tl-a{flex:none}
+.deck-stage .slide.tl .tl-a h2{margin-top:14px;margin-bottom:0}
+.deck-stage .slide.tl:is(.tl-band,.tl-corner,.tl-ideas,.tl-terms) .tl-b{flex:1;min-height:0;margin-top:40px}
+.deck-stage .slide.tl .content:is(.fill,.center) .tl-b{display:flex;flex-direction:column}
+.deck-stage .slide.tl .content:is(.fill,.center) .tl-b{justify-content:safe center}
+.deck-stage .slide.tl .content:not(.fill):not(.center) .tl-b{align-content:safe center}
+.deck-stage .slide.tl .tl-b>.lead{margin-top:0!important}
+
+/* === HEADER BAND === */
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas) .tl-a::before{content:"";position:absolute;left:-1200px;right:-1200px;top:-400px;bottom:-30px;background:var(--grid) 0 0,var(--D);z-index:-1}
+.deck-stage .slide.tl:is(.tl-band,.tl-ideas):not(.tl-snug):not(.tl-dense) .tl-b{margin-top:62px}
+
+/* tl-dense: busy slides get a smaller title and tighter spacing so nothing runs off the bottom */
+.deck-stage .slide.tl.tl-dense .content{top:76px!important;bottom:40px!important}
+.deck-stage .slide.tl.tl-dense .tl-a h2{font-size:52px!important;margin-top:8px!important}
+.deck-stage .slide.tl.tl-dense .tl-a::before{bottom:-18px}
+.deck-stage .slide.tl.tl-dense .tl-b{margin-top:36px!important}
+
+.deck-stage .slide.tl.tl-snug .content{top:86px!important;bottom:48px!important}
+.deck-stage .slide.tl.tl-snug .tl-a h2{margin-top:8px}
+.deck-stage .slide.tl.tl-snug .tl-a::before{bottom:-20px}
+.deck-stage .slide.tl.tl-snug .tl-a .lead{margin-top:12px!important}
+.deck-stage .slide.tl.tl-snug .tl-b{margin-top:40px!important}
+
+/* === SLATE CORNER === */
+.deck-stage .slide.tl.tl-corner::after,.deck-stage .slide.tl.tl-module::after{content:"";position:absolute;right:0;top:0;width:360px;height:96px;background:var(--S);clip-path:polygon(0 0,100% 0,100% 100%,36% 100%);z-index:0}
+
+/* === MODULE OPENER === */
+.deck-stage .slide.tl.tl-module{background:var(--grid),#355354}
+.deck-stage .slide.tl-module .content{display:grid;grid-template-columns:580px 1fr;gap:60px;left:150px;right:120px;top:110px;bottom:70px}
+.deck-stage .slide.tl-module .tl-num{font:800 230px/1 var(--display);letter-spacing:-.04em;margin:26px 0 10px -10px;color:#fff}
+.deck-stage .slide.tl-module .tl-a h2{font-size:72px}
+.deck-stage .slide.tl-module .tl-b{display:flex;flex-direction:column;justify-content:center}
+.deck-stage .slide.tl-module .glance{display:flex;flex-direction:column;gap:30px;flex:none;height:auto}
+.webapp .slide.tl-module:not(.ref) .glance .card:first-child{background:none;box-shadow:none;border:0;padding:0;color:#fff}
+.deck-stage .slide.tl-module .glance .card:first-child .tag{color:#F6EADC}
+.deck-stage .slide.tl-module .glance .card:first-child li{color:#fff;font-size:29px;line-height:1.3;margin:16px 0}
+.webapp .slide.tl-module:not(.ref) .glance .card:first-child ol.num li::before{background:var(--OL);color:var(--INK)}
+.webapp .slide.tl-module:not(.ref) .glance .card~.card{border-top:0;box-shadow:none;padding:28px 38px}
+.deck-stage .slide.tl-module .glance .card~.card .tag{color:var(--D)}
+.deck-stage .slide.tl-module .glance .card~.card li{font-size:27px;margin:6px 0}
+.deck-stage .slide.tl-module .glance .card~.card .gold-rule{margin:16px 0 14px!important}
+
+/* === KEY TERMS === */
+.webapp .slide.tl-terms:not(.ref) .vcard .f{border:0;border-top:8px solid var(--D);box-shadow:inset 0 0 0 1px #DCE7E7}
+.webapp .slide.tl-terms:not(.ref) .vcard:nth-child(3n+2) .f{border-top-color:var(--S)}
+.webapp .slide.tl-terms:not(.ref) .vcard:nth-child(3n) .f{border-top-color:var(--O)}
+.webapp .slide.tl-terms:not(.ref) .vcard .b{background:var(--D)}
+.deck-stage .slide.tl-terms .vcard h4{color:var(--D)}
+
+/* seven or eight cards: tighter lines so the hint line fits */
+.webapp .slide.tl-terms:not(.ref) .vocab:has(.vcard:nth-child(7)) .vcard p{line-height:1.3}
+
+/* === POLL AND EXIT TICKET === */
+.deck-stage .slide.tl.tl-poll{background:var(--grid) 0 0/116px 116px,linear-gradient(90deg,#355354 0 740px,#F5F7F6 740px)}
+.deck-stage .slide.tl.tl-poll:not(.hero):not(.ref)::before{content:"";position:absolute;left:740px;right:0;top:0;bottom:0;background:#F5F7F6;box-shadow:none}
+.deck-stage .slide.tl.tl-exit::after{content:"";position:absolute;right:0;bottom:0;width:360px;height:130px;background:#5F8B8C;clip-path:polygon(36% 0,100% 0,100% 100%,0 100%);z-index:-1}
+.deck-stage .slide.tl-poll .content{display:grid;grid-template-columns:535px 1fr;gap:125px;left:150px;right:130px;top:110px;bottom:90px;align-items:center}
+.deck-stage .slide.tl-poll .tl-a h2{font-size:60px!important;line-height:1.1;max-width:none!important;margin-top:24px}
+.deck-stage .slide.tl-poll .tl-a h2.long{font-size:50px!important}
+.deck-stage .slide.tl-poll .poll{max-width:none;gap:24px}
+.webapp .slide.tl-poll:not(.ref) .opt{padding:0 30px 0 0;min-height:128px;align-items:stretch;border:2px solid #DCE7E7;background:#fff;gap:34px;line-height:1.3}
+.webapp .slide.tl-poll:not(.ref) .opt b{width:112px;height:auto;border-radius:0;display:grid;place-items:center;font:800 44px/1 var(--display);background:var(--D);color:#fff}
+.webapp .slide.tl-poll:not(.ref) .opt:nth-child(4n+2) b{background:var(--S)}
+.webapp .slide.tl-poll:not(.ref) .opt:nth-child(4n+3) b{background:var(--O);color:var(--INK)}
+.deck-stage .slide.tl-poll .opt>span,.deck-stage .slide.tl-poll .opt{align-content:center}
+.webapp .slide.tl-poll:not(.ref) .opt .tl-t{align-self:center;padding:16px 0}
+.webapp .slide.tl-poll:not(.ref) .opt.picked{background:#ECF2F2;border-color:var(--D);box-shadow:0 0 0 3px var(--D)}
+.webapp .slide.tl-poll:not(.ref) .opt.right{background:#ECF2F2;border-color:var(--D);box-shadow:0 0 0 3px var(--D)}
+.webapp .slide.tl-poll:not(.ref) .opt.wrong{border-color:var(--O);box-shadow:0 0 0 3px var(--O)}
+
+/* === BIG IDEAS === */
+.deck-stage .slide.tl-ideas .tl-a .lead{margin:22px 0 0!important;max-width:1500px;font-size:32px}
+.deck-stage .slide.tl-ideas .tl-b{justify-content:safe center}
+
+/* === CHECK-IN === */
+.deck-stage .slide.tl-check .tl-photo{position:absolute;left:0;top:0;width:800px;height:1080px;max-width:none;max-height:none;object-fit:cover;object-position:80% 50%}
+.deck-stage .slide.tl-check .signin{flex-wrap:wrap}
+.deck-stage .slide.tl-check .signin .field{max-width:400px}
+.deck-stage .slide.tl.tl-check:not(.hero):not(.ref)::before{content:"";position:absolute;left:0;top:0;right:auto;bottom:auto;width:560px;height:210px;background:var(--S);box-shadow:none;clip-path:polygon(0 0,100% 0,50% 100%,0 100%);z-index:1}
+.deck-stage .slide.tl-check::after{content:"";position:absolute;right:0;bottom:0;width:360px;height:130px;background:var(--S);clip-path:polygon(36% 0,100% 0,100% 100%,0 100%);z-index:-1}
+.deck-stage .slide.tl-check .rail :is(b,span){color:#fff}
+.deck-stage .slide.tl-check .content{left:900px;right:110px;display:flex;flex-direction:column;justify-content:center}
+.deck-stage .slide.tl-check .tl-b{margin-top:34px;flex:none}
+
+/* === PICTURE ON A SIDE PANEL === */
+.deck-stage .slide.tl-side .tl-pic{position:relative}
+.deck-stage .slide.tl-side .tl-pic::before{content:"";position:absolute;top:-1200px;bottom:-1200px;left:-600px;right:-32px;background:var(--grid),#355354;z-index:-1}
+.deck-stage .slide.tl-side .tl-pic.last::before{left:-32px;right:-600px}
+.deck-stage .slide.tl-side.tl-l .rail b{color:var(--OL)}
+.deck-stage .slide.tl-side.tl-l .rail span{color:#DCE7E7}
+
+.deck-stage .slide.tl-side .tl-pic :not(.fig)>.credit{color:#DCE7E7}
+
+/* === CLOSING SLIDE === */
+.deck-stage .slide.tl.tl-end{background:var(--grid),#355354}
+.deck-stage .slide.tl-end .hero-scrim,.deck-stage .slide.tl-end .hero-cap{display:none}
+.deck-stage .slide.tl-end .hero-img{clip-path:polygon(78% 0,100% 0,100% 100%,64% 100%)!important}
+.deck-stage .slide.tl-end .hero-text{color:#fff;width:1060px!important;left:140px}
+.deck-stage .slide.tl-end .hero-lockup img{content:url(logo-white.png)}
+.deck-stage .slide.tl-end .hero-lockup :is(b,span),.deck-stage .slide.tl-end .hero-badge span,.deck-stage .slide.tl-end :is(h1,.hero-sub,.hero-lead,li,p){color:#fff}
+.deck-stage .slide.tl-end .hero-badge b{background:none;border-color:var(--OL);color:#fff}
+.deck-stage .slide.tl-end :is(.hero-badge b em,.hero-lead em,h1 em){color:var(--OL)}
+.deck-stage .slide.tl-end .title-k{color:#F6EADC}
+.webapp .slide.tl-end ol.num li::before{background:var(--OL);color:var(--INK)}
+.deck-stage .slide.tl-end ol.num{max-width:980px}
+
+.deck-stage .slide.tl-end .dstrip,.deck-stage .slide.tl-end .dstrip *{color:var(--INK)}
+/* tl-wide crops the credit printed on the right edge of a photo */
+.deck-stage .slide.tl-end .hero-img.tl-wide{width:107%;right:auto}
+.deck-stage .slide.tl-end .brand-mark{content:url(logo-white.png)}
+/* older closing slides with a side band */
+.deck-stage .slide.tl.tl-old .band{background:var(--grid),#355354}
+
+.deck-stage .slide.tl.tl-old:not(:has(.band)) .rail{display:none}
+
+/* small labels inside dark boxes */
+.deck-stage .slide.tl :is(.take,.bnr,.m7-hi,.remember,.impact,.msg,.how div) b{color:var(--OL)}
+.deck-stage .slide.tl .hl{color:var(--INK)}
+/* very busy slides: tl-tight also shrinks the body a little */
+.deck-stage .slide.tl.tl-tight .tl-b{zoom:.92}
+
+/* === REFERENCE-GUIDE SLIDES (.ref) === */
+.deck-stage .slide.tl.ref>.card{background:none;box-shadow:none;border-color:transparent}
+.deck-stage .slide.tl-rp::before{content:"";position:absolute;right:0;top:0;bottom:0;width:760px;background:var(--grid),#355354;z-index:-1}
+.deck-stage .slide.tl-rp .bar .src{color:#DCE7E7;width:676px}
+.deck-stage .slide.tl-rp.flip::before{right:auto;left:0;width:930px}
+.deck-stage .slide.tl-rp.flip :is(.top,.bar span,.bar b){color:#fff}
+.deck-stage .slide.tl-rp.flip .bar .src{color:#586869}
+.deck-stage .slide.tl-rp .card>h2.tl-m{font-size:62px!important}
+.deck-stage .slide.tl-rp .card>h2.tl-s{font-size:50px!important}
+.deck-stage .slide.tl-rb::before{content:"";position:absolute;left:0;right:0;top:0;height:204px;background:var(--grid),#355354;z-index:-1}
+.deck-stage .slide.tl-rb .top{color:#DCE7E7}
+.deck-stage .slide.tl-rb .card>h2{color:#fff}
+.deck-stage .slide.tl.tl-rb .card>h2 em{color:var(--OL)}
+
+@media print{.deck-stage .slide.tl{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

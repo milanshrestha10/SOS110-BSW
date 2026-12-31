@@ -28,15 +28,15 @@
 .ref .row b{font-size:36px}.ref .row .d{font-size:25px}
 .ref .row .n{font-size:48px}
 .ref .qtext{font:800 44px/1.15 var(--display);margin:0 0 20px;color:#1E2829}
-.ref .takeaway{margin-top:auto;border-left:8px solid var(--accent);background:#F5F7F6;padding:16px 26px;font:400 30px/1.3 var(--rbody)}
+.ref .takeaway{margin-top:auto;border-left:8px solid var(--accent);background:var(--tl-tile,#F5F7F6);padding:16px 26px;font:400 30px/1.3 var(--rbody)}
 .ref .takeaway b{display:block;font:700 20px var(--rbody);letter-spacing:.16em;text-transform:uppercase;color:#355354;margin-bottom:4px}
 .ref .qrow{display:flex;gap:20px;align-items:baseline;border-top:2px solid #ddd;padding-top:14px;margin-top:8px;font:400 30px/1.3 var(--rbody)}
 .ref .qrow .small-cap{color:var(--red);flex:none}
 .ref .go{flex-wrap:wrap}
 .ref .inl{margin-right:36px;font-size:30px}
-.ref .rq{background:#F5F7F6;border-left:6px solid var(--red);padding:12px 20px;font:400 28px/1.3 var(--rbody);cursor:pointer}
+.ref .rq{background:var(--tl-tile,#F5F7F6);border-left:6px solid var(--red);padding:12px 20px;font:400 28px/1.3 var(--rbody);cursor:pointer}
 .ref .rq .ans{display:none;font-weight:700}.ref .rq.open .ans{display:inline}
-.ref .sc{background:#F5F7F6;border-left:6px solid var(--accent);padding:14px 22px;font:400 28px/1.3 var(--rbody)}
+.ref .sc{background:var(--tl-tile,#F5F7F6);border-left:6px solid var(--accent);padding:14px 22px;font:400 28px/1.3 var(--rbody)}
 .ref .sc b{display:block;font:700 20px var(--rbody);letter-spacing:.14em;text-transform:uppercase;color:#355354;margin-bottom:2px}
 /* title slide */
 .titlesl .lead{display:none}
@@ -47,14 +47,14 @@
 .lg{display:flex;flex-direction:column;gap:10px;align-items:flex-start;font:400 25px/1.25 var(--rbody)}.lg b{display:block;font:800 34px var(--display)}
 .lg .ic{margin:0;width:54px;height:54px;flex:none}.lg .ic svg{width:30px;height:30px}
 /* module slide due panel */
-.duep .photo{background:#F5F7F6;border-left:6px solid var(--accent)}
+.duep .photo{background:var(--tl-tile,#F5F7F6);border-left:6px solid var(--accent)}
 .duep .photo .in{position:absolute;inset:0;padding:44px 48px}
 .duep .small-cap{margin-bottom:10px}
 .duep ul.clean li{font-size:30px}
 /* key terms */
 .ref .vgrid{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:24px 30px;flex:1;min-height:0}
 .ref .vcard{height:auto;min-height:0}
-.ref .vcard .f{background:#F5F7F6;border:0;border-top:6px solid var(--red);border-radius:6px;font-family:var(--rbody);color:#222;padding:24px 34px}
+.ref .vcard .f{background:var(--tl-tile,#F5F7F6);border:0;border-top:6px solid var(--red);border-radius:6px;font-family:var(--rbody);color:#222;padding:24px 34px}
 .ref .vcard .b{background:#1E2829;color:#fff;border-radius:6px;font-family:var(--rbody);padding:24px 34px}
 .ref .vcard h4{font:800 46px/1.05 var(--display);margin:0 0 10px}
 .ref .vcard .b h4{color:var(--golden,#F6EADC)}
@@ -63,7 +63,7 @@
 /* polls and quiz options */
 .ropts{display:grid;gap:12px;margin-top:6px}
 .ropt{display:flex;align-items:center;gap:20px;text-align:left;font:400 31px/1.2 var(--rbody);color:#222;background:#fff;border:2px solid #D4E2E2;border-radius:6px;padding:12px 20px;cursor:pointer;transition:transform .16s var(--out),border-color .16s,background-color .16s}
-.ropt b{width:46px;height:46px;border-radius:50%;flex:none;background:#F5F7F6;font:800 27px/46px var(--display);text-align:center}
+.ropt b{width:46px;height:46px;border-radius:50%;flex:none;background:var(--tl-tile,#F5F7F6);font:800 27px/46px var(--display);text-align:center}
 .ropt:hover{border-color:var(--red)}.ropt:active{transform:scale(.97)}
 .ropt.picked{border-color:var(--red);background:#fdeeee}.ropt.picked b{background:var(--red);color:#fff}
 .ropt.right{border-color:var(--rg);background:#eaf4ee}.ropt.right b{background:var(--rg);color:#fff}
@@ -80,17 +80,17 @@
 /* MSW calculator */
 .rchips button{transition:transform .16s var(--out),background-color .16s,color .16s}.rchips button:active{transform:scale(.97)}
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:10px 0 26px}
-.calc .cell{background:#F5F7F6;border-top:6px solid var(--accent);padding:14px 24px}
+.calc .cell{background:var(--tl-tile,#F5F7F6);border-top:6px solid var(--accent);padding:14px 24px}
 .calc small{font:700 20px var(--rbody);letter-spacing:.14em;text-transform:uppercase;color:#555;display:block}
 .calc .v{font:800 78px/1.05 var(--display);display:block;word-break:break-all}.calc .u{font:400 26px var(--rbody);color:#555}
 /* hidden waste bars */
 .hbars{display:grid;gap:22px;margin:4px 0 18px}
 .hb{display:grid;grid-template-columns:480px 1fr 230px;gap:24px;align-items:center}
 .hb .hbl b{display:block;font:800 38px/1.05 var(--display)}.hb .hbl span{font:400 25px var(--rbody);color:#555}
-.hb .ht{height:56px;background:#F5F7F6;border-radius:4px;overflow:hidden}.hb .ht i{display:block;height:100%;background:var(--accent);min-width:6px;transform-origin:left;transition:transform .8s var(--out)}
+.hb .ht{height:56px;background:var(--tl-tile,#F5F7F6);border-radius:4px;overflow:hidden}.hb .ht i{display:block;height:100%;background:var(--accent);min-width:6px;transform-origin:left;transition:transform .8s var(--out)}
 .hb.big .ht i{background:var(--rb)}
 .hb .hv{font:800 44px var(--display);text-align:right}
-.ratio{display:flex;gap:28px;align-items:center;background:#F5F7F6;border-left:8px solid var(--rb);padding:16px 28px;margin-bottom:22px}
+.ratio{display:flex;gap:28px;align-items:center;background:var(--tl-tile,#F5F7F6);border-left:8px solid var(--rb);padding:16px 28px;margin-bottom:22px}
 .ratio .v{font:800 84px/1 var(--display);color:var(--rb);flex:none}.ratio span:last-child{font:400 29px/1.3 var(--rbody)}
 /* life cycle bar and refill slider */
 .lca{display:flex;gap:6px;margin:6px 0 24px;height:150px}
@@ -98,7 +98,7 @@
 .lca button:active{transform:scale(.97)}
 .lca button b{font:800 54px/1 var(--display)}
 .lca button:nth-child(1){background:#5F8B8C}.lca button:nth-child(2){background:#C88B4B}.lca button:nth-child(3){background:#1E2829}
-.refill{background:#F5F7F6;border-top:6px solid var(--accent);padding:20px 26px}
+.refill{background:var(--tl-tile,#F5F7F6);border-top:6px solid var(--accent);padding:20px 26px}
 .refill b{display:block;font:800 40px/1.1 var(--display);margin-bottom:6px}.refill span{font:400 27px/1.3 var(--rbody);display:block;min-height:76px}
 .rfs{display:flex;gap:24px;align-items:center;margin-top:10px}
 .rfs output{font:800 44px var(--display);min-width:210px;text-align:right}
@@ -116,16 +116,16 @@ input[type=range]:focus-visible{outline:4px solid #222;outline-offset:6px}
 .srt-fb{font:400 28px/1.3 var(--rbody);min-height:110px}.srt-fb b{color:var(--rg)}
 /* recycling rates */
 .rwrap{display:grid;grid-template-columns:560px 1fr;gap:60px;align-items:center;flex:0 0 auto;margin:20px 0 40px}
-.rbig{background:#F5F7F6;border-top:6px solid var(--accent);padding:28px 30px;text-align:center}
+.rbig{background:var(--tl-tile,#F5F7F6);border-top:6px solid var(--accent);padding:28px 30px;text-align:center}
 .rbig .v{font:800 118px/1 var(--display)}.rbig .ar{font:800 70px var(--display);color:var(--red);margin:0 14px}
 .rbig small{display:block;font:600 24px var(--rbody);letter-spacing:.1em;text-transform:uppercase;color:#555;margin-top:12px}
 .rb{display:grid;grid-template-columns:330px 1fr 260px;gap:20px;align-items:center;margin:12px 0}
-.rb .rl{font:800 32px var(--display)}.rb .rt{height:40px;background:#F5F7F6;border-radius:4px;overflow:hidden}.rb .rt i{display:block;height:100%;background:var(--rg)}
+.rb .rl{font:800 32px var(--display)}.rb .rt{height:40px;background:var(--tl-tile,#F5F7F6);border-radius:4px;overflow:hidden}.rb .rt i{display:block;height:100%;background:var(--rg)}
 .rb.low .rt i{background:var(--rb)}.rb .rv{font:400 26px var(--rbody);color:#555}
 /* food waste: interactive-guide look */
 .intro{font:400 33px/1.3 var(--rbody);margin:0 0 20px;max-width:1000px}
 .stops{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:24px}
-.stop{position:relative;background:#F5F7F6;border:0;border-top:6px solid var(--accent);padding:14px 8px 18px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;font:400 22px/1.15 var(--rbody);text-align:center;transition:transform .16s var(--out)}
+.stop{position:relative;background:var(--tl-tile,#F5F7F6);border:0;border-top:6px solid var(--accent);padding:14px 8px 18px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;font:400 22px/1.15 var(--rbody);text-align:center;transition:transform .16s var(--out)}
 .stop:active{transform:scale(.97)}
 .stop .sico{width:92px;height:92px;border-radius:50%;background:#fff;display:grid;place-items:center}.stop .sico svg{width:62px;height:62px}
 .stop b{font:800 26px/1.1 var(--display);min-height:58px}
@@ -134,7 +134,7 @@ input[type=range]:focus-visible{outline:4px solid #222;outline-offset:6px}
 .guide li{counter-increment:g;padding-left:52px;position:relative;margin:6px 0}
 .guide li::before{content:counter(g);position:absolute;left:0;top:0;font:800 36px var(--display);color:var(--accent)}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.prompt{position:relative;text-align:left;background:#F5F7F6;border:0;border-top:6px solid var(--red);padding:20px 26px 24px;cursor:pointer;display:flex;flex-direction:column;gap:10px;min-height:230px;transition:transform .16s var(--out)}
+.prompt{position:relative;text-align:left;background:var(--tl-tile,#F5F7F6);border:0;border-top:6px solid var(--red);padding:20px 26px 24px;cursor:pointer;display:flex;flex-direction:column;gap:10px;min-height:230px;transition:transform .16s var(--out)}
 .prompt:active{transform:scale(.97)}
 .prompt b{font:800 40px/1.1 var(--display)}.prompt .small-cap{color:var(--red)}.prompt .ic{margin:auto 0 0}
 .instead span{font-size:30px;padding:8px 24px}
@@ -144,13 +144,13 @@ input[type=range]:focus-visible{outline:4px solid #222;outline-offset:6px}
 .slr label{grid-column:1/-1;font:400 29px var(--rbody)}.slr label b{font:800 34px var(--display)}
 .slr output{font:800 40px var(--display);text-align:right}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.tile{background:#F5F7F6;border-top:6px solid var(--accent);padding:12px 18px}
+.tile{background:var(--tl-tile,#F5F7F6);border-top:6px solid var(--accent);padding:12px 18px}
 .tile small{font:700 18px var(--rbody);letter-spacing:.14em;text-transform:uppercase;color:#555;display:block}
 .tile .v{font:800 72px/1.05 var(--display);display:block}.tile .u{font:400 23px var(--rbody);color:#555}
 .goals{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0 14px}
 .goals span{font:600 25px var(--rbody);border:2px solid #D4E2E2;border-radius:999px;padding:6px 20px;background:#fff;transition:background-color .2s,color .2s,border-color .2s}
 .goals span.ok{background:var(--rg);border-color:var(--rg);color:#fff}.goals span.ok::before{content:"✓ "}
-.split{display:flex;height:46px;border-radius:4px;overflow:hidden;background:#F5F7F6}
+.split{display:flex;height:46px;border-radius:4px;overflow:hidden;background:var(--tl-tile,#F5F7F6)}
 .split i,.legend2 i{display:block}
 .split i{transition:flex-basis .35s var(--out);flex:0 0 0}
 .s1{background:#D4E2E2}.s2{background:#355354}.s3{background:#8bb369}.s4{background:#C88B4B}.s5{background:#5d4b3a}
@@ -158,7 +158,7 @@ input[type=range]:focus-visible{outline:4px solid #222;outline-offset:6px}
 .legend2 span{display:flex;align-items:center;gap:8px}.legend2 i{width:18px;height:18px;border-radius:3px}
 .simfb{font:400 28px/1.3 var(--rbody);min-height:110px}
 /* culture, circular */
-.lin{display:flex;gap:24px;align-items:center;background:#F5F7F6;padding:10px 22px;margin-bottom:10px;border-left:6px solid var(--rb)}
+.lin{display:flex;gap:24px;align-items:center;background:var(--tl-tile,#F5F7F6);padding:10px 22px;margin-bottom:10px;border-left:6px solid var(--rb)}
 .lin.cir{border-left-color:var(--rg)}
 .lin .small-cap{width:130px;flex:none}
 .chn{display:flex;gap:12px;align-items:center;font:800 30px var(--display);flex-wrap:wrap}.chn i{font-style:normal;color:var(--red);font-size:36px}.chn .bad{color:var(--rb)}
@@ -174,7 +174,7 @@ input[type=range]:focus-visible{outline:4px solid #222;outline-offset:6px}
 .cmp{display:grid;grid-template-columns:300px 1fr 1fr;gap:10px 14px;flex:1;min-height:0}
 .cmp .ch{font:800 44px/1.1 var(--display);padding:6px 20px;border-bottom:6px solid #D4E2E2}.cmp .ch.lin{border-color:var(--rb);background:none;margin:0}.cmp .ch.cir{border-color:var(--rg)}
 .cmp .rl{font:700 22px var(--rbody);letter-spacing:.14em;text-transform:uppercase;color:#555;align-self:center}
-.cmp .c{font:400 30px/1.25 var(--rbody);padding:12px 20px;background:#F5F7F6;align-self:stretch;display:flex;align-items:center}
+.cmp .c{font:400 30px/1.25 var(--rbody);padding:12px 20px;background:var(--tl-tile,#F5F7F6);align-self:stretch;display:flex;align-items:center}
 .cmp .c.l{border-left:6px solid var(--rb)}.cmp .c.r{border-left:6px solid var(--rg)}
 a.vid{display:inline-block;margin-top:6px;font:700 30px var(--rbody);color:#fff;background:var(--red);border-radius:6px;padding:12px 26px;text-decoration:none}
 a.vid:active{transform:scale(.97)}
@@ -184,7 +184,7 @@ a.vid:active{transform:scale(.97)}
 .board{position:absolute;inset:0;display:flex;flex-direction:column;gap:6px;padding:14px 16px;background:#fff;border-left:6px solid var(--accent);box-sizing:border-box}
 .bd-h{font:700 19px var(--rbody);letter-spacing:.14em;text-transform:uppercase;color:#555}
 .bd-h span{display:block;font:400 22px var(--rbody);letter-spacing:0;text-transform:none;color:#555;margin-top:2px}
-.bd-z{background:#F5F7F6;border-top:6px solid var(--accent);padding:8px 12px 10px;transition:box-shadow .16s var(--out),background-color .16s}
+.bd-z{background:var(--tl-tile,#F5F7F6);border-top:6px solid var(--accent);padding:8px 12px 10px;transition:box-shadow .16s var(--out),background-color .16s}
 .bd-z.hot{box-shadow:0 0 0 4px var(--accent);background:#fff8e6}
 .bd-z.no{animation:bdno .3s var(--out)}
 @keyframes bdno{0%,100%{transform:translateX(0)}30%{transform:translateX(-8px)}65%{transform:translateX(6px)}}
@@ -212,7 +212,7 @@ a.vid:active{transform:scale(.97)}
 /* learn-by-doing boards */
 .gq-h{font:400 27px/1.3 var(--rbody);color:#333;margin:0 0 10px}
 .gz-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.gz,.tp-q{background:#F5F7F6;border-top:6px solid var(--accent);padding:6px 10px 8px;transition:box-shadow .16s var(--out),background-color .16s}
+.gz,.tp-q{background:var(--tl-tile,#F5F7F6);border-top:6px solid var(--accent);padding:6px 10px 8px;transition:box-shadow .16s var(--out),background-color .16s}
 .gz.hot,.tp-q.hot{box-shadow:0 0 0 4px var(--accent);background:#fff8e6}
 .gz.no,.tp-q.no{animation:bdno .3s var(--out)}
 .gz-t,.tp-t{display:block;font:800 25px var(--display)}
@@ -224,6 +224,7 @@ a.vid:active{transform:scale(.97)}
 .tp-ax{font:400 21px var(--rbody);color:#555;margin:8px 0 0}
 </style>
 <style>.hero .goldline{background:#C88B4B}.hero-badge b{border:3px solid #C88B4B;border-radius:0;background:#fff}.hero-badge b em,.hero .title-k{color:#C88B4B}.cov-key{display:flex;gap:44px;margin-top:40px}.cov-key>div{display:flex;gap:14px;align-items:center;font:400 22px/1.25 var(--body,Inter)}.cov-key b{display:block;font:800 26px/1.15 var(--display)}.cov-key i{width:52px;height:52px;border-radius:50%;background:#355354;color:#fff;display:grid;place-items:center;flex:none}.cov-key .k-doc{background:#1E2829;color:#D9A264}.cov-key svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}</style>
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <div class="deck-viewport"><main class="deck-stage" id="deckStage">
@@ -241,7 +242,7 @@ a.vid:active{transform:scale(.97)}
   </div>
 </section>
 
-<section class="slide ref " id="attendance">
+<section class="slide ref tl tl-rp  tl-dense" id="attendance">
   <div class="top">SOS110 · Class Exercise 17 · Check in</div>
   <div class="card">
     <h2>Enter today’s <em>code</em></h2>
@@ -257,10 +258,10 @@ a.vid:active{transform:scale(.97)}
   
 </section>
 
-<section class="slide ref ">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Class Exercise 17 · Quick check · Trash per person</div>
   <div class="card">
-    <h2>How much do we <em>throw out</em>?</h2>
+    <h2 class="tl-m">How much do we <em>throw out</em>?</h2>
     <p class="lead">The EPA says Americans add <b>4.9 pounds</b> of garbage per person every day. Pick a group and see the total. Where does it all go? Mostly to a landfill. Then tap the pencil and tell us which number surprised you.</p>
     <div class="body" style="padding-top:18px"><div class="rchips" id="msw-chips" style="margin:14px 0 26px"><button type="button" data-n="1" class="on">Just me</button><button type="button" data-n="170">This class (170 people)</button><button type="button" data-n="5000000">A Phoenix-area city (5 million)</button></div>
       <div class="calc mr" style="--i:2"><div class="cell"><small>Every day</small><span class="v" id="msw-day">4.9</span><span class="u">pounds</span></div>
@@ -276,10 +277,10 @@ a.vid:active{transform:scale(.97)}
 <div class="pop" id="pop-surprise" role="dialog" aria-modal="true" aria-label="My answer"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg></span>Your answer</div><h3>Which number surprised you?</h3><p class="qn"><i>1</i>Pick the number that surprised you most.</p><div class="rchips" id="ts-pick"><button type="button" data-v="mine">My pounds a day</button><button type="button" data-v="class">The class total</button><button type="button" data-v="city">The city total</button></div><p class="qn"><i>2</i>Why did it surprise you?</p><input class="fld" id="ts-why" maxlength="240" placeholder="One short sentence"><div class="go"><button class="rbtn submit" type="button" id="ts-save"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg><span>Submit</span></button><button class="rbtn g" type="button" data-close>Close</button><span class="status" id="ts-status"></span></div></div>
 </section>
 
-<section class="slide ref ">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Class Exercise 17 · Exercise 1 · Know how campus zero waste works</div>
   <div class="card">
-    <h2>How campus <em>zero waste</em> works</h2>
+    <h2 class="tl-m">How campus <em>zero waste</em> works</h2>
     <p class="lead">About 10 minutes. <b>Tap each bin</b> on the picture to learn what goes there. Then sort the 8 items and tap the pencil to answer 3 questions.</p>
     <div class="body"><div class="srt"><div class="srt-top"><span class="srt-no" id="ac-no"></span><span class="srt-score"><b id="ac-n">0</b> right</span></div><div class="srt-q" id="ac-q" style="min-height:130px"></div><div class="rchips" id="ac-btns"><button type="button" data-a="r">Recycling (blue bin)</button><button type="button" data-a="l">Landfill</button><button type="button" data-a="c">Compost</button><button type="button" data-a="s">Special drop-off</button></div><div class="srt-fb" id="ac-fb" aria-live="polite"></div><div class="go"><button class="rbtn g" type="button" id="ac-next" hidden>Next item</button></div></div><div class="go" style="margin-top:6px;gap:30px"><button class="inl mr" type="button" data-open="z-sizes" style="--i:5"><b>Bins for every space</b><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span></button><button class="inl mr" type="button" data-open="z-dir" style="--i:6"><b>Think before you throw</b><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span></button></div></div>
     <div class="photo"><svg class="ph art" viewBox="0 0 700 890" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Four bins labeled recycle, landfill, compost and special drop-off"><rect width="700" height="890" fill="#D4E2E2"/><rect y="520" width="700" height="370" fill="#D4E2E2"/><g><rect x="30" y="330" width="140" height="190" rx="10" fill="#355354" stroke="#1E2829" stroke-width="5"/><rect x="22" y="304" width="156" height="36" rx="8" fill="#355354" stroke="#1E2829" stroke-width="5"/><text x="100" y="440" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="26" fill="#fff">Recycle</text><text x="100" y="560" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" fill="#1E2829">blue bin</text></g><g><rect x="190" y="330" width="140" height="190" rx="10" fill="#586869" stroke="#1E2829" stroke-width="5"/><rect x="182" y="304" width="156" height="36" rx="8" fill="#586869" stroke="#1E2829" stroke-width="5"/><text x="260" y="440" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="26" fill="#fff">Landfill</text><text x="260" y="560" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" fill="#1E2829">trash</text></g><g><rect x="350" y="330" width="140" height="190" rx="10" fill="#355354" stroke="#1E2829" stroke-width="5"/><rect x="342" y="304" width="156" height="36" rx="8" fill="#355354" stroke="#1E2829" stroke-width="5"/><text x="420" y="440" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="26" fill="#fff">Compost</text><text x="420" y="560" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" fill="#1E2829">dining hall</text></g><g><rect x="510" y="330" width="140" height="190" rx="10" fill="#C88B4B" stroke="#1E2829" stroke-width="5"/><rect x="502" y="304" width="156" height="36" rx="8" fill="#C88B4B" stroke="#1E2829" stroke-width="5"/><text x="580" y="440" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="26" fill="#fff">Special</text><text x="580" y="560" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" fill="#1E2829">drop-off</text></g><text x="350" y="150" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="64" fill="#1E2829">Four places</text><text x="350" y="215" text-anchor="middle" font-family="Inter Tight,sans-serif" font-weight="800" font-size="64" fill="#1E2829">a thing can go</text><text x="350" y="780" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" fill="#555">DRAWN FOR THIS SLIDE · COLORS ARE TEACHING COLORS</text></svg><button class="hs" type="button" data-open="z-blue" style="left:14.3%;top:56%" aria-label="Blue bin"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></button><button class="hs" type="button" data-open="z-landfill" style="left:37.1%;top:56%" aria-label="Landfill"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></button><button class="hs" type="button" data-open="z-compost" style="left:60.0%;top:56%" aria-label="Compost"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></button><button class="hs" type="button" data-open="z-special" style="left:82.9%;top:56%" aria-label="Special drop-off"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></button></div>
@@ -292,7 +293,7 @@ a.vid:active{transform:scale(.97)}
 <div class="pop" id="pop-z-blue" role="dialog" aria-modal="true" aria-label="The blue bin"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Campus Zero Waste</div><h3>The blue bin</h3><p>The campus says: <b>“Use the Blue Bin for all your commingled recycling.”</b> Paper, rigid plastic and metal are the usual items. Empty liquids first and keep food out.</p><p>Cardboard: <b>“Please flatten cardboard before placing it in the bin.”</b></p><p class="small-cap" style="text-transform:none;letter-spacing:0;font-weight:400;font-size:22px">The campus’s accepted-items list changes over time. Check the campus waste directory before you toss.</p></div><div class="pop" id="pop-z-sizes" role="dialog" aria-modal="true" aria-label="Bins for every space"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Campus Zero Waste</div><h3>Bins for every space</h3><p>The campus uses different bins for different spaces:</p><ul class="clean"><li><b>Deskside bin:</b> 7 gallons.</li><li><b>Community “Slim Jim”:</b> 23 gallons.</li><li><b>Toter:</b> 96 gallons, for cleanouts and moves.</li><li><b>Hamper:</b> for large amounts of cardboard, in certain central spots in a building.</li></ul></div><div class="pop" id="pop-z-dir" role="dialog" aria-modal="true" aria-label="Think before you throw"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Campus Zero Waste</div><h3>Think before you throw</h3><p>The campus’s recycling page says <b>“Think before you throw”</b> and points to the <b>Waste Directory</b>. You can use it to “search for and discover how to dispose of, recycle and repurpose everyday items.”</p></div><div class="pop" id="pop-z-landfill" role="dialog" aria-modal="true" aria-label="Landfill"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Campus Zero Waste</div><h3>Landfill bin</h3><p>This is the last stop. If an item is not accepted in the blue bin, in compost or at a special drop-off, it goes here. Food-soiled paper and used tissues are common examples.</p><p class="small-cap" style="text-transform:none;letter-spacing:0;font-weight:400;font-size:22px">Check the campus waste directory when you are not sure.</p></div><div class="pop" id="pop-z-compost" role="dialog" aria-modal="true" aria-label="Compost"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Campus Zero Waste</div><h3>Compost</h3><p>The campus gives compost its own page. Food scraps from your plate are the usual item. Look for the compost bin where you eat, and keep plastic and other trash out of it.</p></div><div class="pop" id="pop-z-special" role="dialog" aria-modal="true" aria-label="Special drop-off"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Campus Zero Waste</div><h3>Special drop-off</h3><p>Some things do not go in the blue bin. The campus gives each its own page: <b>E-waste</b>, <b>Film and soft plastics</b>, <b>Styrofoam</b> and <b>Compost</b>.</p><p class="small-cap" style="text-transform:none;letter-spacing:0;font-weight:400;font-size:22px">We could not check where the drop-offs are for each residence hall.</p></div>
 </section>
 
-<section class="slide ref ">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Class Exercise 17 · Exercise 2 · iPhone life cycle</div>
   <div class="card">
     <h2>Close the <em>gaps</em></h2>
@@ -306,7 +307,7 @@ a.vid:active{transform:scale(.97)}
   <div class="pop" id="pop-answers" role="dialog" aria-modal="true" aria-label="My iPhone life cycle" style="max-height:900px;overflow:auto"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg></span>Your answer</div><h3>My iPhone life cycle</h3><p class="qn"><i>1</i>Which step makes the most waste? Pick one.</p><div class="rchips" id="il-stage"><button type="button" data-v="extract">Resource extraction</button><button type="button" data-v="make">Manufacturing</button><button type="button" data-v="pack">Packaging</button><button type="button" data-v="ship">Transportation</button><button type="button" data-v="use">Useful life</button><button type="button" data-v="end">End of life</button></div><input class="fld" id="il-why" maxlength="240" placeholder="Why that step? One short sentence"><p class="qn"><i>2</i>Which fix on your board would help most, and why?</p><input class="fld" id="il-idea" maxlength="240" placeholder="One or two sentences"><p class="qn"><i>3</i>Who has to act first?</p><div class="rchips" id="il-who"><button type="button" data-v="company">The company</button><button type="button" data-v="government">The government</button><button type="button" data-v="me">Me and other buyers</button></div><div class="go"><button class="rbtn submit" type="button" id="il-save"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg><span>Submit</span></button><button class="rbtn g" type="button" data-close>Close</button><span class="status" id="il-status"></span></div></div><div class="pop" id="pop-l-extract" role="dialog" aria-modal="true" aria-label="Resource extraction"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Step 1</div><h3>Resource extraction</h3><p>A phone contains many minerals and metals, such as aluminum, copper, lithium and rare earths. They are dug out of the ground and processed before any phone is built. Mining uses land, water and energy and leaves waste rock behind.</p></div><div class="pop" id="pop-l-make" role="dialog" aria-modal="true" aria-label="Manufacturing"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Step 2</div><h3>Manufacturing</h3><p>Factories turn the materials into chips, screens, batteries and cases, then assemble the phone. Making the parts uses energy and makes waste, such as scrap and chemicals.</p></div><div class="pop" id="pop-l-pack" role="dialog" aria-modal="true" aria-label="Packaging"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Step 3</div><h3>Packaging</h3><p>Each phone is sold in a box with paper and plastic inside. Packaging is thrown away almost at once, so it is a quick way to make waste.</p></div><div class="pop" id="pop-l-ship" role="dialog" aria-modal="true" aria-label="Transportation"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Step 4</div><h3>Transportation</h3><p>The parts and the finished phones travel by plane, ship and truck, often around the world. Transport burns fuel.</p></div><div class="pop" id="pop-l-use" role="dialog" aria-modal="true" aria-label="Useful life"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Step 5</div><h3>Useful life</h3><p>This is the part you control. Charging uses electricity. A longer life means fewer new phones need to be made. Repairing a cracked screen or replacing a battery stretches the useful life.</p></div><div class="pop" id="pop-l-end" role="dialog" aria-modal="true" aria-label="End of life"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Step 6</div><h3>End of life</h3><p>When a phone stops being useful it can go two ways. <b>Disposal</b> sends it to a landfill. The loop in the picture sends it back: the phone is <b>reused</b> by someone else or <b>recycled</b> so its metals become new products.</p></div>
 </section>
 
-<section class="slide ref ">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Class Exercise 17 · Exercise 3 · Residence hall</div>
   <div class="card">
     <h2>Campus <em>Triage</em></h2>
@@ -323,7 +324,7 @@ a.vid:active{transform:scale(.97)}
 <div class="pop" id="pop-cr-commit" role="dialog" aria-modal="true" aria-label="Campus commitments"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>campus circular resource system</div><h3>Campus commitments</h3><p>The campus’s Circular Resource System page lists these commitments:</p><ul class="clean"><li><b>30% aversion</b> by fiscal year 2025.</li><li><b>90% diversion</b> by fiscal year 2025.</li><li>Each year, raise the value of diverted materials in the hierarchy of reuse.</li><li>Each year, cut single-use plastics headed for the landfill.</li></ul><p class="small-cap" style="text-transform:none;letter-spacing:0;font-weight:400;font-size:22px"><b>Aversion</b> is making less waste to begin with. <b>Diversion</b> is keeping waste out of the landfill.</p></div><div class="pop" id="pop-cr-infra" role="dialog" aria-modal="true" aria-label="Campus collection infrastructure"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>campus circular resource system</div><h3>Campus collection infrastructure</h3><p>The campus tracks every stream: <b>trash, commingled recycling, food waste, green waste and yard waste</b>, and has done so since fiscal year 2007. Bins come in several sizes, and compost, e-waste, film and soft plastics and Styrofoam have their own pages.</p><p class="small-cap" style="text-transform:none;letter-spacing:0;font-weight:400;font-size:22px">This is how a campus keeps materials moving. We could not verify what each residence hall offers.</p></div><div class="pop" id="pop-cr-plastic" role="dialog" aria-modal="true" aria-label="Single-use plastics"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>campus circular resource system</div><h3>Single-use plastics</h3><p>Nearly <b>14%</b> of the campus’s waste is single-use plastics. The campus plans to work with suppliers to cut them.</p></div><div class="pop" id="pop-answers" role="dialog" aria-modal="true" aria-label="My triage choice"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg></span>Your answer</div><h3>My triage choice</h3><p class="qn"><i>1</i>Pick one item where refuse, reuse or repair beat recycling.</p><div class="rchips" id="tw-item"><button type="button" data-v="bottle">Free water bottle</button><button type="button" data-v="backpack">Broken backpack</button><button type="button" data-v="textbook">Finished textbook</button></div><p class="qn"><i>2</i>Why is that the better first move?</p><input class="fld" id="tw-why" maxlength="240" placeholder="One or two sentences"><div class="go"><button class="rbtn submit" type="button" id="tw-save"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg><span>Submit</span></button><button class="rbtn g" type="button" data-close>Close</button><span class="status" id="tw-status"></span></div></div>
 </section>
 
-<section class="slide ref ">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Class Exercise 17 · Exercise 3 · Residence hall</div>
   <div class="card">
     <h2 style="font-size:52px;line-height:1.05;width:1000px;white-space:normal">What I can do to make <em>residence hall</em> more sustainable</h2>
@@ -337,7 +338,7 @@ a.vid:active{transform:scale(.97)}
   <div class="pop" id="pop-pl-solid" role="dialog" aria-modal="true" aria-label="Solid waste"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Residence hall</div><h3>Solid waste</h3><p>Ideas to pick from:</p><ul class="clean"><li>Set up the deskside recycling bin and landfill bin, and learn what goes where.</li><li>Flatten cardboard and use the cardboard hamper in your building if there is one.</li><li>Carry a refillable bottle, a mug and a bag. Refuse free single-use items.</li><li>Share supplies with roommates, buy things that last, and swap or donate at move-out.</li></ul></div><div class="pop" id="pop-pl-water" role="dialog" aria-modal="true" aria-label="Water"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Residence hall</div><h3>Water</h3><p>Ideas to pick from:</p><ul class="clean"><li>Take shorter showers and turn off the tap while you brush.</li><li>Report leaks and dripping fixtures to maintenance.</li><li>Wash only full loads of laundry, in cold water.</li><li>Refill a bottle instead of buying bottled water.</li></ul><p class="small-cap" style="text-transform:none;letter-spacing:0;font-weight:400;font-size:22px">Ideas are general suggestions, not campus rules.</p></div><div class="pop" id="pop-pl-power" role="dialog" aria-modal="true" aria-label="Electricity"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Residence hall</div><h3>Electricity</h3><p><b>Vampire load</b> (also called standby or phantom power) is electricity that devices use while plugged in but off or idle.</p><ul class="clean"><li>Plug chargers, TVs and consoles into a power strip and switch it off.</li><li>Unplug chargers when the phone is full.</li><li>Use sleep settings and turn off the lights when you leave.</li><li>Choose LED bulbs and efficient devices when you buy.</li></ul><p class="small-cap" style="text-transform:none;letter-spacing:0;font-weight:400;font-size:22px">Ideas are general suggestions. Standby power is often cited as a few percent to around ten percent of home electricity, so check a source before quoting a number.</p></div><div class="pop" id="pop-answers" role="dialog" aria-modal="true" aria-label="My residence hall board" style="max-height:900px;overflow:auto"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg></span>Your answer</div><h3>My residence hall board</h3><p class="qn"><i>1</i>Why did you choose each icon? Write one sentence for each.</p><div id="bd-why"></div><p class="qn"><i>2</i>How are solid waste, water and electricity connected and dependent on each other? How could that help a residence hall become more sustainable? Write 3 to 5 sentences.</p><textarea class="fld" id="dl-why" rows="5" maxlength="1500" placeholder="Start here. Give an example of how one system affects another."></textarea><div class="go"><button class="rbtn submit" type="button" id="dl-save"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg><span>Submit</span></button><button class="rbtn g" type="button" data-close>Close</button><span class="status" id="dl-status"></span></div></div>
 </section>
 
-<section class="slide ref wide">
+<section class="slide ref wide tl tl-rb  tl-dense">
   <div class="top">SOS110 · Class Exercise 17 · Team task · Groups of 3 to 5</div>
   <div class="card">
     <h2>Our residence hall <em>plan</em></h2>
@@ -350,7 +351,7 @@ a.vid:active{transform:scale(.97)}
   <div class="pop" id="pop-answers" role="dialog" aria-modal="true" aria-label="Our plan" style="max-height:900px;overflow:auto"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg></span>Your answer</div><h3>Our residence hall plan</h3><p class="bd-sum" id="tp-sum"></p><input class="fld" id="tp-team" maxlength="80" placeholder="Team name or first names"><p class="qn"><i>1</i>Which move is your leverage point, and why?</p><textarea class="fld" id="tp-lever" rows="3" maxlength="800" placeholder="A leverage point is a small change that makes a big difference."></textarea><p class="qn"><i>2</i>What could block it, and who has to change?</p><textarea class="fld" id="tp-block" rows="3" maxlength="800" placeholder="Think about cost, habits and rules."></textarea><p class="qn"><i>3</i>Write one sentence to the dean of your residence hall.</p><input class="fld" id="tp-dean" maxlength="300" placeholder="One sentence"><div class="go"><button class="rbtn submit" type="button" id="tp-save"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-doc"/></svg><span>Submit</span></button><button class="rbtn g" type="button" data-close>Close</button><span class="status" id="tp-status"></span></div></div>
 </section>
 
-<section class="slide ref ">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Class Exercise 17 · Exit ticket</div>
   <div class="card">
     <h2>Exit <em>ticket</em></h2>
@@ -364,7 +365,7 @@ a.vid:active{transform:scale(.97)}
   
 </section>
 
-<section class="slide ref ">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Class Exercise 17 · Takeaway</div>
   <div class="card">
     <h2 style="font-size:84px;width:1000px">Close the <em>loop</em></h2>
