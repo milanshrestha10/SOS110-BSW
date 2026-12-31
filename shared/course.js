@@ -53,6 +53,7 @@ export function fill(root, { session: s, next, terms, keyTerms = terms }) {
    data-n picks the columns. Icons are used when the deck defines the symbol.
    Long texts get a slightly smaller size (.longtext) so they stay inside the card. */
 const TERM_ICONS = {
+  'Anthropocene': ['factory', 'bad'], 'Earth as a System': ['earth', 'green'], 'Feedback Loop': ['cycle', 'sky'],
   'Economic Decisions': ['coins', 'gold'], 'Externality': ['factory', 'bad'], 'Trade-off': ['scale', 'sky'],
   'Tragedy of the Commons': ['fish', 'bad'], 'Collective Action': ['users', 'green'], 'Intrinsic Value': ['leaf', 'green'],
   'Utilitarian Value': ['coins', 'gold'], 'Wicked Problems': ['alert', 'bad'], 'Resilience': ['waves', 'gold'],

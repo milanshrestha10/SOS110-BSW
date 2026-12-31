@@ -149,6 +149,7 @@
 .sim-read b{color:var(--Blue)}
 .photo{width:100%;display:block;border-radius:16px;border:2px solid var(--paper-2)}
 .sort-row.three{grid-template-columns:1fr auto auto auto}
+.vocab.terms[data-n="5"] .vcard .f.longtext p{font-size:22px;line-height:1.3}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-10-30">
 </head>
@@ -199,8 +200,8 @@
   <div class="rail"><b>2</b><span>Key terms</span></div>
   <div class="content fill">
     <div class="k reveal ih"><span class="ico sm "><svg aria-hidden="true"><use href="#i-book"/></svg></span>Key terms · tap a card to see an example</div>
-    <h2 class="reveal d2">Four key <em>systems terms</em></h2>
-    <div class="vocab reveal d3" data-vocab style="flex:1;grid-auto-rows:1fr"></div>
+    <h2 class="reveal d2">Five key <em>systems terms</em></h2>
+    <div class="vocab reveal d3" data-vocab></div>
   </div>
 </section>
 <!-- 3. WARM-UP POLL -->
@@ -537,7 +538,7 @@
 <script src="../../shared/deck.js?v=2026-10-30b"></script>
 <script type="module">
 import { connect } from '../../shared/live.js';
-import { loadSession, fill, termList } from '../../shared/course.js';
+import { loadSession, fill, renderTerms } from '../../shared/course.js?v=2026-12-30';
 
 const LECTURE = 'm1-s2';
 const $ = (s, r = document) => r.querySelector(s);
@@ -545,42 +546,8 @@ const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
 const say = (el, msg, kind = '') => { if (el) { el.textContent = msg; el.className = `status ${kind}`; } };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-/* === FLIP CARDS === */
-const flipCard = ({ term, definition, example }, icon = '') => `
-  <div class="vcard" tabindex="0" role="button" aria-label="${esc(term)}: show example">
-    <div class="in">
-      <div class="f"><h4${icon ? ' class="ih"' : ''}>${icon}${esc(term)}</h4><p>${esc(definition)}</p><span class="hint">Tap for example</span></div>
-      <div class="b"><h4>Example</h4><p>${esc(example)}</p></div>
-    </div>
-  </div>`;
-function wireFlips(root) {
-  $$('.vcard', root).forEach(c => {
-    const flip = () => c.classList.toggle('flip');
-    c.addEventListener('click', flip);
-    c.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); flip(); } });
-  });
-}
-
-/* === COURSE DATA === Today's four glossary terms (null = use the course glossary text).
-   [term, icon, tone, definition, example] */
-const KEY_TERMS = [
-  ['Earth as a System', 'earth', 'green', null, null],
-  ['SETs (Socio-Ecological-Technological Systems)', 'layers', 'gold', null, null],
-  ['Feedback Loop (introduced)', 'cycle', 'sky', null, null],
-  ['Resilience', 'shield', '', null, null],
-];
-function showTerms({ course }) {
-  const gloss = termList(course);
-  const cards = KEY_TERMS.map(([term, i, tone, definition, example]) => {
-    const g = gloss.find(x => x.term === term);
-    const name = term.replace(/ \(.*\)$/, '');
-    const t = definition ? { term, definition, example } : { term: name, definition: g.definition, example: g.example };
-    return flipCard(t, `<span class="ico sm ${tone}"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span>`);
-  });
-  $('[data-vocab]').innerHTML = cards.join('');
-  wireFlips($('[data-vocab]'));
-}
-loadSession(LECTURE).then(d => { fill(document, d); showTerms(d); }).catch(() => {
+/* === COURSE DATA === key terms come from this session's terms in course.json */
+loadSession(LECTURE).then(d => { fill(document, d); renderTerms($('[data-vocab]'), d.keyTerms); }).catch(() => {
   $('[data-vocab]').innerHTML = '<p class="small mute">Open this page from GitHub Pages or a local web server to load the glossary.</p>';
 });
 
