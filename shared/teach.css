@@ -74,6 +74,11 @@
 /* === SLATE CORNER === */
 .deck-stage .slide.tl.tl-corner::after,.deck-stage .slide.tl.tl-module::after{content:"";position:absolute;right:0;top:0;width:360px;height:96px;background:var(--S);clip-path:polygon(0 0,100% 0,100% 100%,36% 100%);z-index:0}
 
+/* photo captions always stay visible */
+.deck-stage .slide.tl .fig.pic{display:flex;flex-direction:column}
+.deck-stage .slide.tl .fig.pic>img{flex:1 1 0;min-height:0}
+.deck-stage .slide.tl .fig.pic>figcaption{flex:none}
+
 /* === MODULE OPENER === */
 .deck-stage .slide.tl.tl-module{background:var(--grid),#355354}
 .deck-stage .slide.tl-module .content{display:grid;grid-template-columns:580px 1fr;gap:60px;left:150px;right:120px;top:110px;bottom:70px}
@@ -97,6 +102,9 @@
 .webapp .slide.tl-terms:not(.ref) .vcard .b{background:var(--D)}
 .deck-stage .slide.tl-terms .vcard h4{color:var(--D)}
 
+.webapp .slide.tl:not(.ref) .vocab:has(.vcard:nth-child(6)) .vcard .f{padding-top:18px;padding-bottom:10px}
+.webapp .slide.tl:not(.ref) .vocab:has(.vcard:nth-child(6)) .vcard .f h4{margin-bottom:6px}
+.webapp .slide.tl:not(.ref) .vocab:has(.vcard:nth-child(7)) .vcard .f p{zoom:.94}
 /* seven or eight cards: tighter lines so the hint line fits */
 .webapp .slide.tl-terms:not(.ref) .vocab:has(.vcard:nth-child(7)) .vcard p{line-height:1.3}
 
