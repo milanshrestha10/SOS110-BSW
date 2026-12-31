@@ -56,8 +56,9 @@
 .webapp .slide:not(.ref) .vcard .hint{font-size:20px}
 
 /* --- everything you tap is red --- */
-.webapp .slide:not(.ref) .btn,.webapp .slide:not(.ref) .rbtn{background:var(--red);color:#fff;border-radius:999px;font:700 26px var(--body);letter-spacing:.02em;transition:transform .16s var(--ease),background .2s}
-.webapp .slide:not(.ref) .btn:hover{background:var(--red-d)}
+.webapp .slide:not(.ref) .btn,.webapp .slide:not(.ref) .rbtn{background:var(--cta);color:var(--cta-ink);border-radius:999px;font:700 26px var(--body);letter-spacing:.02em;transition:transform .16s var(--ease),background .2s}
+.webapp .slide:not(.ref) .btn:hover{background:var(--cta-h)}
+.webapp .slide:not(.ref) .btn.on{background:var(--red);color:#fff}
 .webapp .slide:not(.ref) .btn:active{transform:scale(.97)}
 .webapp .slide:not(.ref) .btn.ghost{background:#fff;color:var(--red);border:2px solid var(--red)}
 .webapp .slide:not(.ref) .btn.ghost:hover{background:var(--red);color:#fff}
