@@ -120,3 +120,6 @@ Two extra series reproduce reference decks exactly, with their own fonts and col
 - **Gesture series** (12 layouts): teal, blue and green gradients, Open Sans and Josefin Sans.
 
 Web preview: `lectures/design-system-reference-layouts/` (22 slides). Editable PowerPoint files are in the project files under `templates/`: `SOS110-Gold-Series.pptx` and `SOS110-Gesture-Series.pptx`. The photos are stand-ins from the lectures. The generator spec is kept in the project files so layouts can be extended.
+
+## Brand versions of reference layouts (design ideas only)
+`lectures/design-system-brand-layouts/` has 24 slides: the Pitch Deck (gold) and Gesture layouts redrawn in the Milan Brand colors and fonts (Alabaster, Slate/Deep Teal, Ochre CTA with Ink text; Inter Tight ExtraBold, Inter, Lora), plus two Magic Morph ideas (slanted panel with laptop, slanted card with slanted photo frames). PowerPoint versions: `SOS110-Brand-Pitch-Layouts.pptx`, `SOS110-Brand-Pattern-Layouts.pptx`, `SOS110-Brand-Slant-Layouts.pptx` in project files `templates/`.
