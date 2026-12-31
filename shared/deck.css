@@ -322,7 +322,12 @@ body.deck-embed .deck-side,body.deck-embed .deck-controls,body.deck-embed .deck-
 .slide.visible .hero-img{opacity:1;transform:none}
 .hero-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(245,247,246,.97) 0%,rgba(245,247,246,.93) 36%,rgba(245,247,246,.62) 56%,rgba(245,247,246,.12) 76%,rgba(245,247,246,0) 88%)}
 .hero-text{position:absolute;left:140px;top:120px;width:1020px;color:var(--ink)}
-.hero-lockup{display:flex;align-items:center;gap:30px}
+.hero-lockup{display:flex;align-items:center;gap:30px;margin-bottom:84px}
+.hero-lockup.sm{gap:24px;margin-bottom:56px}
+.hero-lockup.sm img{width:124px}
+.hero-lockup.sm b{font-size:26px;margin-bottom:8px}
+.hero-lockup.sm span{font-size:44px}
+.hero-text:has(.hero-lockup.sm){top:84px}
 .hero-lockup img{width:170px;height:auto;flex:none}
 .hero-lockup b{display:block;font:700 34px/1 var(--display);letter-spacing:.06em;color:var(--quiet,#586869);margin-bottom:10px}
 .hero-lockup span{display:block;font:800 56px/1.05 var(--display);letter-spacing:-.01em;color:var(--deep,#355354)}
