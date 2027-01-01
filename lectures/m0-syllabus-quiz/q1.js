@@ -132,12 +132,12 @@
 [
 "How many points is the Final Project worth?",
 [
-"200 points",
+"180 points",
 "100 points",
 "50 points",
 "400 points"
 ],
-"The Final Project is 20 percent of the grade, or 200 points."
+"The Final Project is 18 percent of the grade, or 180 points."
 ],
 [
 "How many midterm tests are there, and what is each worth?",
@@ -177,7 +177,7 @@
 "Group posters for each module",
 "Short essays on the textbook"
 ],
-"There are 2 decision exercises, in Modules 2 and 5, each worth 80 points."
+"There are 2 decision exercises, in Modules 2 and 5, each worth 60 points: 50 for the video and 5 for each of 2 comments."
 ],
 [
 "In which modules are the What Would You Do? Exercises?",
@@ -192,12 +192,12 @@
 [
 "How many points is each Knowledge Check chapter worth?",
 [
-"10 points",
+"15 points",
 "5 points",
 "20 points",
 "50 points"
 ],
-"Knowledge Check covers 20 textbook chapters at 10 points each, plus 2 subject quizzes."
+"The Knowledge Check covers 20 textbook chapters at 15 points each, 300 points in all."
 ],
 [
 "How many textbook chapters are part of the Knowledge Check?",
@@ -212,22 +212,22 @@
 [
 "How much of the Final Project grade is the presentation?",
 [
-"120 of 200 points",
-"40 of 200 points",
-"20 of 200 points",
-"10 of 200 points"
+"100 of 180 points",
+"50 of 180 points",
+"20 of 180 points",
+"10 of 180 points"
 ],
-"Milestone 1 is 10, Milestone 2 is 40, the presentation is 120, and peer comments and reflection are 20."
+"Milestone 1 is 10, Milestone 2 is 50, the presentation is 100, and 2 or more comments are 20."
 ],
 [
 "What is Milestone 2 of the Final Project worth?",
 [
-"40 points",
+"50 points",
 "10 points",
-"120 points",
-"200 points"
+"100 points",
+"180 points"
 ],
-"Milestone 1 is worth 10 points and Milestone 2 is worth 40 points."
+"Milestone 1 is worth 10 points and Milestone 2 is worth 50 points."
 ],
 [
 "What does the unit called Earth's Systems cover?",
@@ -292,12 +292,12 @@
 [
 "How many Module Exercises are there, and how many points are they worth?",
 [
-"Seven exercises, 140 points",
 "Five exercises, 100 points",
+"Seven exercises, 140 points",
 "Ten exercises, 200 points",
-"Seven exercises, 70 points"
+"Five exercises, 50 points"
 ],
-"In-class work is 7 Module Exercises (140 points) plus Activities (80 points)."
+"In-class work is 5 Module Exercises (100 points) plus Activities (100 points)."
 ],
 [
 "What does Module 7 end with?",

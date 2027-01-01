@@ -8,48 +8,82 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared/deck.css?v=2026-12-31b">
-<style>
-.uh{font:800 40px/1.1 var(--display);color:var(--Blue);margin:6px 0 12px}
-.mrows{display:flex;flex-direction:column;gap:18px;flex:1;margin-bottom:56px}
-.mrow{display:flex;align-items:center;gap:26px;background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:20px 30px;flex:1}
-.mnum{flex:none;width:72px;height:72px;border-radius:50%;background:var(--Blue);color:var(--paper);font:800 40px/72px var(--display);text-align:center}
-.mt{flex:1}.mt h3{font:800 34px/1.15 var(--display);color:var(--Blue)}.mt p{font-size:25px;line-height:1.4;color:var(--mute);margin-top:4px}.mt .rv{color:var(--Green)}
-.flag{flex:none;background:var(--accent);color:var(--ink);font:700 21px var(--body);padding:10px 18px;border-radius:999px}
-.more{flex:none;font:700 22px var(--body);border:2px solid var(--Blue);color:var(--Blue);background:transparent;border-radius:999px;padding:10px 24px;cursor:pointer;transition:transform .2s var(--ease),background .2s}
-.more:hover{background:var(--Blue);color:var(--paper)}.more:active{transform:scale(.97)}
-.mpop{position:absolute;inset:0;background:rgba(30,40,41,.62);display:none;align-items:center;justify-content:center;z-index:20}
-.mpop.on{display:flex}
-.mbox{position:relative;width:1380px;background:#fff;border-radius:22px;border-top:10px solid var(--accent);padding:44px 56px}
-.mbox h3{font:800 52px/1.08 var(--display);color:var(--Blue);margin:8px 0 12px}
-.mq{font-size:29px;line-height:1.4;color:var(--mute);margin-bottom:22px}
-.mbox .tag{font:700 20px var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-.mbox .lab{display:block;font:700 20px var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--Blue);margin-bottom:6px}
-.mbox ul.clean{font-size:28px}
-.mx{position:absolute;right:22px;top:18px;width:56px;height:56px;border-radius:50%;border:0;background:var(--Blue);color:#fff;font:400 38px/56px var(--body);cursor:pointer}
-.gt{width:100%;border-collapse:collapse;font-size:32px;background:#fff;border-radius:14px;overflow:hidden}
-.gt th{background:var(--Blue);color:#fff;font:700 24px var(--body);letter-spacing:.1em;text-transform:uppercase;text-align:left;padding:20px 28px}
-.gt td{padding:22px 28px;border-top:2px solid var(--paper-2)}.gt td:nth-child(n+2),.gt th:nth-child(n+2){text-align:right}
-.gt .tot td{font-weight:800;background:var(--paper-2);color:var(--Blue)}
-.pts .card{display:flex;flex-direction:column}.pts h3{font:800 34px var(--display);color:var(--Blue)}.pts p{font-size:25px}
-.pn{font:800 64px/1 var(--display);color:var(--accent);margin-bottom:6px}
-.content.fill>.grid{flex:1;grid-auto-rows:1fr;align-items:stretch}
-.content.fill>.grid .card{display:flex;flex-direction:column;justify-content:flex-start;padding-top:44px}
-.content.fill>.grid .card p{font-size:30px;line-height:1.45}
-.content.fill>.grid .card .tag{font-size:19px}
-.content.fill>ol.num,.content.fill>ul.clean{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;font-size:36px!important;margin:10px 0 0}
-.content.fill>ol.num li,.content.fill>ul.clean li{margin:0}
-.content.fill>.lead{font-size:36px}
-.gt{flex:1}.gt td{font-size:36px;padding:30px 32px}
-.pts{grid-template-columns:repeat(6,1fr)!important}.pts .card{grid-column:span 2}.pts .card.w{grid-column:span 3}
-.pts p{font-size:25px!important;line-height:1.35}
-.uh{font-size:46px}
-.content.fill>.grid:not(.pts) .card p{font-size:36px!important;line-height:1.4}
-.content.fill>.grid:not(.pts) .card p.small{font-size:30px!important;margin-top:14px}
-.content.fill>.grid.g4 .card p{font-size:33px!important}
-.mrows{gap:14px!important}.mrow{padding:12px 28px!important}
-</style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
 <link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
+<style>
+/* Syllabus slides in the SOS110 teaching layouts. Each slide: .slide.tl.sy + its own layout class. */
+.deck-stage .slide.tl.sy{overflow:hidden}
+.deck-stage .slide.tl.sy .content{left:0;right:0;top:0;bottom:0;display:block}
+.sy .ph{position:absolute;max-width:none;max-height:none;object-fit:cover}
+.sy .pn{position:absolute;background:var(--grid),var(--D);color:#fff}
+.sy .pn.sl{background:var(--S)}
+.sy .ab{position:absolute}
+.deck-stage .slide.tl.sy h2{margin:0;font-size:80px;line-height:1.05}
+.deck-stage .slide.tl.sy .k{margin-bottom:14px}
+.deck-stage .slide.tl.sy .wh h2,.deck-stage .slide.tl.sy .wh{color:#fff}
+.deck-stage .slide.tl.sy .wh h2 em{color:var(--OL)}.deck-stage .slide.tl.sy .wh .k{color:#F6EADC}
+.deck-stage .slide.tl.sy.dk .rail b{color:var(--OL)}.deck-stage .slide.tl.sy.dk .rail span{color:#fff}
+.sy .lb{font:800 34px/1.2 var(--display);color:var(--D)}.sy .tx{font-size:30px;line-height:1.4;color:var(--INK)}
+.sy .pn .lb{color:var(--OL)}.sy .pn .tx{color:#fff}
+.sy .cr{position:absolute;font-size:18px;color:#fff;background:rgba(30,40,41,.72);padding:5px 12px}
+.sy .cut{position:absolute;background:var(--S)}
+/* 2 professor */
+.s-prof .say{left:150px;top:270px;width:1040px}.deck-stage .slide.tl.sy.s-prof .say h2{font-size:104px;margin-bottom:56px}
+.s-prof .say p{font:800 54px/1.28 var(--display);letter-spacing:-.01em}.s-prof .say p b{color:var(--OL);font-weight:800}
+.s-prof .who{left:1400px;top:470px;width:420px}.s-prof .who div+div{border-top:2px solid rgba(255,255,255,.55);margin-top:30px;padding-top:30px}
+.s-prof .who .lb{color:#F6EADC}.s-prof .who .tx{font-size:31px;color:#fff}
+/* numbered lists */
+.sy .nl{list-style:none;margin:0;padding:0}.sy .nl li{display:flex;gap:28px;align-items:flex-start;font-size:34px;line-height:1.38}
+.sy .nl li>b:first-child{flex:none;width:58px;height:58px;border-radius:50%;background:var(--D);color:#fff;font:800 30px/58px var(--display);text-align:center}
+.sy .nl li:nth-child(2)>b:first-child{background:var(--S)}.sy .nl li:nth-child(3)>b:first-child{background:var(--O);color:var(--INK)}
+.sy .nl li+li{margin-top:34px;padding-top:34px;border-top:2px solid #C9D8D8}
+/* 4 units */
+.s-unit .u{top:360px;width:390px}.s-unit .u img{width:100%;height:280px;object-fit:cover;max-width:none;clip-path:polygon(14% 0,100% 0,86% 100%,0 100%)}
+.s-unit .u .tg{font:700 24px var(--body);color:var(--mute);margin:28px 0 8px}.s-unit .u h3{font:800 42px/1.1 var(--display);margin:0 0 14px;color:var(--D)}
+.s-unit .u p{font-size:29px;line-height:1.38}
+/* 5 topics */
+.s-topic .t{display:grid;grid-template-columns:1fr 1fr;gap:44px 60px}.s-topic .t>div{display:flex;gap:24px}
+.s-topic .t i{flex:none;width:56px;font:800 38px/1.1 var(--display);font-style:normal;color:#94612A}.s-topic .t h3{font:800 34px/1.15 var(--display);margin:0 0 8px;color:var(--D)}.s-topic .t p{font-size:29px;line-height:1.36}
+/* 6 outcomes */
+.s-out ul{list-style:none;margin:0;padding:0}.s-out li{position:relative;padding-left:66px;font-size:32px;line-height:1.34;color:#fff}.s-out li+li{margin-top:34px}
+.s-out li::before{content:"";position:absolute;left:0;top:1px;width:42px;height:42px;border-radius:50%;background:var(--OL)}
+.s-out li::after{content:"";position:absolute;left:12px;top:11px;width:17px;height:9px;border:solid var(--INK);border-width:0 0 4px 4px;transform:rotate(-45deg)}
+/* 7, 8 roadmap */
+.s-map .r{display:flex;align-items:center;gap:30px;border-top:3px solid var(--S);padding:0}
+.s-map .r:last-child{border-bottom:3px solid var(--S)}
+.s-map .r .n{flex:none;width:84px;font:800 72px/1 var(--display);color:var(--D)}.s-map .r:nth-child(even) .n{color:var(--S)}
+.s-map .r .m{flex:1}.s-map .r h3{font:800 35px/1.15 var(--display);margin:0 0 6px;color:var(--INK)}.s-map .r p{font-size:25px;line-height:1.36;color:var(--mute)}.s-map .r .rv{color:var(--D)}
+.s-map .e{flex:none;width:190px;display:flex;flex-direction:column;gap:12px;align-items:stretch;text-align:center}
+.sy .flag{background:#F6EADC;color:var(--INK);font:700 21px/1.2 var(--body);padding:9px 10px}
+.sy .more{font:700 24px var(--body);border:0;border-radius:999px;background:var(--cta);color:var(--cta-ink);padding:12px 20px;cursor:pointer;transition:transform .2s var(--ease),background .2s}
+.sy .more:hover{background:var(--cta-h)}.sy .more:active{transform:scale(.97)}.sy .more:focus-visible{outline:4px solid var(--D);outline-offset:3px}
+/* 9 chart */
+.s-chart .bar{position:absolute;bottom:250px;width:180px}.s-chart .bar b{position:absolute;left:0;right:0;bottom:100%;text-align:center;font:800 56px/1.3 var(--display);color:var(--INK)}
+.s-chart .nm{position:absolute;top:846px;width:214px;text-align:center;font-size:26px;line-height:1.25;font-weight:600}.s-chart .nm span{display:block;font-weight:400;color:var(--mute);margin-top:6px}
+.s-chart .gl{position:absolute;left:130px;width:1130px;height:2px;background:#DCE7E7}.s-chart .gy{position:absolute;left:60px;width:60px;text-align:right;font-size:22px;color:var(--mute)}
+/* 10 table */
+.s-tab table{width:100%;border-collapse:collapse;background:#fff}.s-tab th{text-align:left;font:700 25px var(--body);padding:16px 28px;white-space:nowrap;color:#fff}
+.s-tab th{background:#466E6F}
+.s-tab td{padding:17px 28px;font-size:29px;line-height:1.32;border-top:2px solid #DCE7E7;vertical-align:middle}
+.s-tab td:first-child{font:800 31px/1.2 var(--display);color:var(--D);width:400px}.s-tab td:nth-child(2){font:800 46px/1 var(--display);color:var(--D);width:160px}.s-tab td:nth-child(3){width:180px;font-weight:700;white-space:nowrap}
+.s-tab tr.tot td{background:var(--D);color:#fff;border:0}.s-tab tr.tot td:nth-child(2){color:var(--OL)}
+/* 11 cards */
+.s-card .c{position:absolute;width:520px;height:400px;padding:38px 40px;background:var(--D);color:#fff;display:flex;flex-direction:column}
+.s-card .c.s{background:#466E6F}.s-card .c .ic{width:64px;height:64px;border-radius:50%;background:var(--OL);color:var(--INK);display:grid;place-items:center;margin-bottom:26px}.s-card .c .ic svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.s-card .c p{font-size:31px;line-height:1.38}.s-card .c .ft{margin-top:auto;border-top:2px solid rgba(255,255,255,.5);padding-top:16px;font:800 30px var(--display)}
+/* 12 policies */
+.s-pol .q{display:grid;grid-template-columns:1fr 1fr;gap:44px 56px}.s-pol .q .lb{margin-bottom:10px;font-size:38px}.s-pol .q .tx{font-size:31px}
+/* details pop-up */
+.mpop{position:absolute;inset:0;background:rgba(30,40,41,.62);display:none;align-items:center;justify-content:center;z-index:20}
+.mpop.on{display:flex}
+.mbox{position:relative;width:1380px;background:#fff;border-top:10px solid var(--O);padding:44px 56px}
+.deck-stage .slide.tl.sy .mbox h3{font:800 52px/1.08 var(--display);color:var(--D);margin:8px 0 12px}
+.mq{font-size:30px;line-height:1.4;color:var(--mute);margin-bottom:22px}
+.mbox .tag{font:700 24px var(--body);color:#94612A}
+.mbox .lab{display:block;font:700 26px var(--body);color:var(--D);margin-bottom:6px}
+.mbox ul.clean{font-size:28px}
+.mx{position:absolute;right:22px;top:18px;width:56px;height:56px;border-radius:50%;border:0;background:var(--D);color:#fff;font:400 38px/56px var(--body);cursor:pointer}
+</style>
 </head>
 <body>
 <div class="deck-viewport"><main class="deck-stage webapp anim-pics roomy" id="deckStage">
@@ -65,101 +99,76 @@
   </div>
 </section>
 
-<section class="slide tl tl-band">
+<section class="slide tl sy s-prof dk">
   <div class="rail"><b>02</b><span>Your professor</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">About your professor</div>
-    <h2 class="reveal d2">Dr. Milan <em>Shrestha</em></h2></div>
-    <div class="tl-b">
-    <div class="grid g3">
-      <div class="card accent reveal d3"><span class="tag">Role</span><p>Instructor, SOS 110</p></div>
-      <div class="card green reveal d3"><span class="tag">Teaching focus</span><p>Helping students see how social, ecological, and technological systems connect, and how to act on that understanding.</p></div>
-      <div class="card gold reveal d4"><span class="tag">Contact</span><p>mshrest1@asu.edu</p><p class="mute small">Reach out about course questions, assignments, and your final project.</p></div>
-    </div>
-    </div>
+  <div class="content">
+    <div class="pn" style="left:0;top:0;width:1320px;height:1080px"></div>
+    <div class="pn sl" style="left:1320px;top:0;width:600px;height:1080px;background:#466E6F"></div>
+    <div class="cut" style="left:1320px;top:0;width:600px;height:330px;background:#355354;clip-path:polygon(0 0,100% 0,100% 30%,0 100%)"></div>
+    <div class="ab say wh"><div class="k reveal">About your professor</div><h2 class="reveal d2">Dr. Milan <em>Shrestha</em></h2>
+      <p class="reveal d3">Helping students see how <b>social, ecological, and technological systems</b> connect, and how to act on that understanding.</p></div>
+    <div class="ab who reveal d4"><div><div class="lb">Role</div><p class="tx">Instructor, SOS 110</p></div>
+      <div><div class="lb">Contact</div><p class="tx" style="font-weight:700">mshrest1@asu.edu</p><p class="tx" style="margin-top:12px">Reach out about course questions, assignments, and your final project.</p></div></div>
   </div>
 </section>
 
-<section class="slide tl tl-corner">
+<section class="slide tl sy s-about dk">
   <div class="rail"><b>03</b><span>The course</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">The course</div>
-    <h2 class="reveal d2">What is this course <em>about</em>?</h2></div>
-    <div class="tl-b">
-    <p class="lead reveal d2">An overview of how social, ecological, and technological systems interact to support the health of Earth’s natural systems.</p>
-    <ol class="num reveal d3" style="font-size:31px;margin-top:20px">
-      <li>We explore ecosystems and the life-supporting systems of <b>air, water, land, and biodiversity</b>.</li>
-      <li>We study how human decision-making and activities <b>affect these systems</b>, and how they shape our shared futures.</li>
-      <li>You apply sustainability ideas to <b>real questions</b>, through a final project that proposes solutions.</li>
-    </ol>
-    </div>
+  <div class="content">
+    <img class="ph" src="img/river.jpg" alt="A river winding through forest to the sea" style="left:0px;top:0px;width:720px;height:1080px;">
+    <div class="cut" style="left:0;top:0;width:560px;height:200px;clip-path:polygon(0 0,100% 0,55% 100%,0 100%)"></div>
+    <div class="cut" style="left:1560px;top:960px;width:360px;height:120px;clip-path:polygon(36% 0,100% 0,100% 100%,0 100%)"></div>
+    <span class="cr" style="left:20px;bottom:20px">Photo: PureStock / Alamy Stock Photo</span>
+    <div class="ab" style="left:820px;top:110px;width:980px"><div class="k reveal">The course</div><h2 class="reveal d2">What is this course <em>about</em>?</h2>
+      <p class="lead reveal d2" style="margin:30px 0 46px">An overview of how social, ecological, and technological systems interact to support the health of Earth’s natural systems.</p>
+      <ol class="nl reveal d3"><li><b>1</b><span>We explore ecosystems and the life-supporting systems of <b>air, water, land, and biodiversity</b>.</span></li>
+      <li><b>2</b><span>We study how human decision-making and activities <b>affect these systems</b>, and how they shape our shared futures.</span></li>
+      <li><b>3</b><span>You apply sustainability ideas to <b>real questions</b>, through a final project that proposes solutions.</span></li></ol></div>
   </div>
 </section>
 
-<section class="slide tl tl-corner">
+<section class="slide tl sy s-unit tl-corner">
   <div class="rail"><b>04</b><span>Overview</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Course overview</div>
-    <h2 class="reveal d2">Seven modules, <em>four big units</em></h2></div>
-    <div class="tl-b">
-    <div class="grid g4" style="margin-top:8px">
-      <div class="card accent reveal d3"><span class="tag">Unit 1 · Modules 1–2</span><h3 class="uh">Foundations</h3><p>Sustainability thinking, the triple bottom line, and why healthy ecosystems matter.</p></div>
-      <div class="card green reveal d3"><span class="tag">Unit 2 · Modules 3–4</span><h3 class="uh">Earth’s Systems</h3><p>Air, water, land, and the cycles and feedbacks that keep them working.</p></div>
-      <div class="card gold reveal d4"><span class="tag">Unit 3 · Modules 5–6</span><h3 class="uh">Complex Challenges</h3><p>Food, energy, water, cities, health, and equity, and the trade-offs between them.</p></div>
-      <div class="card blue reveal d4"><span class="tag">Unit 4 · Module 7</span><h3 class="uh">Change and Leadership</h3><p>Indigenous knowledge, decision-making, policy, and sustainable futures.</p></div>
-    </div>
-    </div>
+  <div class="content">
+    <div class="ab" style="left:150px;top:120px"><div class="k reveal">Course overview</div><h2 class="reveal d2">Seven modules, <em>four big units</em></h2></div>
+    <div class="ab u reveal d3" style="left:150px"><img src="img/garden.jpg" alt="A person tending a vegetable garden"><div class="tg">Unit 1 · Modules 1–2</div><h3>Foundations</h3><p>Sustainability thinking, the triple bottom line, and why healthy ecosystems matter.</p></div>
+    <div class="ab u reveal d3" style="left:560px"><img src="img/canyon.jpg" alt="A river running through the Grand Canyon"><div class="tg">Unit 2 · Modules 3–4</div><h3>Earth’s Systems</h3><p>Air, water, land, and the cycles and feedbacks that keep them working.</p></div>
+    <div class="ab u reveal d4" style="left:970px"><img src="img/solar.jpg" alt="Workers installing solar panels"><div class="tg">Unit 3 · Modules 5–6</div><h3>Complex Challenges</h3><p>Food, energy, water, cities, health, and equity, and the trade-offs between them.</p></div>
+    <div class="ab u reveal d4" style="left:1380px"><img src="img/city-park.jpg" alt="Central Park surrounded by New York City"><div class="tg">Unit 4 · Module 7</div><h3>Change and Leadership</h3><p>Indigenous knowledge, decision-making, policy, and sustainable futures.</p></div>
   </div>
 </section>
 
-<section class="slide tl tl-band">
+<section class="slide tl sy s-topic dk">
   <div class="rail"><b>05</b><span>Key topics</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Key topics and concepts</div>
-    <h2 class="reveal d2">What we will <em>explore</em></h2></div>
-    <div class="tl-b">
-    <p class="lead reveal d2">Throughout the course, ending with Indigenous sustainability and policy:</p>
-    <ul class="clean reveal d3" style="font-size:31px">
-      <li>The <b>triple bottom line</b>, systems thinking, and environmental ethics</li>
-      <li><b>Ecosystem services</b>, biodiversity, and biomimicry</li>
-      <li>Life support from <b>air, water, and land</b>, and how people change them</li>
-      <li><b>Stocks and flows</b>, biogeochemical cycles, and climate change</li>
-      <li>The <b>food, energy, and water nexus</b> and the energy transition</li>
-      <li><b>Circular economy</b>, cities, environmental health, and justice</li>
-    </ul>
-    </div>
+  <div class="content">
+    <div class="pn" style="left:0;top:0;width:1920px;height:400px"></div>
+    <div class="ab wh" style="left:150px;top:112px;width:1500px"><div class="k reveal">Key topics and concepts</div><h2 class="reveal d2">What we will <em>explore</em></h2><p class="lead reveal d2" style="margin-top:22px;color:#fff">Throughout the course, ending with Indigenous sustainability and policy.</p></div>
+    <img class="ph" src="img/fields.jpg" alt="Green farm fields divided by hedges, seen from the air" style="left:150px;top:470px;width:500px;height:500px;">
+    <div class="ab t reveal d3" style="left:730px;top:488px;width:1060px"><div><i>01</i><div><h3>Triple bottom line</h3><p>Plus systems thinking and environmental ethics</p></div></div><div><i>02</i><div><h3>Ecosystem services</h3><p>Plus biodiversity and biomimicry</p></div></div><div><i>03</i><div><h3>Air, water, and land</h3><p>Life support, and how people change it</p></div></div><div><i>04</i><div><h3>Stocks and flows</h3><p>Plus biogeochemical cycles and climate change</p></div></div><div><i>05</i><div><h3>Food, energy, and water nexus</h3><p>Plus the energy transition</p></div></div><div><i>06</i><div><h3>Circular economy</h3><p>Plus cities, environmental health, and justice</p></div></div></div>
   </div>
 </section>
 
-<section class="slide tl tl-corner">
+<section class="slide tl sy s-out dk">
   <div class="rail"><b>06</b><span>Outcomes</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Learning outcomes</div>
-    <h2 class="reveal d2">What you will be <em>able to do</em></h2></div>
-    <div class="tl-b">
-    <p class="lead reveal d2">By the end of the course, you will be able to:</p>
-    <ol class="num reveal d3" style="font-size:29px">
-      <li>Explain how social, ecological, and technological systems connect.</li>
-      <li>Describe how Earth’s natural systems work and where their limits are.</li>
-      <li>Use systems thinking to examine sustainability challenges.</li>
-      <li>Weigh the social, economic, political, and cultural forces at play.</li>
-      <li>Evaluate and communicate solutions to real environmental and societal problems.</li>
-      <li>Build skills in systems analysis, ethical teamwork, and driving change.</li>
-    </ol>
-    </div>
+  <div class="content">
+    <img class="ph" src="img/desert-edge.jpg" alt="New homes at the edge of the desert near Phoenix" style="left:0px;top:0px;width:1080px;height:700px;">
+    <div class="cut" style="left:0;top:0;width:470px;height:170px;background:#355354;clip-path:polygon(0 0,100% 0,55% 100%,0 100%)"></div>
+    <div class="pn" style="left:1080px;top:0;width:840px;height:1080px"></div>
+    <div class="ab" style="left:150px;top:760px;width:880px"><div class="k reveal">Learning outcomes</div><h2 class="reveal d2">What you will be<br><em>able to do</em></h2></div>
+    <div class="ab wh" style="left:1160px;top:110px;width:660px"><p class="lb reveal d2" style="color:#D9A264;font-size:38px;margin-bottom:42px">By the end of the course, you will be able to:</p>
+    <ul class="reveal d3"><li>Explain how social, ecological, and technological systems connect.</li><li>Describe how Earth’s natural systems work and where their limits are.</li><li>Use systems thinking to examine sustainability challenges.</li><li>Weigh the social, economic, political, and cultural forces at play.</li><li>Evaluate and communicate solutions to real environmental and societal problems.</li><li>Build skills in systems analysis, ethical teamwork, and driving change.</li></ul></div>
   </div>
 </section>
 
-<section class="slide tl tl-corner">
+<section class="slide tl sy s-map dk">
   <div class="rail"><b>07</b><span>Curriculum</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Course curriculum · Part 1</div>
-    <h2 class="reveal d2">Modules <em>0 to 3</em></h2></div>
-    <div class="tl-b">
-    <div class="mrows reveal d3"><div class="mrow"><div class="mnum">0</div><div class="mt"><h3>Welcome and Course Introduction</h3><p>Welcome and Course Introduction</p></div></div><div class="mrow"><div class="mnum">1</div><div class="mt"><h3>Sustainability and Our Planet</h3><p>The Triple Bottom Line of Sustainability · Socio-ecological-technological systems in sustainability · Social sustainability · <b class="rv">Review: Systems thinking and SETs</b></p></div><button class="more" data-open="m1" aria-label="Details for module 1">Details</button></div><div class="mrow"><div class="mnum">2</div><div class="mt"><h3>Humans and Ecosystems</h3><p>Thermodynamics, energy, and matter · Biodiversity and other ecosystem services · Biomimicry and nature-inspired designs · <b class="rv">Review: Planetary boundaries and disruptions</b></p></div><button class="more" data-open="m2" aria-label="Details for module 2">Details</button></div><div class="mrow"><div class="mnum">3</div><div class="mt"><h3>Healthy Life-Supporting Systems</h3><p>Population and consumption · Water cycle and human impacts · Atmosphere, weather, and climate · <b class="rv">Review: Conservation of life-supporting systems</b></p></div><span class="flag">Mid-term Test 1</span><button class="more" data-open="m3" aria-label="Details for module 3">Details</button></div></div>
-    </div>
-  </div>
-<div class="mpop" id="pop-m1" role="dialog" aria-label="Module 1 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
+  <div class="content">
+    <img class="ph" src="img/garden.jpg" alt="A person tending a vegetable garden" style="left:0px;top:0px;width:560px;height:620px;">
+    <div class="pn" style="left:0;top:560px;width:560px;height:520px"></div>
+    <div class="cut" style="left:0;top:0;width:430px;height:150px;background:#355354;clip-path:polygon(0 0,100% 0,55% 100%,0 100%)"></div>
+    <div class="ab wh" style="left:80px;top:650px;width:440px"><div class="k reveal">Course curriculum<br>Part 1</div><h2 class="reveal d2" style="font-size:96px">Modules <em>0 to 3</em></h2></div>
+    <div class="ab reveal d3" style="left:640px;top:100px;width:1180px;height:890px;display:grid;grid-template-rows:150px 1fr 1fr 1fr"><div class="r"><div class="n">0</div><div class="m"><h3>Welcome and Course Introduction</h3></div><div class="e"></div></div><div class="r"><div class="n">1</div><div class="m"><h3>Sustainability and Our Planet</h3><p>The Triple Bottom Line of Sustainability · Socio-ecological-technological systems in sustainability · Social sustainability · <b class="rv">Review: Systems thinking and SETs</b></p></div><div class="e"><button class="more" data-open="m1" aria-label="Details for module 1">Details</button></div></div><div class="r"><div class="n">2</div><div class="m"><h3>Humans and Ecosystems</h3><p>Thermodynamics, energy, and matter · Biodiversity and other ecosystem services · Biomimicry and nature-inspired designs · <b class="rv">Review: Planetary boundaries and disruptions</b></p></div><div class="e"><button class="more" data-open="m2" aria-label="Details for module 2">Details</button></div></div><div class="r"><div class="n">3</div><div class="m"><h3>Healthy Life-Supporting Systems</h3><p>Population and consumption · Water cycle and human impacts · Atmosphere, weather, and climate · <b class="rv">Review: Conservation of life-supporting systems</b></p></div><div class="e"><span class="flag">Mid-term Test 1</span><button class="more" data-open="m3" aria-label="Details for module 3">Details</button></div></div></div>
+  </div><div class="mpop" id="pop-m1" role="dialog" aria-label="Module 1 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
 <span class="tag">Module 1</span><h3>Sustainability and Our Planet</h3><p class="mq">What does it mean to sustain something, and how does the social-ecological-technological systems (SETs) framework guide us?</p>
 <div class="g2 grid"><div><b class="lab">What you will learn</b><ul class="clean"><li>Triple bottom line sustainability</li><li>Systems thinking in sustainability</li><li>Externalities and socio-economic forces</li><li>Environmental ethics</li></ul></div>
 <div><b class="lab">What is due</b><ul class="clean"><li>InQuizitive 1 and 2</li><li>Review Exercise practice: learn to draw SETs</li><li>Video introduction</li></ul></div></div></div></div><div class="mpop" id="pop-m2" role="dialog" aria-label="Module 2 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
@@ -171,22 +180,21 @@
 <div><b class="lab">What is due</b><ul class="clean"><li>InQuizitive 6, 7 and 8</li><li>Library Tutorials confirmation</li><li>Mid-term Test 1 (Modules 1–3)</li></ul></div></div></div></div>
 </section>
 
-<section class="slide tl tl-band">
+<section class="slide tl sy s-map dk">
   <div class="rail"><b>08</b><span>Curriculum</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Course curriculum · Part 2</div>
-    <h2 class="reveal d2">Modules <em>4 to 7</em></h2></div>
-    <div class="tl-b">
-    <div class="mrows reveal d3"><div class="mrow"><div class="mnum">4</div><div class="mt"><h3>Systems Dynamics and Biogeochemical Cycles</h3><p>Geosphere, soil, and land use · Stocks-and-flows (systems dynamics) · Carbon cycle and climate change · <b class="rv">Review: Mapping a biogeochemical cycle</b></p></div><button class="more" data-open="m4" aria-label="Details for module 4">Details</button></div><div class="mrow"><div class="mnum">5</div><div class="mt"><h3>Complex Sustainability Challenges - 1</h3><p>Sustainable food systems · The FEWs nexus and energy systems · Green energy and energy equity · <b class="rv">Review: Complexity and cascading risks</b></p></div><button class="more" data-open="m5" aria-label="Details for module 5">Details</button></div><div class="mrow"><div class="mnum">6</div><div class="mt"><h3>Complex Sustainability Challenges - 2</h3><p>Waste management and circular economy · Urban ecology and cities · Environmental health and vulnerability · <b class="rv">Review: Equity and community resilience</b></p></div><span class="flag">Mid-term Test 2</span><button class="more" data-open="m6" aria-label="Details for module 6">Details</button></div><div class="mrow"><div class="mnum">7</div><div class="mt"><h3>Institutional Change and Leadership for Sustainability</h3><p>Indigenous sustainability · Human behavior and decision-making · Policy and governance · Sustainable futures and course recap · <b class="rv">Review: Systems analysis for sustainability</b></p></div><span class="flag">Final project presentation</span><button class="more" data-open="m7" aria-label="Details for module 7">Details</button></div></div>
-    </div>
-  </div>
-<div class="mpop" id="pop-m4" role="dialog" aria-label="Module 4 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
+  <div class="content">
+    <img class="ph" src="img/solar.jpg" alt="Workers installing solar panels" style="left:0px;top:0px;width:560px;height:620px;">
+    <div class="pn" style="left:0;top:560px;width:560px;height:520px"></div>
+    <div class="cut" style="left:0;top:0;width:430px;height:150px;background:#355354;clip-path:polygon(0 0,100% 0,55% 100%,0 100%)"></div>
+    <div class="ab wh" style="left:80px;top:650px;width:440px"><div class="k reveal">Course curriculum<br>Part 2</div><h2 class="reveal d2" style="font-size:96px">Modules <em>4 to 7</em></h2></div>
+    <div class="ab reveal d3" style="left:640px;top:100px;width:1180px;height:890px;display:grid;grid-template-rows:repeat(4,1fr)"><div class="r"><div class="n">4</div><div class="m"><h3>Systems Dynamics and Biogeochemical Cycles</h3><p>Geosphere, soil, and land use · Stocks-and-flows (systems dynamics) · Carbon cycle and climate change · <b class="rv">Review: Mapping a biogeochemical cycle</b></p></div><div class="e"><button class="more" data-open="m4" aria-label="Details for module 4">Details</button></div></div><div class="r"><div class="n">5</div><div class="m"><h3>Complex Sustainability Challenges - 1</h3><p>Sustainable food systems · The FEWs nexus and energy systems · Green energy and energy equity · <b class="rv">Review: Complexity and cascading risks</b></p></div><div class="e"><button class="more" data-open="m5" aria-label="Details for module 5">Details</button></div></div><div class="r"><div class="n">6</div><div class="m"><h3>Complex Sustainability Challenges - 2</h3><p>Waste management and circular economy · Urban ecology and cities · Environmental health and vulnerability · <b class="rv">Review: Equity and community resilience</b></p></div><div class="e"><span class="flag">Mid-term Test 2</span><button class="more" data-open="m6" aria-label="Details for module 6">Details</button></div></div><div class="r"><div class="n">7</div><div class="m"><h3>Institutional Change and Leadership for Sustainability</h3><p>Indigenous sustainability · Human behavior and decision-making · Policy and governance · Sustainable futures and course recap · <b class="rv">Review: Systems analysis for sustainability</b></p></div><div class="e"><span class="flag">Final project presentation</span><button class="more" data-open="m7" aria-label="Details for module 7">Details</button></div></div></div>
+  </div><div class="mpop" id="pop-m4" role="dialog" aria-label="Module 4 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
 <span class="tag">Module 4</span><h3>Systems Dynamics and Biogeochemical Cycles</h3><p class="mq">How do energy and materials move through natural and human systems?</p>
 <div class="g2 grid"><div><b class="lab">What you will learn</b><ul class="clean"><li>System dynamics, causal loops and pressure points</li><li>Biogeochemical cycles in sustaining Earth’s life forms</li><li>Climate science and socio-ecological impacts</li><li>Social responses to climate impacts</li></ul></div>
 <div><b class="lab">What is due</b><ul class="clean"><li>InQuizitive 9, 10 and 11</li><li>Review Exercise 2: Biogeochemical Cycles and Human Impacts</li></ul></div></div></div></div><div class="mpop" id="pop-m5" role="dialog" aria-label="Module 5 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
 <span class="tag">Module 5</span><h3>Complex Sustainability Challenges - 1</h3><p class="mq">How do food, energy, water, and climate interconnect, and what trade-offs shape the solutions?</p>
 <div class="g2 grid"><div><b class="lab">What you will learn</b><ul class="clean"><li>Historical changes in food and energy systems</li><li>Interconnectedness and complexity of sustainability issues</li><li>Examples of the food-energy-water nexus</li><li>Renewable energy and energy transition policies</li></ul></div>
-<div><b class="lab">What is due</b><ul class="clean"><li>InQuizitive 12, 13 and 14</li><li>Quiz: US Energy Transition</li><li>What Would You Do? Exercise 3</li><li>Research topic selection and presentation outline</li></ul></div></div></div></div><div class="mpop" id="pop-m6" role="dialog" aria-label="Module 6 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
+<div><b class="lab">What is due</b><ul class="clean"><li>InQuizitive 12, 13 and 14</li><li>Quiz: US Energy Transition</li><li>What Would You Do? Exercise 2</li><li>Research topic selection and presentation outline</li></ul></div></div></div></div><div class="mpop" id="pop-m6" role="dialog" aria-label="Module 6 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
 <span class="tag">Module 6</span><h3>Complex Sustainability Challenges - 2</h3><p class="mq">How do risk, health, and equity play out in communities, cities, and the economy, and how do we build resilience?</p>
 <div class="g2 grid"><div><b class="lab">What you will learn</b><ul class="clean"><li>Reducing waste and implementing a circular economy</li><li>Urban sustainability issues</li><li>Environmental health issues</li><li>Equity, justice and resilience</li></ul></div>
 <div><b class="lab">What is due</b><ul class="clean"><li>InQuizitive 15, 16 and 17</li><li>Quiz: Circular Economy</li><li>Mid-term Test 2 (Modules 4–6)</li></ul></div></div></div></div><div class="mpop" id="pop-m7" role="dialog" aria-label="Module 7 details"><div class="mbox"><button class="mx" aria-label="Close">×</button>
@@ -195,69 +203,47 @@
 <div><b class="lab">What is due</b><ul class="clean"><li>InQuizitive 18, 19 and 20</li><li>Quiz: Indigenous Sustainability</li><li>Review Exercise 3: Systems Analysis for Sustainability</li><li>Final project presentation</li><li>Final project reflection and peer feedback</li><li>Course evaluation</li></ul></div></div></div></div>
 </section>
 
-<section class="slide tl tl-corner">
+<section class="slide tl sy s-chart">
   <div class="rail"><b>09</b><span>Grading</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Grading</div>
-    <h2 class="reveal d2">Grading <em>at a glance</em></h2></div>
-    <div class="tl-b">
-    <table class="gt reveal d3"><tr><th>Assessment</th><th>% of grade</th><th>Canvas points</th></tr>
-    <tr><td>Knowledge Check (InQuizitive)</td><td>30%</td><td>300 pts</td></tr>
-    <tr><td>Midterm Tests</td><td>20%</td><td>200 pts</td></tr>
-    <tr><td>What Would You Do? Exercises</td><td>10%</td><td>100 pts</td></tr>
-    <tr><td>In-class Activities &amp; Exercises</td><td>20%</td><td>200 pts</td></tr>
-    <tr><td>Final Project</td><td>20%</td><td>200 pts</td></tr>
-    <tr class="tot"><td>Total</td><td>100%</td><td>1,000 pts</td></tr></table>
-    </div>
+  <div class="content">
+    <div class="ab reveal d3" style="left:0;top:0;width:1300px;height:1080px" role="img" aria-label="Bar chart of the grade: Knowledge Check 30%, Midterm Tests 20%, What Would You Do? Exercises 12%, In-class Activities and Exercises 20%, Final Project 18%"><div class="gl" style="top:830px"></div><div class="gy" style="top:814px">0%</div><div class="gl" style="top:630px"></div><div class="gy" style="top:614px">10%</div><div class="gl" style="top:430px"></div><div class="gy" style="top:414px">20%</div><div class="gl" style="top:230px"></div><div class="gy" style="top:214px">30%</div><div class="bar" style="left:167px;height:600px;background:#355354"><b>30%</b></div><div class="nm" style="left:150px">Knowledge Check<span>300 pts</span></div><div class="bar" style="left:391px;height:400px;background:#5F8B8C"><b>20%</b></div><div class="nm" style="left:374px">Midterm Tests<span>200 pts</span></div><div class="bar" style="left:615px;height:240px;background:#C88B4B"><b>12%</b></div><div class="nm" style="left:598px">What Would You Do?<span>120 pts</span></div><div class="bar" style="left:839px;height:400px;background:#5F8B8C"><b>20%</b></div><div class="nm" style="left:822px">In-class Activities &amp; Exercises<span>200 pts</span></div><div class="bar" style="left:1063px;height:360px;background:#355354"><b>18%</b></div><div class="nm" style="left:1046px">Final Project<span>180 pts</span></div></div>
+    <div class="pn sl" style="left:1330px;top:0;width:590px;height:620px;background:#466E6F"></div><div class="pn" style="left:1330px;top:620px;width:590px;height:460px"></div>
+    <div class="ab wh" style="left:1400px;top:270px;width:470px"><div class="k reveal">Grading</div><h2 class="reveal d2" style="font-size:88px">Grading<br>at a glance</h2></div>
+    <div class="ab wh reveal d4" style="left:1400px;top:690px;width:450px"><div style="font:800 110px/1 var(--display);color:#D9A264">1,000</div><div class="lb" style="color:#fff;margin:8px 0 24px">Canvas points in total</div><p class="tx" style="color:#fff">Regular attendance in class is essential to succeed.</p></div>
   </div>
 </section>
 
-<section class="slide tl tl-corner">
+<section class="slide tl sy s-tab dk">
   <div class="rail"><b>10</b><span>Grading</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Grading</div>
-    <h2 class="reveal d2">How the <em>points add up</em></h2></div>
-    <div class="tl-b">
-    <div class="grid g2 pts reveal d3">
-      <div class="card accent"><span class="pn">300</span><h3>Knowledge Check</h3><p>InQuizitive, S&amp;M Chapters 1 to 20 (20 × 15 pts each)</p></div>
-      <div class="card green"><span class="pn">200</span><h3>Midterm Tests</h3><p>2 exams × 100 pts each. Midterm 1 covers Modules 1 to 3. Midterm 2 covers Modules 4 to 6.</p></div>
-      <div class="card gold"><span class="pn">100</span><h3>What Would You Do?</h3><p>2 decision exercises (Modules 2 and 5) × 50 pts each: a video (40) and 2+ comments (5 each)</p></div>
-      <div class="card blue w"><span class="pn">200</span><h3>In-class Activities &amp; Exercises</h3><p>5 Module Exercises (20 pts each) plus Activities (100 pts)</p></div>
-      <div class="card accent w"><span class="pn">200</span><h3>Final Project</h3><p>Milestone 1 (10) + Milestone 2 (40) + Presentation (120) + 2+ comments (30). Full assignment instructions are in Canvas. Check each module and mark the deadlines.</p></div>
-    </div>
-    </div>
+  <div class="content">
+    <div class="pn" style="left:0;top:0;width:1920px;height:360px"></div>
+    <div class="ab wh" style="left:150px;top:112px;width:1000px"><div class="k reveal">Grading</div><h2 class="reveal d2">How the <em>points add up</em></h2></div>
+    <p class="ab wh tx reveal d2" style="left:1210px;top:138px;width:560px;color:#fff;font-size:28px">Full assignment instructions are in Canvas. Check each module and mark the deadlines.</p>
+    <div class="ab reveal d3" style="left:150px;top:294px;width:1620px"><table><tr><th>Assessment</th><th>% of grade</th><th>Canvas points</th><th>Structure and components</th></tr><tr><td>Knowledge Check (InQuizitive)</td><td>30%</td><td>300 pts</td><td>S&amp;M Chapters 1 to 20 (20 × 15 pts each)</td></tr><tr><td>Midterm Tests</td><td>20%</td><td>200 pts</td><td>2 exams × 100 pts each. Midterm 1: Modules 1 to 3. Midterm 2: Modules 4 to 6.</td></tr><tr><td>What Would You Do? (WWYD) Exercises</td><td>12%</td><td>120 pts</td><td>2 decision exercises (Modules 2 and 5), each with a video (50 pts) and 2+ comments (5 pts each)</td></tr><tr><td>In-class Activities &amp; Exercises</td><td>20%</td><td>200 pts</td><td>5 Module Exercises (20 pts each) +<br>Activities (100 pts)</td></tr><tr><td>Final Project</td><td>18%</td><td>180 pts</td><td>Milestone 1 (10) + Milestone 2 (50) +<br>Presentation (100) + 2+ comments (20)</td></tr><tr class="tot"><td>Total</td><td>100%</td><td>1,000 pts</td><td>Regular attendance in class is essential to succeed</td></tr></table></div>
   </div>
 </section>
 
-<section class="slide tl tl-band">
+<section class="slide tl sy s-card">
   <div class="rail"><b>11</b><span>Materials</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Materials</div>
-    <h2 class="reveal d2">Required <em>materials</em></h2></div>
-    <div class="tl-b">
-    <div class="grid g2">
-      <div class="card accent reveal d3"><span class="tag">Required textbook</span><p><b>Environmental Science and Sustainability</b>, 2nd ed.<br>Sherman &amp; Montgomery (2023) · W. W. Norton</p></div>
-      <div class="card green reveal d3"><span class="tag">Digital resources</span><p>Norton ebook and InQuizitive, available through the Norton link in Canvas</p></div>
-      <div class="card gold reveal d4"><span class="tag">Class tools</span><p>iClicker for attendance and polls · Canvas for modules, deadlines, and announcements</p></div>
-      <div class="card blue reveal d4"><span class="tag">Technology</span><p>A computer with internet, a webcam, and a microphone for assessments and videos</p></div>
-    </div>
-    </div>
+  <div class="content">
+    <div class="ab" style="left:150px;top:560px;width:500px"><div class="k reveal">Materials</div><h2 class="reveal d2">Required <em>materials</em></h2></div>
+    <div class="c s reveal d3" style="left:710px;top:110px"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v14M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg></div><p><b>Environmental Science and Sustainability</b>, 2nd ed.<br>Sherman &amp; Montgomery (2023) · W. W. Norton</p><div class="ft">Required textbook</div></div>
+    <div class="c  reveal d3" style="left:1260px;top:110px"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.700 1.700M14 11a5 5 0 0 0-7.500-.5l-3 3a5 5 0 0 0 7 7l1.700-1.700"/></svg></div><p>Norton ebook and InQuizitive, available through the Norton link in Canvas</p><div class="ft">Digital resources</div></div>
+    <div class="c  reveal d3" style="left:710px;top:540px"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div><p>iClicker for attendance and polls · Canvas for modules, deadlines, and announcements</p><div class="ft">Class tools</div></div>
+    <div class="c s reveal d3" style="left:1260px;top:540px"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9M2 20h20l-2-4H4z"/></svg></div><p>A computer with internet, a webcam, and a microphone for assessments and videos</p><div class="ft">Technology</div></div>
   </div>
 </section>
 
-<section class="slide tl tl-corner">
+<section class="slide tl sy s-pol dk">
   <div class="rail"><b>12</b><span>Policies</span></div>
-  <div class="content fill">
-    <div class="tl-a"><div class="k reveal">Policies</div>
-    <h2 class="reveal d2">Course <em>policies</em></h2></div>
-    <div class="tl-b">
-    <div class="grid g2">
-      <div class="card accent reveal d3"><span class="tag">Submitting work</span><p><b>Submit in Canvas.</b> Not by email, unless asked.</p></div>
-      <div class="card green reveal d3"><span class="tag">Late work</span><p>Late work is accepted only in documented emergencies, within 5 business days, with a 5% penalty per day.</p></div>
-      <div class="card gold reveal d4"><span class="tag">AI use</span><p><b>AI is a learning aid, not a substitute.</b> Disclose any use with an AI Use Statement at the end of your work.</p></div>
-      <div class="card blue reveal d4"><span class="tag">Deadlines</span><p>Deadlines use Arizona time. Arizona does not observe Daylight Saving Time.</p></div>
-    </div>
-    </div>
+  <div class="content">
+    <img class="ph" src="img/city-park.jpg" alt="Central Park surrounded by New York City" style="left:0px;top:0px;width:1920px;height:700px;object-position:50% 40%;">
+    <div class="cut" style="left:0;top:0;width:470px;height:170px;background:#355354;clip-path:polygon(0 0,100% 0,55% 100%,0 100%)"></div>
+    <div class="cut" style="left:0;top:700px;width:1920px;height:380px;background:#F5F7F6"></div>
+    <span class="cr" style="left:20px;top:650px">Photo: Central Park Conservancy</span>
+    <div class="ab" style="left:150px;top:760px;width:600px"><div class="k reveal">Policies</div><h2 class="reveal d2">Course <em>policies</em></h2></div>
+    <div class="pn" style="left:800px;top:400px;width:1120px;height:680px"></div>
+    <div class="ab q reveal d3" style="left:870px;top:464px;width:970px"><div class="wh"><div class="lb" style="color:#D9A264">Submitting work</div><p class="tx" style="color:#fff"><b>Submit in Canvas.</b> Not by email, unless asked.</p></div><div class="wh"><div class="lb" style="color:#D9A264">Late work</div><p class="tx" style="color:#fff">Accepted only in documented emergencies, within 5 business days, with a 5% penalty per day.</p></div><div class="wh"><div class="lb" style="color:#D9A264">AI use</div><p class="tx" style="color:#fff"><b>AI is a learning aid, not a substitute.</b> Disclose any use with an AI Use Statement at the end of your work.</p></div><div class="wh"><div class="lb" style="color:#D9A264">Deadlines</div><p class="tx" style="color:#fff">Deadlines use Arizona time. Arizona does not observe Daylight Saving Time.</p></div></div>
   </div>
 </section>
 
