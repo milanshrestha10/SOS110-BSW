@@ -45,8 +45,10 @@ button:disabled{background:#DCE5E5;color:#586869;cursor:not-allowed;transform:no
 .tag{display:inline-block;font:700 13px 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;border-radius:99px;padding:2px 10px;margin-right:8px}
 .tag.ok{background:#ECF2F2;color:var(--green)}.tag.no{background:#F6EADC;color:#1E2829}
 .why{color:var(--mute);font-size:18px;margin-top:6px}
+.note{background:#F6EADC;border-left:5px solid var(--gold);padding:12px 16px;margin:0 0 18px;font-size:18px}
+.verdict{display:inline-block;font:700 18px 'Inter',sans-serif;border-radius:99px;padding:6px 16px;margin-top:14px;background:#F6EADC;color:#1E2829}.verdict.ok{background:var(--green);color:#fff}
 .hist{margin-top:10px;color:var(--mute);font-size:17px}
-.back{margin-bottom:14px}
+.back{margin:18px 0 14px}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media(max-width:560px){h1{font-size:34px}.q{font-size:25px}.mod{grid-template-columns:1fr}}
@@ -56,7 +58,7 @@ button:disabled{background:#DCE5E5;color:#586869;cursor:not-allowed;transform:no
 <main class="wrap">
   <div class="kick">SOS110 · Syllabus</div>
   <h1>Syllabus quiz</h1>
-  <p class="lead">Every question comes straight from the course syllabus, so keep it open and look for the answer. Each attempt gives you 5 questions picked at random from a bank of 40. You have up to 3 attempts, and your best score counts.</p>
+  <p class="lead">Every question comes straight from the course syllabus, so keep it open and look for the answer. Each attempt has 5 questions. <b>You need 80% to pass, which is 4 out of 5.</b> You have up to 3 attempts, and your best score counts.</p><p class="lead" style="margin-top:-14px">The quiz adapts to you. If you answer wrong or click through too quickly, the next question gets harder. Take your time and answer correctly, and the questions ease up again. You cannot go back to change an answer.</p>
 
   <section id="home">
     <div class="group">Course syllabus</div><div class="mods" id="g1"></div>
@@ -68,7 +70,7 @@ button:disabled{background:#DCE5E5;color:#586869;cursor:not-allowed;transform:no
       <div class="kick" id="rkick"></div>
       <div class="bar"><i id="prog"></i></div>
       <div id="qbox"></div>
-      <div class="nav"><button class="quiet" id="prev" type="button">Back</button><button id="next" type="button">Next</button></div>
+      <div class="nav"><span class="meta" id="lvl" style="color:var(--mute);font-size:17px"></span><button id="next" type="button">Next</button></div>
     </div>
   </section>
 
@@ -77,6 +79,7 @@ button:disabled{background:#DCE5E5;color:#586869;cursor:not-allowed;transform:no
     <div class="card">
       <div class="kick" id="dkick"></div>
       <div class="score" id="dscore"></div>
+      <div class="verdict" id="dpass"></div>
       <p id="dmsg" style="color:var(--mute)"></p>
       <div class="nav"><button id="again" type="button">Start another attempt</button></div>
     </div>
@@ -85,18 +88,18 @@ button:disabled{background:#DCE5E5;color:#586869;cursor:not-allowed;transform:no
   </section>
 </main>
 
-<script src="q1.js?v=3"></script>
+<script src="q1.js?v=4"></script>
 <script>
 (function(){
 var TITLES={1:'Course syllabus: grading, attendance, late work, AI use, and communication'};
-var PICK=5,MAX=3,KEY='sos110-syllabus-quiz-v3';
+var PICK=5,MAX=3,KEY='sos110-syllabus-quiz-v4',PASS=4,RUSH=5000;
 var $=function(i){return document.getElementById(i)};
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
 function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 function mod(d,m){return d[m]||(d[m]={attempts:[],cur:null})}
 var cur=null; // {m, items:[{q,order,sel}], i}
-function show(id){['home','run','done'].forEach(function(s){$(s).hidden=s!==id});window.scrollTo(0,0)}
+function show(id){['home','run','done'].forEach(function(s){$(s).hidden=s!==id});[].forEach.call(document.querySelectorAll('.lead'),function(e){e.hidden=id!=='home'});window.scrollTo(0,0)}
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
 
 function home(){
@@ -107,7 +110,7 @@ function home(){
     var pips='';for(var k=0;k<MAX;k++)pips+='<span class="pip'+(k<used?' used':'')+'"></span>';
     var label=md.cur?'Resume attempt':(md.attempts.length>=MAX?'No attempts left':(md.attempts.length?'Start attempt '+(md.attempts.length+1):'Start'));
     var el=document.createElement('div');el.className='card mod';
-    el.innerHTML='<div><h3>'+esc(TITLES[m])+'</h3><div class="meta">'+(best>=0?'Best score '+best+' out of '+PICK+' · ':'')+md.attempts.length+' of '+MAX+' attempts finished</div><div class="pips" aria-hidden="true">'+pips+'</div></div><button data-m="'+m+'" '+(md.attempts.length>=MAX&&!md.cur?'disabled':'')+'>'+label+'</button>';
+    el.innerHTML='<div><h3>'+esc(TITLES[m])+'</h3><div class="meta">'+(best>=0?(best>=PASS?'Passed':'Not passed yet')+' · Best score '+best+' out of '+PICK+' · ':'')+md.attempts.length+' of '+MAX+' attempts finished</div><div class="pips" aria-hidden="true">'+pips+'</div></div><button data-m="'+m+'" '+(md.attempts.length>=MAX&&!md.cur?'disabled':'')+'>'+label+'</button>';
     $('g1').appendChild(el);
   }
   [].forEach.call(document.querySelectorAll('#home button[data-m]'),function(b){b.onclick=function(){start(+b.dataset.m)}});
@@ -117,31 +120,44 @@ function start(m){
   var d=load(),md=mod(d,m);
   if(!md.cur){
     if(md.attempts.length>=MAX)return;
-    /* one question from each topic, never one from an earlier attempt */
-    var bank=window.QB[m],seen={};md.attempts.forEach(function(a){a.items.forEach(function(x){seen[x.id]=1})});
-    var ids=shuffle([1,2,3,4,5].map(function(t){return shuffle(bank.map(function(_,i){return i}).filter(function(i){return bank[i][3]===t&&!seen[i]}))[0]}));
-    md.cur={items:ids.map(function(id){return{id:id,order:shuffle([0,1,2,3]),sel:-1}}),i:0};
+    md.cur={topics:shuffle([1,2,3,4,5]),items:[],i:0,lv:1};
+    md.cur.items.push(draw(m,md,md.cur,0));
     save(d);
   }
-  cur={m:m,items:md.cur.items,i:md.cur.i};render();show('run');
+  cur=md.cur;cur.m=m;shown=Date.now();render();show('run');
 }
-function persist(){var d=load(),md=mod(d,cur.m);md.cur={items:cur.items,i:cur.i};save(d)}
+/* next question: this attempt's next topic, at the current level or the nearest level left, never one seen before */
+function draw(m,md,c,why){
+  var bank=window.QB[m],seen={},t=c.topics[c.items.length];
+  md.attempts.forEach(function(a){a.items.forEach(function(x){seen[x.id]=1})});
+  var ids=shuffle(bank.map(function(_,i){return i}).filter(function(i){return bank[i][3]===t&&!seen[i]}));
+  ids.sort(function(a,b){return Math.abs(bank[a][4]-c.lv)-Math.abs(bank[b][4]-c.lv)||bank[b][4]-bank[a][4]});
+  return{id:ids[0],order:shuffle([0,1,2,3]),sel:-1,why:why,ms:0};
+}
+function persist(){var d=load(),md=mod(d,cur.m);md.cur=cur;save(d)}
+var LV=['','Standard question','Harder question','Hardest question'],shown=0;
 function render(){
   var it=cur.items[cur.i],q=window.QB[cur.m][it.id];
   $('rkick').textContent='Syllabus quiz · Attempt '+(mod(load(),cur.m).attempts.length+1)+' of '+MAX+' · Question '+(cur.i+1)+' of '+PICK;
   $('prog').style.width=((cur.i+1)/PICK*100)+'%';
-  var h='<div class="q">'+esc(q[0])+'</div><div class="opts">';
+  $('lvl').textContent=LV[q[4]];
+  var up=cur.i&&q[4]>window.QB[cur.m][cur.items[cur.i-1].id][4]?'This question is harder':'This question stays hard';
+  var h=(it.why===1?'<div class="note">'+up+' because your last answer was not correct. Check the syllabus and take your time.</div>':it.why===2?'<div class="note">'+up+' because you answered the last one very quickly. Read each choice before you decide.</div>':'')+'<div class="q">'+esc(q[0])+'</div><div class="opts">';
   it.order.forEach(function(o,k){h+='<button type="button" class="opt'+(it.sel===k?' sel':'')+'" data-k="'+k+'"><b>'+'ABCD'[k]+'</b><span>'+esc(q[1][o])+'</span></button>'});
   $('qbox').innerHTML=h+'</div>';
   [].forEach.call(document.querySelectorAll('.opt'),function(b){b.onclick=function(){it.sel=+b.dataset.k;persist();render()}});
-  $('prev').disabled=cur.i===0;
   $('next').textContent=cur.i===PICK-1?'Finish attempt':'Next';
   $('next').disabled=it.sel<0;
 }
-$('prev').onclick=function(){if(cur.i>0){cur.i--;persist();render()}};
 $('next').onclick=function(){
-  if(cur.i<PICK-1){cur.i++;persist();render();return}
-  finish();
+  var it=cur.items[cur.i];if(it.sel<0)return;
+  it.ms+=Date.now()-shown;
+  var right=it.order[it.sel]===0,rushed=it.ms<RUSH;
+  /* wrong or rushed: one level up. Right and careful: one level down. */
+  cur.lv=right&&!rushed?Math.max(1,cur.lv-1):Math.min(3,cur.lv+1);
+  if(cur.i===PICK-1){finish();return}
+  cur.items.push(draw(cur.m,mod(load(),cur.m),cur,!right?1:rushed?2:0));
+  cur.i++;persist();shown=Date.now();render();window.scrollTo(0,0);
 };
 function finish(){
   var score=0,rec=cur.items.map(function(it){var ok=window.QB[cur.m][it.id][1][it.order[it.sel]]&&it.order[it.sel]===0;if(ok)score++;return{id:it.id,order:it.order,sel:it.sel}});
@@ -152,8 +168,9 @@ function result(m,idx){
   var d=load(),md=mod(d,m),a=md.attempts[idx];cur={m:m};
   $('dkick').textContent='Syllabus quiz · Attempt '+(idx+1)+' of '+MAX;
   $('dscore').textContent=a.score+' / '+PICK;
+  var ok5=a.score>=PASS;$('dpass').textContent=(a.score/PICK*100)+'% · '+(ok5?'Passed':'Not passed yet. You need 80%.');$('dpass').className='verdict'+(ok5?' ok':'');
   var left=MAX-md.attempts.length,best=md.attempts.reduce(function(b,x){return Math.max(b,x.score)},0);
-  $('dmsg').textContent='Best score so far: '+best+' out of '+PICK+'. '+(left>0?'You have '+left+' attempt'+(left>1?'s':'')+' left. Each one draws a fresh set of questions.':'You have used all '+MAX+' attempts.');
+  $('dmsg').textContent='Best score so far: '+best+' out of '+PICK+'. '+(left>0?'You have '+left+' attempt'+(left>1?'s':'')+' left. Each one draws new questions.'+(best>=PASS?' You have passed, so another attempt is optional.':' Review the answers below before you try again.'):'You have used all '+MAX+' attempts.'+(best>=PASS?'':' Reread the syllabus sections below, then contact your TA.'));
   $('again').hidden=left<=0;$('again').onclick=function(){start(m)};
   var h='';a.items.forEach(function(it,n){
     var q=window.QB[m][it.id],ok=it.order[it.sel]===0;
@@ -163,7 +180,7 @@ function result(m,idx){
   });
   $('rev').innerHTML=h;show('done');
 }
-$('leave').onclick=home;$('home2').onclick=home;
+$('leave').onclick=function(){cur.items[cur.i].ms+=Date.now()-shown;persist();home()};$('home2').onclick=home;
 var p=new URLSearchParams(location.search).get('m');
 home();
 if(p&&TITLES[+p]){/* open the module list scrolled to that module */var b=document.querySelector('button[data-m="'+(+p)+'"]');if(b&&b.parentNode)b.parentNode.scrollIntoView()}

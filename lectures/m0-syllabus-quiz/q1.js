@@ -1,5 +1,5 @@
 /* SOS110 syllabus quiz bank: 40 questions drawn from the course syllabus, 8 per topic.
-   Each entry: [question, [options, the FIRST one is right], why, topic 1-5]. Each attempt draws one question per topic. */
+   Each entry: [question, [options, the FIRST one is right], why, topic 1-5, level 1-3]. Each attempt draws one question per topic; a wrong or rushed answer raises the level of the next one. */
 (window.QB=window.QB||{})[1]=[
  [
   "According to the course description, what is the main goal of this course?",
@@ -10,28 +10,7 @@
    "To study the history of the environmental movement around the world"
   ],
   "From the syllabus, Course Information: the goal is to understand Earth's natural systems and processes and \"to apply sustainability ideas to contemporary challenges.\"",
-  1
- ],
- [
-  "The course examines how social, ecological, and technological systems (SETs) interact. How would you study a water shortage this way?",
-  [
-   "Look at people, nature, and technology together",
-   "Look at nature first and leave the people out of it",
-   "Look for the one technology that can fix it",
-   "Look at each part alone and never compare them"
-  ],
-  "From the syllabus, Course Information: sustainability \"examines how social, ecological, and technological systems (SETs) interact.\"",
-  1
- ],
- [
-  "The syllabus says to treat it as a contract. What does that ask you to do?",
-  [
-   "Read it, follow it, and manage your own schedule",
-   "Sign it and turn it in before the first module",
-   "Wait for a reminder before each assignment is due",
-   "Suggest changes to any rules you do not agree with"
-  ],
-  "From the syllabus, How to Succeed: \"you are responsible for knowing course expectations and managing your own schedule.\"",
+  1,
   1
  ],
  [
@@ -43,17 +22,7 @@
    "A practice midterm, so you can skip the next review session"
   ],
   "From the syllabus, How to Succeed: complete readings and InQuizitive before class \"so lecture time becomes active analysis, debate, and collaborative problem solving.\"",
-  1
- ],
- [
-  "Why does the syllabus say that Canvas cannot replace coming to class?",
-  [
-   "Live discussions and group exercises teach what slides cannot",
-   "Canvas is used only to post the final grades for the course",
-   "Canvas can be opened only on the computers in our own classroom",
-   "Canvas is closed to students while the lectures are going on"
-  ],
-  "From the syllabus, How to Succeed: \"live discussions, group exercises, and real-time framing build insights that slides alone cannot replace.\"",
+  1,
   1
  ],
  [
@@ -65,40 +34,68 @@
    "Carry unfinished work over into the next module"
   ],
   "From the syllabus, How to Succeed: \"Pace your reading, reflections, and peer feedback across each two-week module rather than cramming.\" Assignments do not carry over.",
+  1,
   1
  ],
  [
-  "A concept is unclear and you are starting to fall behind. What does the syllabus tell you to do?",
+  "The course examines how social, ecological, and technological systems (SETs) interact. How would you study a water shortage this way?",
   [
-   "Go to office hours or contact the TA early",
-   "Wait for the instructor to reach out to you",
-   "Ask for help during the last week of class",
-   "Skip the concept and go on to the next module"
+   "Look at people, nature, and technology together",
+   "Look at nature first and leave the people out of it",
+   "Look for the one technology that can fix it",
+   "Look at each part alone and never compare them"
   ],
-  "From the syllabus, How to Succeed: \"no one will chase you down when you fall behind.\" Visit office hours or reach out to your TA early.",
-  1
- ],
- [
-  "Systems Analysis is a main skill in this course. Which description matches the syllabus?",
-  [
-   "Seeing how parts connect and weighing the trade-offs",
-   "Studying one part of a problem and ignoring all the rest",
-   "Finding the single correct answer to every problem",
-   "Collecting as many facts about a topic as you can"
-  ],
-  "From the syllabus, Core Competencies: develop \"a holistic perspective\" on how systems connect and \"learn to navigate trade-offs.\"",
-  1
- ],
- [
-  "You want to put your effort where it counts most. Which part of the course carries the most points?",
-  [
-   "Knowledge Checks (InQuizitive)",
-   "The two midterm tests",
-   "The final project",
-   "In-class activities and exercises"
-  ],
-  "From the syllabus, Assessments: the Knowledge Checks carry the largest share of the grade. They add up chapter by chapter.",
+  "From the syllabus, Course Information: sustainability \"examines how social, ecological, and technological systems (SETs) interact.\"",
+  1,
   2
+ ],
+ [
+  "Why does the syllabus say that Canvas cannot replace coming to class?",
+  [
+   "Live discussions and group exercises teach what slides cannot",
+   "Canvas is used only to post the final grades for the course",
+   "Canvas can be opened only on the computers in our own classroom",
+   "Canvas is closed to students while the lectures are going on"
+  ],
+  "From the syllabus, How to Succeed: \"live discussions, group exercises, and real-time framing build insights that slides alone cannot replace.\"",
+  1,
+  2
+ ],
+ [
+  "A student finishes the readings but not the module exercise. The plan is to do the exercise during the next module. Which rule does this plan miss?",
+  [
+   "Assignments do not carry over to the next module",
+   "Exercises have to be finished before the readings",
+   "Exercises can be done only when the TA is present",
+   "Readings have to be turned in with the exercise"
+  ],
+  "From the syllabus, How to Succeed: \"Assignments do not carry over to the next module.\" Pace the work across each two-week module.",
+  1,
+  3
+ ],
+ [
+  "A student studies every slide in Canvas, does well on InQuizitive, and rarely comes to class. What does the syllabus say is likely?",
+  [
+   "A lower overall score, since in-class exercises are missed",
+   "A high overall score, since InQuizitive carries most points",
+   "No change in the score, since the slides cover the same ideas",
+   "No change in the score, since absences do not need a reason"
+  ],
+  "From the syllabus, How to Succeed: \"missing in-class exercises will likely result in lower overall scores.\" Canvas is not a replacement for attending class.",
+  1,
+  3
+ ],
+ [
+  "A team wants to solve city heat with one new cooling technology. Which course skill would push them to look again, and why?",
+  [
+   "Systems Analysis, since one fix can cause trade-offs elsewhere",
+   "Systems Analysis, since each system should be studied by itself",
+   "Ethical Problem Solving, since technology is never a fair solution",
+   "Sustainability Transformation, since only global policies can work"
+  ],
+  "From the syllabus, Core Competencies: Systems Analysis means seeing \"the interconnectedness, complexity, and nonlinearity\" of systems and learning to navigate trade-offs.",
+  1,
+  3
  ],
  [
   "When should you complete the InQuizitive for a chapter?",
@@ -109,18 +106,8 @@
    "At the end of the course, with all the other ones"
   ],
   "From the syllabus, Assessments: complete each one \"before coming to class so you are prepared to apply ideas and vocabulary during lectures and class exercises.\"",
-  2
- ],
- [
-  "A student is just below an A- and asks for extra credit. What does the syllabus say?",
-  [
-   "Cutoffs are firm, with no extra credit or grade bumps",
-   "Extra credit is open to any students who are near a cutoff",
-   "Grades close to a cutoff are rounded up automatically",
-   "Extra credit is given for perfect attendance in class"
-  ],
-  "From the syllabus, Course Policies: \"Cutoffs are firm; there is no extra credit and no grade bumping.\"",
-  2
+  2,
+  1
  ],
  [
   "What does the syllabus tell you to review for a midterm?",
@@ -131,7 +118,8 @@
    "The textbook index and the list of course due dates"
   ],
   "From the syllabus, Assessments: \"Review readings, the Course Vocabulary Glossary, lectures, and class exercises to prepare.\"",
-  2
+  2,
+  1
  ],
  [
   "What do you do in a What Would You Do? (WWYD) exercise?",
@@ -142,17 +130,19 @@
    "Give a speech in class, then answer questions from the TA"
   ],
   "From the syllabus, Assessments: \"record an individual video explaining your choices using course concepts and engage in constructive peer comments.\"",
-  2
+  2,
+  1
  ],
  [
-  "In a WWYD video, a student says, \"I chose this because it feels right.\" What is missing?",
+  "A student is just below an A- and asks for extra credit. What does the syllabus say?",
   [
-   "Course concepts that explain the choice",
-   "A longer list of facts from the internet",
-   "A classmate who agrees with the choice",
-   "Music and pictures to hold our attention"
+   "Cutoffs are firm, with no extra credit or grade bumps",
+   "Extra credit is open to any students who are near a cutoff",
+   "Grades close to a cutoff are rounded up automatically",
+   "Extra credit is given for perfect attendance in class"
   ],
-  "From the syllabus, Assessments: the video should explain \"your choices using course concepts.\"",
+  "From the syllabus, Course Policies: \"Cutoffs are firm; there is no extra credit and no grade bumping.\"",
+  2,
   2
  ],
  [
@@ -164,18 +154,44 @@
    "Repeat a science experiment from the textbook and report results"
   ],
   "From the syllabus, Assessments: \"Select a contemporary environmental or societal challenge\" and \"propose sustainability-informed solutions.\"",
+  2,
   2
  ],
  [
-  "Why can you not leave the whole final project for the last module?",
+  "A student does very well on both midterms but skips many Knowledge Checks and in-class exercises. What does the grading plan show?",
   [
-   "Topic selection and the outline are due in an earlier module",
-   "The presentation takes place at the midpoint of the course",
-   "The instructor picks your topic in the first week of class",
-   "The project is accepted only if it is turned in a month early"
+   "The midterms cannot make up for it, since the rest is worth more",
+   "The midterms can make up for it, since tests are worth the most",
+   "Extra credit can make up for it at the end of the last module",
+   "The missed work has little effect, since each part counts the same"
   ],
-  "From the syllabus, Assessments: the project is \"scaffolded\" in graded stages, with topic selection and an outline before the presentation.",
-  2
+  "From the syllabus, Assessments: Knowledge Checks and in-class work together are worth far more than the two midterms, and there is no extra credit.",
+  2,
+  3
+ ],
+ [
+  "A student posts a strong What Would You Do? video on time and never goes back to the assignment. What did the student miss?",
+  [
+   "Comments to peers, which are due after the video",
+   "A written summary, which is due with the video",
+   "A second video, which is due after the comments",
+   "A short quiz, which is due before the next class"
+  ],
+  "From the syllabus, Assessments: there are two deadlines: \"one for the video\" and a later one for \"2+ comments to your peers.\"",
+  2,
+  3
+ ],
+ [
+  "A final project plan says, \"People should recycle more,\" with facts and photos. What does it still need most?",
+  [
+   "A systems view of the problem, with solutions from course ideas",
+   "A longer list of facts, with more photos from different places",
+   "A personal story, with reasons why recycling matters to you",
+   "A class survey, with the number of people who agree with you"
+  ],
+  "From the syllabus, Assessments: the project must \"apply systems thinking, SETs, and governance principles to propose sustainability-informed solutions.\"",
+  2,
+  3
  ],
  [
   "You skip class and miss an in-class exercise. What happens to those points?",
@@ -186,29 +202,8 @@
    "They are added to the next class exercise that you complete"
   ],
   "From the syllabus, Assessments: \"You cannot participate if you are not in the class and missed exercises cannot be made up.\"",
-  3
- ],
- [
-  "What is a \"life happens\" day?",
-  [
-   "An absence you can take without giving a reason",
-   "An extra day to turn in any assignment late",
-   "A day when class is canceled for all students",
-   "A day set aside to make up missed exercises"
-  ],
-  "From the syllabus, Assessments: these are unexcused absences with \"no notification or documentation\" required. You do not get credit for exercises you miss that day.",
-  3
- ],
- [
-  "You are traveling out of state when an assignment is due. Which clock does the deadline follow?",
-  [
-   "Arizona time, which does not change for daylight saving",
-   "The local time in the place that you are visiting",
-   "The time shown on your own phone or your computer",
-   "Eastern time, since most of the country follows it"
-  ],
-  "From the syllabus, Course Policies: \"All due dates and times follow Arizona Standard Time, which does not observe Daylight Saving Time.\"",
-  3
+  3,
+  1
  ],
  [
   "You finished an assignment. How do you turn it in?",
@@ -219,18 +214,8 @@
    "Hand in a printed copy at the next class"
   ],
   "From the syllabus, Course Policies: assignments go \"to the designated area in Canvas before the deadline.\" Emailed work is not accepted unless it is requested.",
-  3
- ],
- [
-  "Why should you open your file in Canvas right after you upload it?",
-  [
-   "A file that cannot be opened will not be graded",
-   "Canvas deletes files that no one has opened",
-   "Opening the file is what stops the deadline clock for you",
-   "The TA needs to see that you opened it yourself"
-  ],
-  "From the syllabus, Course Policies: \"Only intact, readable files uploaded to Canvas will be graded, so always double-check your submission.\"",
-  3
+  3,
+  1
  ],
  [
   "Your internet stops working a few minutes before a deadline. What does the syllabus say?",
@@ -241,62 +226,68 @@
    "You can show a photo of the error to get more time"
   ],
   "From the syllabus, Course Policies: \"Plan ahead and submit early: technical glitches will not be accepted as excuses.\"",
+  3,
+  1
+ ],
+ [
+  "What is a \"life happens\" day?",
+  [
+   "An absence you can take without giving a reason",
+   "An extra day to turn in any assignment late",
+   "A day when class is canceled for all students",
+   "A day set aside to make up missed exercises"
+  ],
+  "From the syllabus, Assessments: these are unexcused absences with \"no notification or documentation\" required. You do not get credit for exercises you miss that day.",
+  3,
+  2
+ ],
+ [
+  "You are traveling out of state when an assignment is due. Which clock does the deadline follow?",
+  [
+   "Arizona time, which does not change for daylight saving",
+   "The local time in the place that you are visiting",
+   "The time shown on your own phone or your computer",
+   "Eastern time, since most of the country follows it"
+  ],
+  "From the syllabus, Course Policies: \"All due dates and times follow Arizona Standard Time, which does not observe Daylight Saving Time.\"",
+  3,
+  2
+ ],
+ [
+  "You have a documented emergency. You tell the instructor before the deadline and submit three business days late. What is the most likely result?",
+  [
+   "It is accepted, with points taken off for each late day",
+   "It is accepted with no penalty, since you gave notice",
+   "It is not accepted, since late work is never allowed",
+   "It is accepted for half credit, since it is past due"
+  ],
+  "From the syllabus, Course Policies: a documented emergency can be accepted within the allowed days, but \"all late submissions, even those with prior approval,\" carry a daily penalty.",
+  3,
   3
  ],
  [
-  "A medical emergency will keep you from finishing an assignment. What should you do?",
+  "You use a \"life happens\" day and miss an in-class exercise. Can you ask for credit, since the absence was allowed?",
   [
-   "Tell the instructor before the deadline passes",
-   "Explain it when you are back and feeling better",
-   "Ask a classmate to finish the assignment for you",
-   "Turn it in at the end of the course with a note"
+   "No. The absence is allowed, but the exercise earns no credit",
+   "Yes. The absence is allowed, so the exercise can be made up",
+   "Yes, but only if you bring a document that explains why",
+   "Yes, but the exercise loses points for each day you wait"
   ],
-  "From the syllabus, Course Policies: in an urgent situation, \"notify the instructor before the deadline\" and then submit the work within a few business days.",
+  "From the syllabus, Assessments: no documentation is required for these days; \"however, do not ask any credits for the missed exercises.\"",
+  3,
   3
  ],
  [
-  "The instructor approves your late work after an emergency. What happens to your score?",
+  "Canvas is slow, so you email your assignment to the instructor ten minutes before the deadline. How does the policy treat it?",
   [
-   "It still loses points for each day the work is late",
-   "It has no penalty, since the work was approved",
-   "It is cut in half, no matter how late the work is",
-   "It is replaced by the score on your next assignment"
+   "It does not count, since email is accepted only on request",
+   "It counts as on time, since the email shows when you sent it",
+   "It counts as late, so it loses points for each day that passes",
+   "It counts as on time, if you upload the same file the next day"
   ],
-  "From the syllabus, Course Policies: \"all late submissions, even those with prior approval,\" carry a daily penalty. This keeps grading fair for everyone.",
+  "From the syllabus, Course Policies: \"emailed submissions are not accepted unless specifically requested,\" and \"technical glitches will not be accepted as excuses.\"",
+  3,
   3
- ],
- [
-  "How does the syllabus describe the right way to use AI in this course?",
-  [
-   "As a learning aid, not a replacement for your thinking",
-   "As a fast way to write the drafts that you will turn in",
-   "As a source you can trust without checking the facts",
-   "As a tool that is not allowed for any kind of work"
-  ],
-  "From the syllabus, Course Policies: AI is \"a learning aid (brainstorming, organizing ideas, improving clarity and grammar), not ... a substitute for your own critical thinking and writing.\"",
-  4
- ],
- [
-  "You used AI to brainstorm ideas for your final project. What do you need to do?",
-  [
-   "Disclose it in an AI Use Statement",
-   "Nothing, since the ideas were only a start",
-   "Delete the ideas and begin the project again",
-   "Ask a classmate to check the ideas for you"
-  ],
-  "From the syllabus, Course Policies: brainstorming and outlining with AI are \"allowed with disclosure\" (Level 3).",
-  4
- ],
- [
-  "AI wrote part of a draft for you. What does the syllabus require before you turn it in?",
-  [
-   "Disclose it and revise it substantially yourself",
-   "Turn it in as it is and name the tool you used",
-   "Change a few words so that it sounds like you",
-   "Ask a friend to read it and approve the draft"
-  ],
-  "From the syllabus, Course Policies: AI-written draft text is restricted (Level 4). It must be \"disclosed and substantially revised by the student.\"",
-  4
  ],
  [
   "Which of these is never allowed in this course?",
@@ -307,7 +298,8 @@
    "Doing an assignment without using any AI"
   ],
   "From the syllabus, Course Policies: \"Submitting AI-generated work as your own\" is not allowed (Level 5) and is academic misconduct.",
-  4
+  4,
+  1
  ],
  [
   "An AI tool gives you a wrong fact and you put it in your assignment. Who is responsible?",
@@ -318,18 +310,8 @@
    "No one, as long as you said that you used the tool"
   ],
   "From the syllabus, Course Policies: \"You are responsible for verifying the accuracy of any AI-assisted content, and be prepared to defend your outputs.\"",
-  4
- ],
- [
-  "Where does your AI Use Statement go, and what does it tell the reader?",
-  [
-   "At the end of your work; it names the level of AI help",
-   "In an email to the TA; it lists all the tools you have tried",
-   "On the first page; it explains why you like to use AI",
-   "In the Canvas forum; it asks classmates for their advice"
-  ],
-  "From the syllabus, Course Policies: AI use is acknowledged \"via an AI Use Statement at the end of your submission\" that identifies \"the level of assistance used.\"",
-  4
+  4,
+  1
  ],
  [
   "A friend who is not in class asks you for the class access code. What does the syllabus say?",
@@ -340,18 +322,68 @@
    "Sharing is fine if you tell the TA later"
   ],
   "From the syllabus, How to Succeed: \"sharing class access codes with others\" is strictly prohibited, along with unauthorized help on quizzes or exams.",
-  4
+  4,
+  1
  ],
  [
-  "How does the syllabus treat an academic integrity violation?",
+  "You used AI to brainstorm ideas for your final project. What do you need to do?",
   [
-   "It is reported and can lead to failing the course",
-   "It leads to a private talk and is then soon forgotten",
-   "It lowers the score on that one question only",
-   "It can be fixed by doing the assignment again"
+   "Disclose it in an AI Use Statement",
+   "Nothing, since the ideas were only a start",
+   "Delete the ideas and begin the project again",
+   "Ask a classmate to check the ideas for you"
   ],
-  "From the syllabus, How to Succeed: violations are \"subject to serious sanctions, including course failure or dismissal, and will be formally reported.\"",
-  4
+  "From the syllabus, Course Policies: brainstorming and outlining with AI are \"allowed with disclosure\" (Level 3).",
+  4,
+  2
+ ],
+ [
+  "Where does your AI Use Statement go, and what does it tell the reader?",
+  [
+   "At the end of your work; it names the level of AI help",
+   "In an email to the TA; it lists all the tools you have tried",
+   "On the first page; it explains why you like to use AI",
+   "In the Canvas forum; it asks classmates for their advice"
+  ],
+  "From the syllabus, Course Policies: AI use is acknowledged \"via an AI Use Statement at the end of your submission\" that identifies \"the level of assistance used.\"",
+  4,
+  2
+ ],
+ [
+  "You wrote an assignment yourself and used AI only to fix grammar. Which statement matches the policy?",
+  [
+   "It is allowed, and you note it in an AI Use Statement",
+   "It is allowed, and no note is needed for grammar help",
+   "It is restricted, and you must rewrite most of the work",
+   "It is not allowed, even if you explain how you used it"
+  ],
+  "From the syllabus, Course Policies: grammar help is allowed (Level 2), and \"any use of AI must be acknowledged via an AI Use Statement.\"",
+  4,
+  3
+ ],
+ [
+  "AI drafts two paragraphs for you. You fix the spelling, add an AI Use Statement, and turn it in. What is the problem?",
+  [
+   "Draft text from AI must also be substantially revised by you",
+   "Draft text from AI must be approved by the TA before you start",
+   "There is no problem, since you disclosed how you used the tool",
+   "There is no problem, since two paragraphs are a small amount"
+  ],
+  "From the syllabus, Course Policies: for AI-written draft text (Level 4), use must be \"disclosed and substantially revised by the student.\" Disclosure alone is not enough.",
+  4,
+  3
+ ],
+ [
+  "Ana uses AI for an outline and says so. Ben turns in text written by AI, unchanged, and says so. How does the policy see them?",
+  [
+   "Ana followed it; Ben did not, since the work is not original",
+   "Both followed it, since both were honest about using AI",
+   "Neither followed it, since both used AI before they wrote",
+   "Ben followed it; Ana did not, since outlines must be original"
+  ],
+  "From the syllabus, Course Policies: outlining is allowed with disclosure (Level 3). Work with \"little or no evidence of original contribution\" is not allowed (Level 5).",
+  4,
+  3
  ],
  [
   "You have a general question about the course. What does \"Three-Before-Me\" ask you to do first?",
@@ -362,7 +394,8 @@
    "Wait three days to see if you can find the answer"
   ],
   "From the syllabus, Course Policies: before messaging, check \"(1) the Course Syllabus, (2) Canvas Announcements, and (3) the Canvas Community Forum.\"",
-  5
+  5,
+  1
  ],
  [
   "You want a one-on-one meeting about feedback on an assignment. Who should you contact first?",
@@ -373,51 +406,8 @@
    "The textbook's publisher"
   ],
   "From the syllabus, Course Policies: \"your first point of contact in this class is the TA for 1-on-1 meetings and assignment grading.\"",
-  5
- ],
- [
-  "You want to talk about a grade appeal. What does the syllabus recommend?",
-  [
-   "Use office hours or make an appointment",
-   "Send a quick email right before class",
-   "Post the question in the Canvas forum",
-   "Bring it up in the middle of a lecture"
-  ],
-  "From the syllabus, Course Policies: \"use office hours or an appointment for complex topics like grade appeals, personal matters, research ideas, or group conflicts.\"",
-  5
- ],
- [
-  "A student writes to the instructor from a personal Gmail account and gets no reply. Why?",
-  [
-   "Privacy rules require Canvas Inbox or your school email",
-   "The instructor answers messages only during class time",
-   "Personal email is only for students who have graduated",
-   "The instructor replies only after the assignment is due"
-  ],
-  "From the syllabus, Course Policies: to protect student privacy under FERPA, \"messages from personal accounts (such as Gmail or Yahoo) will not be answered.\"",
-  5
- ],
- [
-  "You send a question one hour before an assignment is due. What should you expect?",
-  [
-   "You may not hear back before the deadline",
-   "You will get an answer in just a few minutes",
-   "Your deadline will pause until you hear back",
-   "Your deadline will move to the following day"
-  ],
-  "From the syllabus, Course Policies: expect a response within a business day. \"Do not expect an immediate response right before a deadline.\"",
-  5
- ],
- [
-  "Which message to the instructor follows the syllabus?",
-  [
-   "One with a clear subject, a greeting, and a polite tone",
-   "One with no subject line that says, \"hey, quick question\"",
-   "One written like a text, with short words and emojis",
-   "One marked urgent and sent again every hour or two"
-  ],
-  "From the syllabus, Course Policies: treat messages as a \"professional exchange, using a specific subject line, proper salutation, and respectful tone.\"",
-  5
+  5,
+  1
  ],
  [
   "A student plans to do all the coursework on a phone. What is the problem?",
@@ -428,18 +418,68 @@
    "A phone works for the tests but not for the readings"
   ],
   "From the syllabus, Textbook and Technology: \"A smartphone, iPad, or Chromebook will NOT be sufficient for completing all assessments.\" You need a computer with a webcam and microphone.",
-  5
+  5,
+  1
  ],
  [
-  "A student thinks about opting out of the textbook package in Canvas. What should they know first?",
+  "You want to talk about a grade appeal. What does the syllabus recommend?",
   [
-   "The package is required, and it costs more elsewhere",
-   "The package is optional for students who take notes",
-   "The package is free for anyone who opts out of it",
-   "The package is needed only for the final project"
+   "Use office hours or make an appointment",
+   "Send a quick email right before class",
+   "Post the question in the Canvas forum",
+   "Bring it up in the middle of a lecture"
   ],
-  "From the syllabus, Textbook and Technology: \"access to this courseware is required to complete the course, and purchasing elsewhere will be more expensive.\"",
-  5
+  "From the syllabus, Course Policies: \"use office hours or an appointment for complex topics like grade appeals, personal matters, research ideas, or group conflicts.\"",
+  5,
+  2
+ ],
+ [
+  "A student writes to the instructor from a personal Gmail account and gets no reply. Why?",
+  [
+   "Privacy rules require Canvas Inbox or your school email",
+   "The instructor answers messages only during class time",
+   "Personal email is only for students who have graduated",
+   "The instructor replies only after the assignment is due"
+  ],
+  "From the syllabus, Course Policies: to protect student privacy under FERPA, \"messages from personal accounts (such as Gmail or Yahoo) will not be answered.\"",
+  5,
+  2
+ ],
+ [
+  "The day before a deadline, you are not sure what an assignment asks for. Which order of steps follows the syllabus?",
+  [
+   "Check the syllabus, announcements, and forum, then message the TA",
+   "Message the TA and the instructor, then check the syllabus and forum",
+   "Post in the forum, then wait for an answer before you do anything else",
+   "Email the instructor, then message the TA if there is no quick reply"
+  ],
+  "From the syllabus, Course Policies: use \"Three-Before-Me\" first. After that, \"your first point of contact in this class is the TA.\"",
+  5,
+  3
+ ],
+ [
+  "You forward your school email to a personal account, and a schedule change never arrives. How does the syllabus see this?",
+  [
+   "You are responsible, even though the message did not arrive",
+   "The instructor is responsible for sending it to both accounts",
+   "The TA is responsible for telling you about it in the next class",
+   "You are excused, if you can show that the message did not arrive"
+  ],
+  "From the syllabus, Course Policies: if you forward your email to a personal account, \"you remain responsible for receiving all course updates on time.\"",
+  5,
+  3
+ ],
+ [
+  "To save money, a student opts out of the textbook package and borrows an older copy of the book. What is the main problem?",
+  [
+   "They lose InQuizitive, which the course requires",
+   "They lose Canvas, which comes with the package",
+   "They must still pay the full price for the package",
+   "They cannot take midterms without their own book"
+  ],
+  "From the syllabus, Textbook and Technology: \"access to this courseware is required to complete the course,\" and it includes InQuizitive.",
+  5,
+  3
  ]
 ];
 window.QTOPICS=["The course and how to succeed", "Assessments and grading", "Attendance, submitting, and late work", "AI use and academic integrity", "Communication, textbook, and technology"];
