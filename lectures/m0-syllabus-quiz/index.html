@@ -56,7 +56,7 @@ button:disabled{background:#DCE5E5;color:#586869;cursor:not-allowed;transform:no
 <main class="wrap">
   <div class="kick">SOS110 · Syllabus</div>
   <h1>Syllabus quiz</h1>
-  <p class="lead">Show that you understand how this course works and how to do well in it. Each attempt gives you 5 questions picked at random from a bank of 40. You have up to 3 attempts, and your best score counts.</p>
+  <p class="lead">Every question comes straight from the course syllabus, so keep it open and look for the answer. Each attempt gives you 5 questions picked at random from a bank of 40. You have up to 3 attempts, and your best score counts.</p>
 
   <section id="home">
     <div class="group">Course syllabus</div><div class="mods" id="g1"></div>
@@ -85,11 +85,11 @@ button:disabled{background:#DCE5E5;color:#586869;cursor:not-allowed;transform:no
   </section>
 </main>
 
-<script src="q1.js?v=2"></script>
+<script src="q1.js?v=3"></script>
 <script>
 (function(){
-var TITLES={1:'Course syllabus: ideas, grading, assignments, policies, and tools'};
-var PICK=5,MAX=3,KEY='sos110-syllabus-quiz-v2';
+var TITLES={1:'Course syllabus: grading, attendance, late work, AI use, and communication'};
+var PICK=5,MAX=3,KEY='sos110-syllabus-quiz-v3';
 var $=function(i){return document.getElementById(i)};
 function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
 function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
