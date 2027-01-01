@@ -149,3 +149,7 @@ Web preview: `lectures/design-system-reference-layouts/` (22 slides). Editable P
 | 18 | Learning check with corner cuts |
 | 19 | Stepped homework cards |
 | 20 | Closing with a key-takeaway table |
+
+## Teaching layouts on the lecture and exercise decks
+
+Every lecture and exercise deck loads `shared/teach.css` last and uses the layouts of the SOS110 PowerPoint template. Add `tl` plus one layout class to the `<section class="slide">`: `tl-module`, `tl-terms`, `tl-poll` (add `tl-exit` for the exit ticket), `tl-ideas`, `tl-check`, `tl-band`, `tl-corner`, `tl-side`, `tl-end`, and `tl-rp` or `tl-rb` on `.ref` slides. Inside `.content`, wrap the kicker and title in `<div class="tl-a">` and everything else in `<div class="tl-b">`. Start each big idea with `tl-band` and use `tl-corner` for the slides that follow; use `tl-side` when one column is a picture. Busy slides add `tl-snug` or `tl-dense`. The cover slide stays a plain `.hero`.

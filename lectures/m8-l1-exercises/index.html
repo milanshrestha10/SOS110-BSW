@@ -195,7 +195,7 @@ p,li{text-wrap:pretty}
 .fg-fields{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .fg-f{background:var(--card);border:2px solid var(--paper-2);border-radius:18px;padding:14px 18px}
 .fg-f h3{font:800 32px var(--display);margin:0 0 6px}
-.fg-f svg{width:100%;height:auto;display:block;background:#F5F7F6;border-radius:12px}
+.fg-f svg{width:100%;height:auto;display:block;background:var(--tl-tile,#F5F7F6);border-radius:12px}
 .fg-t{font:700 28px var(--body);margin-top:8px}
 .fg-side{display:grid;gap:14px;align-content:start}
 .fg-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -285,6 +285,7 @@ p,li{text-wrap:pretty}
 .anc-r textarea.fld{width:100%;height:130px;font-size:27px;resize:none}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -338,11 +339,13 @@ p,li{text-wrap:pretty}
 </section>
 
 <!-- CHECK IN -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="../m8-l1-policy-governance/img/capitol.jpg" alt="">
 <div class="rail"><b>22</b><span>Check in</span></div>
 <div class="content center">
-<div class="k reveal">Check in</div>
-<h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+<h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
 <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
 <div class="reveal d3">
 <div class="signin">
@@ -356,15 +359,17 @@ p,li{text-wrap:pretty}
 <div class="status" id="checkin-status"></div>
 <p class="small mute" data-mode-note></p>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- ANCHOR STORY -->
-<section class="slide" id="anchor">
+<section class="slide tl tl-band" id="anchor">
 <div class="rail"><b>22</b><span>Anchor story · Who decides?</span></div>
 <div class="content fill">
-<div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-sun"/></svg></span>Anchor story · about 4 minutes · submit one answer each</div>
-<h2 class="reveal d2" style="font-size:62px">A delivery on a <em>115°F</em> day</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-sun"/></svg></span>Anchor story · about 4 minutes · submit one answer each</div>
+<h2 class="reveal d2" style="font-size:62px">A delivery on a <em>115°F</em> day</h2></div>
+    <div class="tl-b">
 <div class="anc reveal d3">
 <div class="anc-l">
 <div class="card accent"><span class="tag">The scene · a made-up case</span><p>A large Phoenix health care or retail employer has heavy delivery emissions and unshaded parking lots. Outdoor workers and customers face 115°F heat.</p></div>
@@ -381,15 +386,17 @@ p,li{text-wrap:pretty}
 <div class="go-row"><button class="btn" type="button" id="w-save">Submit</button><span class="status" id="w-status"></span></div>
 </div>
 </div>
-</div>
+    </div>
+  </div>
 </section>
 
 <!-- EXERCISE 1 -->
-<section class="slide" id="audit">
+<section class="slide tl tl-band" id="audit">
   <div class="rail"><b>22</b><span>Exercise 2 of 3 · Audit</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Exercise 2 of 3 · about 5 minutes · submit one answer each</div>
-    <h2 class="reveal d2" style="font-size:60px">Audit an <em>organization</em> in your field</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-check"/></svg></span>Exercise 2 of 3 · about 5 minutes · submit one answer each</div>
+    <h2 class="reveal d2" style="font-size:60px">Audit an <em>organization</em> in your field</h2></div>
+    <div class="tl-b">
     <div class="ex2 reveal d3">
       <div class="mini">
         <div class="card accent"><span class="tag">Pick one</span><p style="font-size:29px">An organization tied to your major or career, such as a hospital, an engineering firm, a tech company, a school district, a sports venue or a campus department.</p></div>
@@ -404,15 +411,17 @@ p,li{text-wrap:pretty}
         <div class="go-row"><button class="btn" type="button" id="a-save">Submit</button><span class="status" id="a-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE 2 -->
-<section class="slide" id="insideout">
+<section class="slide tl tl-band  tl-snug" id="insideout">
   <div class="rail"><b>22</b><span>Exercise 3 of 3 · Inside or outside</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 3 of 3 · about 6 minutes · submit your team's pitch</div>
-    <h2 class="reveal d2" style="font-size:58px">Inside or outside: a <em>Phoenix employer</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-users"/></svg></span>Exercise 3 of 3 · about 6 minutes · submit your team's pitch</div>
+    <h2 class="reveal d2" style="font-size:58px">Inside or outside: a <em>Phoenix employer</em></h2></div>
+    <div class="tl-b">
     <div class="ex2 reveal d3">
       <div class="mini">
         <div class="card accent"><span class="tag">The scene</span><p style="font-size:28px">A large Phoenix health care or retail employer has heavy delivery emissions and unshaded parking lots. Outdoor workers and customers face 115°F heat. This is a made-up case.</p></div>
@@ -428,6 +437,7 @@ p,li{text-wrap:pretty}
         <textarea class="fld" id="io-act" maxlength="600" placeholder="Type your answer here."></textarea>
         <div class="go-row"><button class="btn" type="button" id="io-save">Submit</button><span class="status" id="io-status"></span></div>
       </div>
+    </div>
     </div>
   </div>
 </section>

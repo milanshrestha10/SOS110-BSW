@@ -285,6 +285,7 @@
 @media print{.seq .s{opacity:1!important;animation:none!important}}
 </style>
 <link rel="stylesheet" href="../../shared/webapp.css?v=2026-12-31">
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -320,27 +321,31 @@
 </section>
 
 <!-- EXERCISE. WARM-UP POLL -->
-<section class="slide">
+<section class="slide tl tl-poll">
   <div class="rail"><b>12</b><span>Exercise 1 of 8 · Warm-up poll</span></div>
   <div class="content center">
-    <div class="k reveal">Warm-up · no wrong answers</div>
-    <h2 class="reveal d2" style="font-size:68px;max-width:1450px">Which of Earth's cycles do you think people have changed <em>the most</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Warm-up · no wrong answers</div>
+    <h2 class="reveal d2" style="font-size:68px;max-width:1450px">Which of Earth's cycles do you think people have changed <em>the most</em>?</h2></div>
+    <div class="tl-b">
     <div class="poll reveal d3" data-poll="warmup">
-      <button class="opt" type="button"><b>A</b>The water cycle</button>
-      <button class="opt" type="button"><b>B</b>The carbon cycle</button>
-      <button class="opt" type="button"><b>C</b>The nitrogen cycle</button>
-      <button class="opt" type="button"><b>D</b>The phosphorus cycle</button>
+      <button class="opt" type="button"><b>A</b><span class="tl-t">The water cycle</span></button>
+      <button class="opt" type="button"><b>B</b><span class="tl-t">The carbon cycle</span></button>
+      <button class="opt" type="button"><b>C</b><span class="tl-t">The nitrogen cycle</span></button>
+      <button class="opt" type="button"><b>D</b><span class="tl-t">The phosphorus cycle</span></button>
     </div>
     <div class="status" data-poll-status="warmup"></div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. ATTENDANCE -->
-<section class="slide" id="attendance">
+<section class="slide tl tl-check" id="attendance">
+  <img class="tl-photo" src="../m4-l2-stocks-and-flows/img/globe-hero.jpg" alt="">
   <div class="rail"><b>12</b><span>Exercise 2 of 8 · Check in</span></div>
   <div class="content center">
-    <div class="k reveal">Check in</div>
-    <h2 class="reveal d2">Enter today's <em>code</em></h2>
+    <div class="tl-a"><div class="k reveal">Check in</div>
+    <h2 class="reveal d2">Enter today's <em>code</em></h2></div>
+    <div class="tl-b">
     <p class="lead reveal d3">Your instructor shows a code on screen at the start of class. Checking in counts toward your participation grade.</p>
     <div class="reveal d3">
       <div class="signin">
@@ -354,15 +359,17 @@
       <div class="status" id="checkin-status"></div>
       <p class="small mute" data-mode-note></p>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. GAME: THE TUB -->
-<section class="slide" id="tub">
+<section class="slide tl tl-band  tl-dense" id="tub">
   <div class="rail"><b>12</b><span>Exercise 3 of 8 · Game</span></div>
   <div class="content" style="top:80px;bottom:60px">
-    <div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-drop"/></svg></span>Game · keep the tub in the green band for 20 seconds</div>
-    <h2 class="reveal d2" style="font-size:62px;margin-bottom:26px">The <em>tub</em> game</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm sky"><svg aria-hidden="true"><use href="#i-drop"/></svg></span>Game · keep the tub in the green band for 20 seconds</div>
+    <h2 class="reveal d2" style="font-size:62px;margin-bottom:26px">The <em>tub</em> game</h2></div>
+    <div class="tl-b">
     <div class="tubgame reveal d3">
       <div>
         <svg class="tub" viewBox="0 0 760 600" role="img" aria-label="A bathtub with a faucet and a drain; the water level shows the stock">
@@ -417,15 +424,17 @@
         </div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. TWO DIAGRAMS, ONE SYSTEM -->
-<section class="slide" id="build">
+<section class="slide tl tl-band  tl-dense" id="build">
   <div class="rail"><b>12</b><span>Exercise 4 of 8 · Build</span></div>
   <div class="content" style="top:80px;bottom:60px">
-    <div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-loop"/></svg></span>Build · one system drawn two ways</div>
-    <h2 class="reveal d2" style="font-size:66px;margin-bottom:10px">Two diagrams, <em>one system</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm"><svg aria-hidden="true"><use href="#i-loop"/></svg></span>Build · one system drawn two ways</div>
+    <h2 class="reveal d2" style="font-size:66px;margin-bottom:10px">Two diagrams, <em>one system</em></h2></div>
+    <div class="tl-b">
     <svg class="ssd reveal d3" id="ssd" viewBox="0 0 1760 500" role="img" aria-label="Building a stock-and-flow diagram and a causal loop diagram of a population, step by step">
       <defs>
         <linearGradient id="ssd-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ACC4C5"/><stop offset="1" stop-color="#5F8B8C"/></linearGradient>
@@ -489,15 +498,17 @@
       <p class="ssd-cap" id="ssd-cap"></p>
       <button class="btn ghost" type="button" id="ssd-prev">Back</button><button class="btn" type="button" id="ssd-next">Next step</button><button class="btn ghost" type="button" id="ssd-all">Show all</button>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. CLASS EXERCISE: HOW RUNOFF BUILDS A DEAD ZONE -->
-<section class="slide" id="dz-ex">
+<section class="slide tl tl-band" id="dz-ex">
   <div class="rail"><b>12</b><span>Exercise 5 of 8 · Dead zone loop</span></div>
   <div class="content" style="top:80px;bottom:60px">
-    <div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-loop"/></svg></span>Class exercise · the Gulf of America (previously the Gulf of Mexico)</div>
-    <h2 class="reveal d2" style="font-size:60px;margin-bottom:12px">How runoff builds a <em>dead zone</em></h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm gold"><svg aria-hidden="true"><use href="#i-loop"/></svg></span>Class exercise · the Gulf of America (previously the Gulf of Mexico)</div>
+    <h2 class="reveal d2" style="font-size:60px;margin-bottom:12px">How runoff builds a <em>dead zone</em></h2></div>
+    <div class="tl-b">
     <p class="steps reveal d2"><b>Build the causal loop diagram with a neighbor.</b> For each new link, choose + or −. For each loop, choose R or B. Then tap Next step.</p>
     <div class="grid reveal d3" style="grid-template-columns:1120px 1fr;gap:36px;align-items:start">
       <svg class="cld" id="cld-dz" viewBox="0 0 1500 800" role="img" aria-label="Causal loop diagram of nutrient runoff and the Gulf dead zone, built one link at a time as students choose each sign"></svg>
@@ -511,15 +522,17 @@
         <div class="go-row" style="margin-top:12px"><button class="btn" type="button" id="dz-save">Submit</button><span class="status" id="dz-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. WHAT CAN WE DO? -->
-<section class="slide">
+<section class="slide tl tl-band  tl-snug">
   <div class="rail"><b>12</b><span>Exercise 6 of 8 · Solutions</span></div>
   <div class="content fill">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-sprout"/></svg></span>Solutions · learn from nature, use regenerative practices</div>
-    <h2 class="reveal d2" style="font-size:70px">What can we do to reduce <em>nutrient runoff</em>?</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-sprout"/></svg></span>Solutions · learn from nature, use regenerative practices</div>
+    <h2 class="reveal d2" style="font-size:70px">What can we do to reduce <em>nutrient runoff</em>?</h2></div>
+    <div class="tl-b">
     <div class="grid reveal d3" style="grid-template-columns:560px 1fr;gap:40px;align-items:start;flex:1">
       <div>
         <figure class="fig"><img src="../m4-l2-stocks-and-flows/img/no-till-buffers.jpg" alt="Two farm photos: no-till farming, with crop residue left on the soil, and a strip of grass and trees along a stream between fields"></figure>
@@ -531,15 +544,17 @@
         <div class="vocab sol" data-sol></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- LEVERAGE POINTS: LAS VEGAS AND LAKE MEAD -->
-<section class="slide lv" id="lv-ex">
+<section class="slide lv tl tl-band  tl-dense" id="lv-ex">
   <div class="rail"><b>12</b><span>Exercise 7 of 8 · Leverage points</span></div>
   <div class="content" style="top:80px;bottom:60px">
-    <div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-alert"/></svg></span>Exercise · Las Vegas and Lake Mead, 1984 to 2022</div>
-    <h2 class="reveal d2" style="font-size:60px;margin-bottom:10px">Water stress in Las Vegas: <em>shallow</em> and <em>deep</em> leverage points</h2>
+    <div class="tl-a"><div class="k reveal ih"><span class="ico sm green"><svg aria-hidden="true"><use href="#i-alert"/></svg></span>Exercise · Las Vegas and Lake Mead, 1984 to 2022</div>
+    <h2 class="reveal d2" style="font-size:60px;margin-bottom:10px">Water stress in Las Vegas: <em>shallow</em> and <em>deep</em> leverage points</h2></div>
+    <div class="tl-b">
     <p class="steps reveal d2"><b>Drag the slider to compare 1984 and 2022.</b> Las Vegas gets most of its water from Lake Mead. Then answer the three questions.</p>
     <div class="lv-cols reveal d3">
       <div>
@@ -567,22 +582,25 @@
         <div class="go-row"><button class="btn" type="button" id="lv-save">Submit</button><span class="status" id="lv-status"></span></div>
       </div>
     </div>
+    </div>
   </div>
 </section>
 
 <!-- EXERCISE. EXIT TICKET -->
-<section class="slide">
+<section class="slide tl tl-poll tl-exit">
   <div class="rail"><b>12</b><span>Exercise 8 of 8 · Exit ticket</span></div>
   <div class="content center">
-    <div class="k reveal">Exit ticket · counts for participation</div>
-    <h2 class="reveal d2" style="font-size:70px">Which action best stops fertilizer from reaching the <em>river</em>?</h2>
+    <div class="tl-a"><div class="k reveal">Exit ticket · counts for participation</div>
+    <h2 class="reveal d2" style="font-size:70px">Which action best stops fertilizer from reaching the <em>river</em>?</h2></div>
+    <div class="tl-b">
     <div class="poll reveal d3" data-poll="exit" data-correct="1">
-      <button class="opt" type="button"><b>A</b>Plowing the field more often</button>
-      <button class="opt" type="button"><b>B</b>Keeping a strip of plants between fields and the stream</button>
-      <button class="opt" type="button"><b>C</b>Spreading fertilizer right before a big storm</button>
-      <button class="opt" type="button"><b>D</b>Draining nearby wetlands to farm them</button>
+      <button class="opt" type="button"><b>A</b><span class="tl-t">Plowing the field more often</span></button>
+      <button class="opt" type="button"><b>B</b><span class="tl-t">Keeping a strip of plants between fields and the stream</span></button>
+      <button class="opt" type="button"><b>C</b><span class="tl-t">Spreading fertilizer right before a big storm</span></button>
+      <button class="opt" type="button"><b>D</b><span class="tl-t">Draining nearby wetlands to farm them</span></button>
     </div>
     <div style="display:flex;gap:20px;align-items:center;margin-top:20px"><button class="btn ghost" type="button" data-reveal="exit">Show answer</button><span class="status" data-poll-status="exit" style="margin:0"></span></div>
+    </div>
   </div>
 </section>
 

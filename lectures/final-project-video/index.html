@@ -28,7 +28,7 @@
 .ref .sysd{width:1000px;height:520px;display:block;font-family:var(--rbody)}
 .ref .rub{display:grid;grid-template-columns:400px 1fr 90px 44px;align-items:center;gap:18px;border:0;border-top:2px solid #ddd;background:none;padding:9px 0;text-align:left;cursor:pointer;font:inherit;color:inherit}
 .ref .rub .rl{font:800 32px/1.1 var(--display)}.ref .rp{font:800 42px var(--display);color:var(--accent);text-align:right}
-.ref .rbar{height:26px;background:#F5F7F6;display:block}.ref .rbar i{display:block;height:100%;background:var(--accent);transform-origin:left;transition:transform .5s var(--out)}
+.ref .rbar{height:26px;background:var(--tl-tile,#F5F7F6);display:block}.ref .rbar i{display:block;height:100%;background:var(--accent);transform-origin:left;transition:transform .5s var(--out)}
 .ref .rub .ic{margin:0}
 .ref .tick .tkb{background:none;border:0;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:0;display:block;width:100%;transition:transform .16s var(--out)}
 .ref .tick .tkb:active{transform:scale(.97)}
@@ -36,6 +36,8 @@
 .ref .tick li::before{background:#cfcabc;top:8px}.ref .tick li::after{opacity:0;top:15px}
 .ref .tick li.on::before{background:var(--rg)}.ref .tick li.on::after{opacity:1}
 </style>
+<style>.hero .goldline{background:#C88B4B}.hero-badge b{border:3px solid #C88B4B;border-radius:0;background:#fff}.hero-badge b em,.hero .title-k{color:#C88B4B}</style>
+<link rel="stylesheet" href="../../shared/teach.css?v=2026-12-31">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -47,10 +49,22 @@
 </svg>
 <div class="deck-viewport"><main class="deck-stage" id="deckStage">
 
-<section class="slide ref">
+<section class="slide hero">
+  <img class="hero-img" style="left:auto;width:1300px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%);object-position:center" src="img/hand-globe.jpg" alt="A hand holding a glass globe">
+  <div class="hero-scrim"></div>
+  <div class="hero-text">
+    <div class="hero-badge reveal"><span>Final project</span></div>
+    <div class="title-k reveal d2">Step 3 of the capstone</div>
+    <h1 class="reveal d2" style="font-size:104px">Deliver your <em>sustainability story</em></h1>
+    <p class="hero-sub reveal d3" style="max-width:880px">Turn your topic and thesis into a compelling video.</p>
+    <div class="goldline"></div>
+  </div>
+</section>
+
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Instructions</div>
   <div class="card">
-    <h2>Deliver your <em>sustainability story</em></h2>
+    <h2 class="tl-s">Deliver your <em>sustainability story</em></h2>
     <p class="lead">This is the third and last step of your final project capstone. Turn your topic and thesis into a compelling video. <b>Tap each red icon</b> to read the details.</p>
     <div class="body outl" style="top:380px">
       <button class="row mr" type="button" data-open="video" style="--i:1"><span class="n">1</span><span><b>Video</b><span class="d">A 5 to 7 minute narrated video.</span></span><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span></button>
@@ -68,7 +82,7 @@
   <div class="pop" id="pop-peers"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Part 2 · Peers</div><h3>Comment on your teammates’ projects</h3><p>Watch your teammates’ presentations. Give substantive and constructive comments on <b>at least two</b> of your peers’ projects.</p></div>
 </section>
 
-<section class="slide ref">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Required parts</div>
   <div class="card">
     <h2>Four <em>required parts</em></h2>
@@ -89,7 +103,7 @@
   <div class="pop" id="pop-p4"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Part 4</div><h3>Sustainability solution strategies</h3><p>Propose a <b>set</b> of strategies, not just one. For each, say who does it and which part of the system it changes.</p></div>
 </section>
 
-<section class="slide ref">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Timing</div>
   <div class="card">
     <h2>Your <em>5 to 7</em> minutes</h2>
@@ -111,10 +125,10 @@
   <div class="pop" id="pop-t3"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>End</div><h3>Wrap up and give credit</h3><p>Restate your thesis in one sentence and say what should happen next. Show your reference page if you put it in the video.</p></div>
 </section>
 
-<section class="slide ref">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Systems diagram</div>
   <div class="card">
-    <h2>Draw your <em>systems diagram</em></h2>
+    <h2 class="tl-m">Draw your <em>systems diagram</em></h2>
     <p class="lead" style="top:150px">An example only: show how parts of your own issue connect.</p>
     <div class="body" style="top:270px">
       <svg class="sysd mr" style="--i:1" viewBox="0 0 1000 520" role="img" aria-label="Example systems diagram: heat, air conditioning use and waste heat form a reinforcing loop; tree canopy balances heat">
@@ -143,7 +157,7 @@
   <div class="pop" id="pop-dtip"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Tips</div><h3>Make the diagram work for you</h3><p>Use circles or boxes for the parts and <b>arrows</b> for how one affects the next. Mark each loop <b>R</b> or <b>B</b>. Show impacts across systems (nature, people, technology), and use data visuals where you can.</p></div>
 </section>
 
-<section class="slide ref">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Grading</div>
   <div class="card">
     <h2>How it is <em>graded</em></h2>
@@ -170,10 +184,10 @@
   <div class="pop" id="pop-r6"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Rubric · 10%</div><h3>2+ comments to your peers</h3><p>Do you give substantive, constructive comments on at least two teammates’ videos?</p></div>
 </section>
 
-<section class="slide ref">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Sources</div>
   <div class="card">
-    <h2>Sources and the <em>reference page</em></h2>
+    <h2 class="tl-m">Sources and the <em>reference page</em></h2>
     <p class="lead">Cite everything you use, in the video and on the page.</p>
     <div class="body" style="top:330px">
       <ul class="check">
@@ -191,7 +205,7 @@
   <div class="pop" id="pop-cite"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Sample</div><h3>How a slide shows a citation</h3><p>On the slide, put a short note beside the fact: <span class="cite">(Jennings et al 2024)</span>.</p><p>On the reference page, give the full APA entry:</p><div class="refs"><p>Jennings, V., Rigolon, A., Thompson, J., Murray, A., Henderson, A., &amp; Gragg, R. S. (2024). The dynamic relationship between social cohesion and urban green space in diverse communities: Opportunities and challenges to public health. <i>International Journal of Environmental Research and Public Health.</i></p></div><p>Use your own sources from Step 2.</p></div>
 </section>
 
-<section class="slide ref">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Your work</div>
   <div class="card">
     <h2>Make it <em>your own</em></h2>
@@ -210,7 +224,7 @@
   <div class="shade"></div>
 </section>
 
-<section class="slide ref">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Part 2 · Peers</div>
   <div class="card">
     <h2>Comment on <em>two peers</em></h2>
@@ -227,7 +241,7 @@
   <div class="pop" id="pop-good"><button class="x" type="button" data-close aria-label="Close"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-x"/></svg></button><div class="tag"><span class="ic"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg></span>Example</div><h3>A comment that helps</h3><p>“Your feedback loop showing heat and air conditioning made the problem clear. I could not tell which solution matters most. Could you say which one you would start with, and which source supports it?”</p><p>It names a strength, asks one specific question, and points to evidence.</p></div>
 </section>
 
-<section class="slide ref">
+<section class="slide ref tl tl-rp  tl-dense">
   <div class="top">SOS110 · Final project · Step 3 of the capstone · Checklist</div>
   <div class="card">
     <h2>Before you <em>upload</em></h2>
